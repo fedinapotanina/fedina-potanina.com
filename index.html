@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anastasia Fedina · Marketing audit</title>
+<link rel="canonical" href="https://fedina-potanina.com/en/">
+<link rel="alternate" hreflang="en" href="https://fedina-potanina.com/en/">
+<link rel="alternate" hreflang="es" href="https://fedina-potanina.com/es/">
+<link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/">
+<link rel="alternate" hreflang="x-default" href="https://fedina-potanina.com/en/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script>
+(function () {
+  var s = null;
+  try { s = localStorage.getItem('site_lang'); } catch (e) {}
+  var l = s || ((navigator.languages && navigator.languages[0]) || navigator.language || 'en').slice(0, 2);
+  var to = l === 'es' ? '/es/' : l === 'ru' ? 'https://fedina-potanina.ru/' : '/en/';
+  location.replace(to + location.hash);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=/en/"></noscript>
+</head>
+<body style="font-family:system-ui,sans-serif;padding:40px">
+<p><a href="/en/">English</a> · <a href="/es/">Español</a> · <a href="https://fedina-potanina.ru/">Русский</a></p>
+</body>
+</html>
