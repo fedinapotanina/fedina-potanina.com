@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/lang.js"></script>
+<title>How to win back customers: ask first, discount later</title>
+<meta name="description" content="How to win back customers without sending everyone a discount: how to spot the ones who are leaving, what to write to them and what we learned by comparing customers who engaged with us and those who stayed silent.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://fedina-potanina.com/en/blog/win-back-customers/">
+<link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/blog/kak-vernut-klientov/">
+<link rel="alternate" hreflang="en" href="https://fedina-potanina.com/en/blog/win-back-customers/">
+<link rel="alternate" hreflang="es" href="https://fedina-potanina.com/es/blog/recuperar-clientes/">
+<link rel="alternate" hreflang="x-default" href="https://fedina-potanina.com/en/blog/win-back-customers/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Fedina-Potanina">
+<meta property="og:title" content="How to win back customers: ask first, discount later">
+<meta property="og:description" content="A case study: I found the customers who were drifting away, asked them what happened and compared who came back.">
+<meta property="og:url" content="https://fedina-potanina.com/en/blog/win-back-customers/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://fedina-potanina.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-23">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@500&family=Geologica:wght@400;500&family=Golos+Text:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {"@type": "Article", "@id": "https://fedina-potanina.com/en/blog/win-back-customers/#article", "headline": "How to win back customers who stopped buying: a case study with a “What happened?” email", "description": "How to win back customers without sending everyone a discount: how to spot the ones who are leaving, what to write to them and what we learned by comparing customers who engaged with us and those who stayed silent.", "inLanguage": "en", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "mainEntityOfPage": "https://fedina-potanina.com/en/blog/win-back-customers/", "image": "https://fedina-potanina.com/img/og.jpg", "author": {"@type": "Person", "name": "Anastasia Fedina", "url": "https://fedina-potanina.com/en/about/"}, "publisher": {"@id": "https://fedina-potanina.ru/#org"}, "isPartOf": {"@id": "https://fedina-potanina.ru/#site"}},
+  {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fedina-potanina.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://fedina-potanina.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "How to win back customers", "item": "https://fedina-potanina.com/en/blog/win-back-customers/"}]},
+  {"@type": "FAQPage", "mainEntity": [
+   {"@type": "Question", "name": "How do you win back customers?", "acceptedAnswer": {"@type": "Answer", "text": "To win back customers, I suggest going in this order: first ask what happened, then fix the cause, and only after that give them a reason to come back. In my case, among customers who had never taken breaks like this before and had now been silent for more than three months, those who answered the survey came back more often: 72% vs. 35%. That doesn't prove the survey brought them back, but a reply turned out to be a sign that the customer hadn't given up on the company."}},
+   {"@type": "Question", "name": "What should you write to a customer who stopped buying?", "acceptedAnswer": {"@type": "Answer", "text": "To a customer who stopped buying, I sent a short email asking “What happened?” with a three-question survey: a rating, what went wrong, what we can do for you. Replies should go to a real person."}},
+   {"@type": "Question", "name": "Do you need a discount to win back a customer?", "acceptedAnswer": {"@type": "Answer", "text": "A discount to win back a customer isn't needed for everyone, and not right away. We gave a personal promo code valid for 30 days only in the second email, and only to customers who had been silent for more than three months."}},
+   {"@type": "Question", "name": "How can you tell a customer is leaving?", "acceptedAnswer": {"@type": "Answer", "text": "To tell a customer is leaving, compare them with their own best period, not with their all-time average. Our old check missed a quarter of the customers at risk, and this comparison found them."}},
+   {"@type": "Question", "name": "What are the most common reasons customers leave?", "acceptedAnswer": {"@type": "Answer", "text": "The most common reasons customers left in this case were delivery times and lost parcels, prices, payment and customs. Your business will have its own reasons, so ask your customers directly."}}
+  ]}
+ ]
+}</script>
+<style>
+:root{--ink:#111111;--muted:#5E5E5E;--line:#E7E5E1;--soft:#F6F4F0;--accent:#8C6F68}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.7 var(--fb);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.w{max-width:1180px;margin:0 auto;padding:0 32px}
+.narrow{max-width:760px}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:26px 32px;font-size:15px}
+header.top a{text-decoration:none}
+header.top .brand{font:300 20px var(--fd);letter-spacing:.04em;text-transform:uppercase}
+header.top .cta{border:1px solid var(--ink);padding:9px 20px;border-radius:999px}
+.hero{text-align:center;padding:90px 32px 70px}
+.kicker{font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+h1{font:300 clamp(30px,8.6vw,138px)/.98 var(--fd);margin:26px 0 28px;letter-spacing:-.01em}
+.hero p{font-size:21px;max-width:640px;margin:0 auto 38px;color:#333}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:17px 34px;border-radius:999px;font-weight:500}
+.btn:hover{background:var(--accent)}
+.hero small{display:block;margin-top:14px;color:var(--muted);font-size:14px}
+figure.photo{margin:0;height:min(78vh,760px);overflow:hidden}
+figure.photo img{width:100%;height:100%;object-fit:cover;display:block}
+section{padding:110px 0;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+h2{font:300 clamp(36px,4.4vw,60px)/1.08 var(--fd);margin:0 0 30px;letter-spacing:-.01em}
+h2 em{font-style:italic;color:var(--accent)}
+h3{font:500 20px/1.35 var(--fb);margin:0 0 8px}
+.lead{font-size:21px;color:#333;margin:0 0 40px;max-width:760px}
+.list{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.list div{padding:24px 0;border-top:1px solid var(--line)}
+.list p,.cards p,.steps p{margin:0;color:var(--muted)}
+.pgroups{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pgroups>div{--c:#6B5BFF;--bg:#F1EEFF;background:linear-gradient(160deg,var(--bg),#fff 85%);padding:30px 26px 26px;border-radius:22px;border:1px solid rgba(17,17,17,.05);transition:transform .25s,box-shadow .25s}
+.pgroups>div:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px var(--c)}
+.pgroups .g2{--c:#E0704F;--bg:#FFEDE6}.pgroups .g3{--c:#2E9E6E;--bg:#E3F5EC}
+.pgroups .pic{width:52px;height:52px;border-radius:16px;background:var(--c);display:grid;place-items:center;margin-bottom:18px;box-shadow:0 10px 24px -10px var(--c)}
+.pgroups .pic svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pgroups h3{margin:0 0 16px;font-size:22px}
+.pgroups ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.pgroups li{position:relative;background:#fff;border-radius:14px;padding:12px 14px 12px 40px;font-size:16px;line-height:1.4;box-shadow:0 1px 0 rgba(17,17,17,.04)}
+.pgroups li:before{content:"";position:absolute;left:14px;top:17px;width:12px;height:12px;border-radius:50%;background:var(--c);opacity:.85}
+@media(max-width:860px){.pgroups{grid-template-columns:1fr}}
+.pains{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;column-gap:56px;font:300 clamp(24px,2.6vw,34px)/1.35 var(--fd)}
+.pains li{padding:18px 0;border-top:1px solid var(--line)}
+.pains li:before{content:"· ";color:var(--accent)}
+.pipe{display:grid;grid-template-columns:1fr 1fr 1fr 1.5fr 1fr 1fr;column-gap:12px;row-gap:12px}
+.pipe .span{grid-column:2/6;border:1px solid var(--accent);border-bottom:0;height:16px;position:relative;margin-top:8px}
+.pipe .span span{position:absolute;left:50%;top:-11px;transform:translateX(-50%);background:#fff;padding:0 12px;font:500 13px var(--fm);letter-spacing:.04em;color:var(--accent);white-space:nowrap}
+.pipe .ph{grid-row:2;min-width:0;border-radius:18px;padding:18px 18px 20px;background:#F1EEFF;transition:transform .25s}
+.pipe .ph:hover{transform:translateY(-3px)}
+.pipe .ph h3{margin:6px 0 6px;font-size:19px}
+.pipe .ph p{margin:0;color:#444;font-size:15px;line-height:1.4}
+.pipe .wk{font:500 11px var(--fm);letter-spacing:.08em;text-transform:uppercase;color:#6B5BFF}
+.pipe .p2{background:#FFEDE6}.pipe .p2 .wk{color:#E0704F}
+.pipe .key{background:linear-gradient(150deg,#6B5BFF,#C76B98);color:#fff}.pipe .key p,.pipe .key .wk{color:rgba(255,255,255,.88)}
+.pipe .end{background:#E3F5EC}.pipe .end .wk{color:#2E9E6E}
+.pipe .pre,.pipe .next{background:#fff;border:1.5px dashed #D9D6D0}.pipe .pre .wk,.pipe .next .wk{color:var(--muted)}
+@media(max-width:860px){.pipe{grid-template-columns:1fr 1fr}.pipe .span{display:none}.pipe .ph{grid-row:auto}.pipe .key,.pipe .pre{grid-column:1/-1}}
+.fixes{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fix{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#fff;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.fix:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(30,25,60,.35)}
+.fix .bad{margin:0;padding:22px 24px 18px;font:400 21px/1.3 var(--fd);letter-spacing:-.02em;color:var(--ink)}
+.fix .bad:before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:#E0704F;margin-right:10px;vertical-align:2px}
+.fix .good{margin:0;padding:16px 24px 20px;background:#E3F5EC;color:#1E4D36;font-size:16px;line-height:1.45;flex:1}
+.fix .good b{display:block;font:500 11px var(--fm);letter-spacing:.08em;text-transform:uppercase;color:#2E9E6E;margin-bottom:4px}
+@media(max-width:860px){.fixes{grid-template-columns:1fr}.fix .bad{font-size:19px}}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tiles>div{--c:#6B5BFF;--bg:#F1EEFF;background:var(--bg);border-radius:20px;padding:24px 24px 26px;transition:transform .25s}
+.tiles>div:hover{transform:translateY(-3px)}
+.tiles>div:nth-child(3n+2){--c:#E0704F;--bg:#FFEDE6}.tiles>div:nth-child(3n){--c:#2E9E6E;--bg:#E3F5EC}
+.tiles.four{grid-template-columns:repeat(4,1fr)}.tiles.four>div:nth-child(4){--c:#6B5BFF;--bg:#F1EEFF}
+.tiles .n{display:block;font:500 12px var(--fm);letter-spacing:.08em;color:var(--c);margin-bottom:12px}
+.tiles h3{margin:0 0 6px}
+.tiles p{margin:0;color:#444;font-size:16px;line-height:1.45}
+.tiles a{color:var(--c);font-weight:500}
+.tiles.plain>div{background:#fff;border:1px solid var(--line);border-top:4px solid var(--c);border-radius:6px 6px 18px 18px}
+.tiles.plain .n{font:400 clamp(34px,3vw,44px)/1 var(--fd);letter-spacing:-.03em;margin-bottom:14px}
+@media(max-width:860px){.tiles,.tiles.four{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.tiles,.tiles.four{grid-template-columns:1fr}}
+section.dark{background:#111;color:#fff;border-top:0}
+.keep{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.keep div{border-top:1px solid rgba(255,255,255,.18);padding-top:22px}
+.keep .n{display:block;font:500 12px var(--fm);letter-spacing:.08em;color:#A99CFF;margin-bottom:12px}
+.keep h3{font:400 clamp(26px,2.4vw,34px)/1.15 var(--fd)!important;letter-spacing:-.03em;background:linear-gradient(90deg,#C9C0FF,#F2A7C3);-webkit-background-clip:text;background-clip:text;color:transparent;margin:0 0 12px}
+.keep p{margin:0;color:rgba(255,255,255,.72)}
+.stats{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 26px}
+.stats span{background:var(--soft);border-radius:999px;padding:8px 16px;font-size:15px;color:#333}
+.stats b{font-weight:500;color:var(--accent)}
+@media(max-width:860px){.keep{grid-template-columns:1fr;gap:26px}}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.steps div{border-top:1px solid var(--ink);padding-top:22px}
+.steps div:before{counter-increment:s;content:"0" counter(s);display:block;font-size:14px;color:var(--muted);margin-bottom:14px}
+.steps .key{border-top-color:var(--accent)}.steps .key h3{color:var(--accent)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cards div{background:var(--soft);padding:32px 28px;border-radius:4px}
+.quote{font:300 clamp(30px,3.4vw,46px)/1.25 var(--fd);max-width:980px;margin:0}
+.quote em{font-style:italic;color:var(--accent)}
+.about{display:grid;grid-template-columns:1fr 1.4fr;gap:60px;align-items:start}
+.about p{margin:0 0 16px;color:#333}
+.faq details{border-top:1px solid var(--line);padding:22px 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font:400 22px/1.35 var(--fd);list-style:none;display:flex;justify-content:space-between;gap:20px}
+.faq summary:after{content:"+";color:var(--muted)}
+.faq details[open] summary:after{content:"−"}
+.faq p{margin:14px 0 0;color:var(--muted);max-width:820px}
+.final{text-align:center;padding:130px 0}
+.final h2{margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:40px 32px 50px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:15px;color:var(--muted)}
+footer a{text-decoration:none;color:var(--ink);margin-right:22px}footer div{display:flex;flex-wrap:wrap;row-gap:8px}
+@media(max-width:860px){.pains{grid-template-columns:1fr!important}.w{padding:0 20px}header.top{padding:20px}.hero{padding:56px 20px 50px}.hero p{font-size:18px}
+ section{padding:72px 0}.list,.cards,.about{grid-template-columns:1fr;gap:0}.cards{gap:14px}.steps{grid-template-columns:1fr 1fr}.lead{font-size:18px}figure.photo{height:56vh}}
+
+
+:root{--fd:'Geologica',sans-serif;--fb:'Golos Text',sans-serif;--fm:'JetBrains Mono',monospace;--fdw:400;--fdls:-.035em}
+h1{font-family:'Geist',sans-serif!important;font-weight:500!important;letter-spacing:-.045em}
+header.top .brand{font-family:'Geist',sans-serif}
+h1,h2,.pains,.quote,.faq summary,header.top .brand,.list h3,.cards h3,.steps h3{font-weight:var(--fdw)!important;letter-spacing:var(--fdls)}
+h1{line-height:.95!important}h2{line-height:1.05!important}
+header.top .brand{text-transform:none;letter-spacing:-.02em;font-size:19px}
+h2 em,.quote em{font-style:normal}
+.pains{font-weight:400!important}
+
+.access .levels{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:10px 0 48px}
+.access .lv{border:1px solid var(--line);border-radius:18px;padding:28px 26px;position:relative;background:#fff}
+.access .lv .tag{font:500 11px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.access .lv h3{margin:10px 0 10px}
+.access .lv ul{margin:0;padding-left:18px;color:#333}.access .lv li{margin-bottom:6px}
+.access .lv .see{margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);color:var(--muted);font-size:16px}
+.access .lv .see b{color:var(--ink);font-weight:500}
+.access .lv.deep{background:linear-gradient(160deg,#F4F1FF,#FFF4F8);border-color:rgba(107,91,255,.25)}
+.access .lv.deep .tag{color:#6B5BFF}
+.meter{display:flex;gap:6px;margin-top:14px}.meter i{flex:1;height:4px;border-radius:4px;background:#ECEAF3}.meter i.on{background:linear-gradient(90deg,#6B5BFF,#C76B98)}
+.access .two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.access .two p{margin:0 0 14px;color:#333}
+.access .warn{border-left:3px solid #C2533A;padding:4px 0 4px 20px}
+@media(max-width:860px){.access .levels,.access .two{grid-template-columns:1fr}.access .two{gap:24px}}
+
+.impl .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
+.impl .grid3 div{border:1px solid var(--line);border-radius:18px;padding:26px}
+.impl .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:8px}.impl .grid2 div{border:1px solid var(--line);border-radius:18px;padding:26px}.impl .grid2 p{margin:0;color:var(--muted)}
+.impl .grid3 p{margin:0;color:var(--muted)}
+@media(max-width:860px){.impl .grid3,.impl .grid2{grid-template-columns:1fr}}
+
+.def{padding:90px 0 20px;border-top:0}
+.def .box{display:grid;grid-template-columns:1fr 1.3fr;gap:56px;align-items:start}
+.def dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:14px 24px;font-size:17px}
+.def dt{font:500 12px var(--fm);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-top:4px}
+.def dd{margin:0;color:#333}
+.upd{font:400 12px var(--fm);color:var(--muted);margin-top:18px}
+@media(max-width:860px){.def .box{grid-template-columns:1fr;gap:26px}}
+/* --- AI layer --- */
+.hero{position:relative;overflow:hidden;isolation:isolate}
+#aurora{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:.9}
+.chip{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 10px;border-radius:999px;background:rgba(255,255,255,.6);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(17,17,17,.08);font:500 13px var(--fm);letter-spacing:.02em;color:#333;margin-bottom:22px}
+.chip i{width:8px;height:8px;border-radius:50%;background:#6B5BFF;box-shadow:0 0 0 0 rgba(107,91,255,.5);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(107,91,255,0)}100%{box-shadow:0 0 0 0 rgba(107,91,255,0)}}
+.grad{background:linear-gradient(100deg,#111 20%,#6B5BFF 50%,#C76B98 70%,#111 90%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 7s ease-in-out infinite}
+@keyframes sheen{50%{background-position:100% 0}}
+figure.photo{position:relative}
+.finds{position:absolute;left:5%;top:12%;display:flex;flex-direction:column;gap:14px;max-width:380px}
+.find{background:rgba(255,255,255,.72);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border:1px solid rgba(255,255,255,.9);box-shadow:0 20px 50px rgba(30,25,60,.12),inset 0 1px 0 #fff;border-radius:16px;padding:14px 18px;font-size:15px;line-height:1.4;opacity:0;transform:translateY(14px) scale(.98);transition:.8s cubic-bezier(.2,.7,.1,1)}
+.find.on{opacity:1;transform:none}
+.find b{display:flex;align-items:center;gap:8px;font:500 11px var(--fm);letter-spacing:.08em;text-transform:uppercase;color:#6B5BFF;margin-bottom:4px}
+.find b:before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.find.warn b{color:#C2533A}
+.ai{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:center}
+.chat{background:#0F0F14;border-radius:22px;padding:26px;color:#EDEDF2;font-size:16px;box-shadow:0 40px 90px rgba(20,15,50,.25);position:relative;overflow:hidden}
+.chat:before{content:"";position:absolute;width:420px;height:420px;right:-160px;top:-200px;background:radial-gradient(circle,rgba(107,91,255,.45),transparent 65%);filter:blur(20px)}
+.chat .bar{display:flex;gap:6px;margin-bottom:20px;position:relative}.chat .bar i{width:10px;height:10px;border-radius:50%;background:#2A2A33}
+.msg{position:relative;max-width:88%;padding:13px 16px;border-radius:16px;margin-bottom:12px;line-height:1.5}
+.msg.u{margin-left:auto;background:#2A2A35;border-bottom-right-radius:4px}
+.msg.a{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);border-bottom-left-radius:4px;min-height:52px}
+.msg.a .who{display:block;font:500 11px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:#A99CFF;margin-bottom:6px}
+.caret{display:inline-block;width:8px;height:1.05em;background:#A99CFF;vertical-align:-2px;margin-left:2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.chat .note{position:relative;font:400 12px var(--fm);color:#8A8A99;margin-top:8px}
+.rev{opacity:0;transform:translateY(22px);transition:1s cubic-bezier(.2,.7,.1,1)}.rev.on{opacity:1;transform:none}
+@media(max-width:860px){.chip{font-size:11px;padding:7px 12px 7px 9px}.finds{left:4%;right:4%;top:auto;bottom:5%;max-width:none}.find:nth-child(n+3){display:none}.ai{grid-template-columns:1fr;gap:30px}}
+/* --- lang, price, form --- */
+.lang{position:absolute;top:22px;right:28px;display:flex;gap:4px;font:500 12px var(--fm);letter-spacing:.06em;z-index:2}
+.lang a,.lang span{padding:6px 10px;border-radius:999px;text-decoration:none;color:var(--muted)}
+.lang span{background:rgba(17,17,17,.08);color:var(--ink)}
+.lang a:hover{color:var(--ink)}
+.price .offer{display:grid;grid-template-columns:1.1fr 1fr;gap:18px}
+.price .card{border:1px solid var(--line);border-radius:18px;padding:34px 32px;background:#fff}
+.price .card.main{background:linear-gradient(160deg,#F4F1FF,#FFF4F8);border-color:rgba(107,91,255,.25)}
+.price .tag{font:500 11px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:#6B5BFF}
+.price .sum{font:400 clamp(44px,5vw,68px)/1 var(--fd);letter-spacing:-.04em;margin:14px 0 6px}
+.price .sum small{font:400 18px var(--fb);letter-spacing:0;color:var(--muted)}
+.price ul{margin:18px 0 26px;padding-left:20px;color:#333}.price li{margin-bottom:6px}
+.price .card p{color:#333;margin:0 0 14px}
+.form{max-width:720px;margin:0 auto;text-align:left;display:grid;gap:18px}
+.form label{display:grid;gap:6px;font-size:15px;color:var(--muted)}
+.form input,.form select,.form textarea{font:400 17px var(--fb);color:var(--ink);padding:14px 16px;border:1px solid #D9D6D0;border-radius:12px;background:#fff;width:100%}
+.form textarea{min-height:130px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{outline:2px solid #6B5BFF;outline-offset:1px;border-color:transparent}
+.form .row2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.form .hp{position:absolute;left:-9999px}
+.form button.btn{justify-self:start;border:0;cursor:pointer;font:500 17px var(--fb)}
+.form .dd-native{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;overflow:hidden}
+.dd{position:relative}
+.form .row2>label,.price .offer>*{min-width:0}
+.price .sum small{white-space:nowrap}
+#ekonomiya .sum{font-size:clamp(34px,3.6vw,48px)}
+.dd-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;cursor:pointer;font:400 17px var(--fb);color:var(--ink);padding:14px 16px;border:1px solid #D9D6D0;border-radius:12px;background:#fff;transition:border-color .15s}
+.dd-btn:hover{border-color:#B9B5AE}
+.dd-btn:focus-visible{outline:2px solid #6B5BFF;outline-offset:1px;border-color:transparent}
+.dd.open .dd-btn{border-color:var(--ink)}
+.dd,.dd-btn,.dd-val{min-width:0}
+.dd-val{overflow-wrap:anywhere}
+.steps>div{min-width:0}
+@media(min-width:861px){.form .row2:has(.dd){grid-template-columns:3fr 2fr}}
+@media(max-width:400px){.steps{grid-template-columns:1fr}}
+.dd-arrow{flex:none;width:18px;height:18px;fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.dd.open .dd-arrow{transform:rotate(180deg)}
+.dd-list{display:none;position:absolute;z-index:20;left:0;right:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 34px rgba(17,17,17,.12);max-height:280px;overflow:auto}
+.dd.open .dd-list{display:block}
+.dd-list li{padding:11px 12px 11px 36px;border-radius:9px;cursor:pointer;font:400 16px var(--fb);color:var(--ink);position:relative}
+.dd-list li.on{background:var(--soft)}
+.dd-list li[aria-selected=true]{font-weight:500}
+.dd-list li[aria-selected=true]::before{content:"";position:absolute;left:14px;top:50%;width:10px;height:5px;border-left:1.8px solid var(--accent);border-bottom:1.8px solid var(--accent);transform:translateY(-70%) rotate(-45deg)}
+.form .dd-btn:disabled{opacity:.6;cursor:default}
+.form .note{font-size:14px;color:var(--muted);margin:0}
+.form .msg-ok,.form .msg-err{display:none;padding:18px 20px;border-radius:12px;margin:0}
+.form .msg-ok{background:#EEF8F0;color:#1E5B2E}.form .msg-err{background:#FBEDEA;color:#8A2E1C}
+.form.sent .msg-ok{display:block}.form.err .msg-err{display:block}
+.alt{margin-top:26px;color:var(--muted);font-size:16px}
+@media(max-width:860px){.price .offer,.form .row2{grid-template-columns:1fr}.lang{top:14px;right:12px}}
+</style>
+<script src="/consent.js" defer></script>
+</head>
+<body>
+<main>
+<div class="hero">
+  <canvas id="aurora" aria-hidden="true"></canvas>
+  <nav class="lang" aria-label="Language"><a href="https://fedina-potanina.ru/blog/kak-vernut-klientov/" hreflang="ru" lang="ru">RU</a><span>EN</span><a href="/es/blog/recuperar-clientes/" hreflang="es" lang="es">ES</a></nav>
+  <div class="chip"><i></i><a href="/en/blog/" style="color:inherit">Blog</a> · December 23, 2026</div>
+  <div class="kicker">Case study</div>
+  <h1>How to win back customers<br><span class="grad">who stopped buying</span></h1>
+  <p>In spring 2026, resellers, the biggest customers of a cross-border delivery service shipping purchases from the US, started sending noticeably fewer parcels. The usual move in this situation is to send everyone a promo code and wait. I did it differently: first I found the customers who were really leaving, then I asked them what happened, and we got to work on what they complained about. Here's how to win back customers step by step without handing out discounts to everyone, what we did and what the numbers looked like by the end of November.</p>
+  <a class="btn" href="#shagi">5 steps for your business</a>
+</div>
+
+<section class="def" id="korotko">
+  <div class="w narrow">
+    <h2>The short version</h2>
+    <ul>
+      <li>We had an old churn check, built before the AI era, and as it later turned out, it missed a quarter of the customers at risk.</li>
+      <li>I built a new check that looks at how each wholesale buyer and reseller actually behaves instead of a one-size-fits-all average, and it found those customers.</li>
+      <li>I split everyone who was leaving into 4 groups by how long they'd been silent and sent each group a “What happened?” email.</li>
+      <li>The “What happened?” email got 137 replies.</li>
+      <li>Among customers who had never taken breaks like this before and had now been silent for more than three months, 72% of those who answered the survey came back, compared with 35% of those who didn't.</li>
+    </ul>
+    <p class="lead" style="margin:0">That doesn't prove the survey itself is what brought customers back, but judging by the numbers, it helped.</p>
+  </div>
+</section>
+
+<section>
+  <div class="w narrow">
+    <h2>How to tell a customer is leaving</h2>
+    <p>We used to compare each customer with their own average over their whole history. That comparison has a weak spot: if a customer fades out slowly, month after month, their average drops too, and the alarm never goes off.</p>
+    <p>I changed the baseline and started comparing each customer with their best quarter of the previous year. That shows how far a customer has fallen behind their own best pace. One in four customers on the new list had never been flagged by the old check.</p>
+    <p><b>Tip:</b> if your customers buy from you again and again, measure churn risk against each customer's best period, not their average. Otherwise you'll miss the ones who leave slowly.</p>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <h2>How to group customers who are leaving <em>by how long they've been silent</em></h2>
+    <p class="lead">Someone who has started sending less often and someone who has been silent for six months need different reasons to come back. We asked everyone “What happened?”, but we gave a promo code only to customers silent for more than three months, and only in the second email.</p>
+    <div class="cards">
+      <div><h3>Less often</h3><p>Still sending, but less often than in their best quarter</p></div>
+      <div><h3>1–3 months</h3><p>Silent for one to three months</p></div>
+      <div><h3>3–6 months</h3><p>Silent for three to six months</p></div>
+      <div><h3>Over six months</h3><p>Silent for more than six months</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="w narrow">
+    <h2>What to write to a customer who stopped buying</h2>
+    <p>The first email wasn't “Here's a promo code, come back.” It was a question: “What happened?” Replies went to the support team, so a real person answered every customer. The email had a short survey:</p>
+    <ul>
+      <li>rate our service;</li>
+      <li>what went wrong;</li>
+      <li>what we can do for you.</li>
+    </ul>
+    <p>Customers who didn't reply got a second email. For those who had been silent for more than three months, we added a personal promo code valid for 30 days.</p>
+    <p><b>Why not start with a discount:</b> a discount tells the customer, “We don't know why you left, but here's some money.” If they left because of slow delivery or lost parcels, a discount won't fix that, but it will cut into your profit.</p>
+  </div>
+</section>
+
+<section>
+  <div class="w narrow">
+    <h2>Why customers leave: what we heard</h2>
+    <p>We got 137 replies. Customers wrote most often about delivery times and lost parcels, prices, payment and customs.</p>
+    <p>Collecting replies isn't enough: you have to change something based on them. For example, we made a clear section about returns, and we started working one-on-one with our biggest customers.</p>
+  </div>
+</section>
+
+<section id="rezultat">
+  <div class="w">
+    <h2>How many customers came back</h2>
+    <p class="lead">We sent the emails on March 27. Everyone got the email, but only some people answered the survey. That gave us two groups to compare without any extra effort: those who replied and those who didn't. This kind of comparison is called a natural experiment.</p>
+    <div class="cards">
+      <div><h3>Silent for more than three months</h3><p>And they had never taken breaks like this in their orders before. 72% of those who answered the survey came back, almost three out of four. Among those who didn't answer, a third came back, 35%.</p></div>
+      <div><h3>Silent for more than a month</h3><p>All three silent groups. 76% of those who replied came back, and 54% of those who didn't.</p></div>
+    </div>
+    <div class="narrow" style="margin-top:28px">
+      <p>We counted a customer as back if they paid for at least one parcel between March 27 and November 30. That doesn't mean they went back to their old volume. It means they're buying from us again. Customers who were still sending, just less often, aren't part of this count: they were paying for parcels anyway.</p>
+      <p><b>A caveat.</b> In this kind of experiment, chance doesn't split the groups: customers decide for themselves whether to reply. People who haven't fully left are probably more likely to answer a survey: they want us to change something, or they want to tell us what's been bothering them. On top of that, those who replied heard back from a person on the support team, while those who didn't got the second email. Customers silent for more than three months got a promo code in it, and even with that, they came back less often. Keeping a control group and not writing to it at all would have cost the project too much, so we didn't run a clean A/B test. So I'm not claiming the survey is what brought customers back. But in our case, the ones who replied came back more often, so they're the ones to work with first.</p>
+    </div>
+  </div>
+</section>
+
+<section id="shagi">
+  <div class="w">
+    <h2>How to win back customers in your business: <em>5 steps</em></h2>
+    <div class="steps">
+      <div><h3>1. Find who's fading</h3><p>Compare each customer with their own best period and find the ones who are fading out.</p></div>
+      <div><h3>2. Group by silence</h3><p>Split them up by how long they've been silent.</p></div>
+      <div class="key"><h3>3. Ask what happened</h3><p>Make sure replies go to a real person.</p></div>
+      <div><h3>4. Fix the main issue</h3><p>Fix what customers complain about most often, or at least try to.</p></div>
+    </div>
+    <p style="margin-top:28px">Step five: offer a discount as a second step, and only to customers who have been silent for more than three months. That's how I did it, because a discount doesn't fix the reason someone left: first the reason, then a reason to come back.</p>
+    <p>If your customers have stopped buying and you don't know why, in a 1-hour consultation we'll go through your situation and decide whether you need a <a href="/en/">marketing audit</a>.</p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="w">
+    <h2>Questions about winning back customers</h2>
+    <details><summary>How do you win back customers?</summary><p>To win back customers, I suggest going in this order: first ask what happened, then fix the cause, and only after that give them a reason to come back. In my case, among customers who had never taken breaks like this before and had now been silent for more than three months, those who answered the survey came back more often: 72% vs. 35%. That doesn't prove the survey brought them back, but a reply turned out to be a sign that the customer hadn't given up on the company.</p></details>
+    <details><summary>What should you write to a customer who stopped buying?</summary><p>To a customer who stopped buying, I sent a short email asking “What happened?” with a three-question survey: a rating, what went wrong, what we can do for you. Replies should go to a real person.</p></details>
+    <details><summary>Do you need a discount to win back a customer?</summary><p>A discount to win back a customer isn't needed for everyone, and not right away. We gave a personal promo code valid for 30 days only in the second email, and only to customers who had been silent for more than three months.</p></details>
+    <details><summary>How can you tell a customer is leaving?</summary><p>To tell a customer is leaving, compare them with their own best period, not with their all-time average. Our old check missed a quarter of the customers at risk, and this comparison found them.</p></details>
+    <details><summary>What are the most common reasons customers leave?</summary><p>The most common reasons customers left in this case were delivery times and lost parcels, prices, payment and customs. Your business will have its own reasons, so ask your customers directly.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="w about">
+    <h2>About the author</h2>
+    <div>
+      <p>I'm Anastasia (Ana) Fedina. For seven years I led marketing and product for three brands in international e-commerce. Before that I was a senior marketer at Yandex, and before that I worked at Mail.Ru Group.</p>
+      <p><a href="/en/about/">More about me</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="anketa">
+  <div class="w">
+    <h2>Have your customers stopped buying?</h2>
+    <p class="lead" style="margin:0 auto 34px">Tell me what you do and what has changed. I'll let you know whether I can help and suggest a time for the consultation.</p>
+    <form class="form" id="lead" data-lang="en" novalidate>
+      <div class="row2">
+        <label>Your name *<input name="Name" required autocomplete="name"></label>
+        <label>Email, Telegram, WhatsApp or phone (so I can reply) *<input name="Contact" required></label>
+      </div>
+      <label>Website or link to your business<input name="Website" type="text" inputmode="url" placeholder="optional"></label>
+      <div class="row2">
+        <label>What are you interested in
+          <select name="Interest">
+            <option>Consultation, 1 hour (€180)</option>
+            <option selected>Marketing audit</option>
+            <option>Outsourced marketing, every month</option>
+            <option>AI in marketing</option>
+            <option>Teach our marketer to work with AI</option>
+            <option>Not sure yet</option>
+          </select></label>
+        <label>Monthly marketing spend
+          <select name="Budget">
+            <option>Not sure</option>
+            <option>Under €1,000</option>
+            <option>€1,000 – 5,000</option>
+            <option>€5,000 – 20,000</option>
+            <option>Over €20,000</option>
+          </select></label>
+      </div>
+      <label>Tell me about your business and what you need *<textarea name="Task" required placeholder="What you do, what has changed, what you've already tried"></textarea></label>
+      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send</button>
+      <p class="note">Both business owners and in-house marketers can get in touch. I'll reply using the contact you give me. I use the details from this form only to reply to you. See the <a href="/en/legal/#privacy">privacy policy</a>.</p>
+      <p class="msg-ok">Thank you! Your request has been sent and I'll get back to you soon.</p>
+      <p class="msg-err">Something went wrong. Please write to me on <a href="https://t.me/fablethread">Telegram</a>, <a href="https://wa.me/34625775405">WhatsApp</a> or at <a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a>.</p>
+    </form>
+    <p class="alt">Prefer to contact me directly? <a href="https://t.me/fablethread">Telegram</a> · <a href="https://wa.me/34625775405">WhatsApp</a> · <a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a></p>
+  </div>
+</section>
+</main>
+
+<footer><span class="upd" style="margin:0;width:100%">Published December 23, 2026</span><div><a href="https://t.me/fablethread">Telegram</a><a href="https://wa.me/34625775405">WhatsApp</a><a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a><a href="/en/">Marketing audit</a><a href="/en/growth-marketing/">Outsourced marketing</a><a href="/en/self-learning-marketing/">Self-learning marketing</a><a href="/en/blog/">Blog</a><a href="/en/about/">About me</a><a href="/en/legal/">Legal notice · Privacy · Cookies</a></div><span>© 2026 Fedina-Potanina · AI-powered marketing for small and medium businesses</span><span style="width:100%;font-size:13px">This site uses Yandex Metrica cookies to count visits, but only with your consent.</span></footer>
+
+<script>
+if (location.protocol === 'http:' && location.hostname === 'localhost') {
+  let seen = null;
+  setInterval(async () => { try { const r = await fetch(location.href, { method: 'HEAD', cache: 'no-store' }); const m = r.headers.get('last-modified'); if (seen && m && m !== seen) location.reload(); seen = m; } catch (e) {} }, 1500);
+}
+</script>
+<script>
+// aurora
+(function(){const c=document.getElementById('aurora'),x=c.getContext('2d');let w,h,t0=performance.now();
+function rs(){w=c.width=c.offsetWidth*devicePixelRatio;h=c.height=c.offsetHeight*devicePixelRatio}rs();addEventListener('resize',rs);
+const B=[{c:[169,156,255],r:.45,sx:.18,sy:.12,ox:.25,oy:.35},{c:[255,196,214],r:.4,sx:.13,sy:.17,ox:.75,oy:.3},{c:[190,226,255],r:.42,sx:.1,sy:.14,ox:.55,oy:.85}];
+function f(now){const k=(now-t0)/1000;x.clearRect(0,0,w,h);x.globalCompositeOperation='source-over';
+B.forEach((b,i)=>{const cx=w*(b.ox+.12*Math.sin(k*b.sx+i)),cy=h*(b.oy+.12*Math.cos(k*b.sy+i*2)),R=Math.max(w,h)*b.r;
+const g=x.createRadialGradient(cx,cy,0,cx,cy,R);g.addColorStop(0,`rgba(${b.c},.55)`);g.addColorStop(1,`rgba(${b.c},0)`);x.fillStyle=g;x.fillRect(0,0,w,h)});
+requestAnimationFrame(f)}requestAnimationFrame(f)})();
+// finds sequence
+(function(){const F=[...document.querySelectorAll('.find')];const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){F.forEach((el,i)=>setTimeout(()=>el.classList.add('on'),400+i*900));io.disconnect()}},{threshold:.35});io.observe(document.querySelector('figure.photo'))})();
+</script>
+<script src="/form.js" defer></script>
+</body>
+</html>
