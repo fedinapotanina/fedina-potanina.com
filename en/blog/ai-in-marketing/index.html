@@ -29,11 +29,11 @@
   {"@type": "Article", "@id": "https://fedina-potanina.com/en/blog/ai-in-marketing/#article", "headline": "AI in marketing: what it actually does and how to put it to work", "inLanguage": "en", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "mainEntityOfPage": "https://fedina-potanina.com/en/blog/ai-in-marketing/", "image": "https://fedina-potanina.com/img/og.jpg", "author": {"@type": "Person", "name": "Anastasia Fedina", "url": "https://fedina-potanina.com/en/about/"}, "publisher": {"@id": "https://fedina-potanina.ru/#org"}, "isPartOf": {"@id": "https://fedina-potanina.ru/#site"}},
   {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fedina-potanina.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://fedina-potanina.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "AI in marketing", "item": "https://fedina-potanina.com/en/blog/ai-in-marketing/"}]},
   {"@type": "FAQPage", "mainEntity": [
-   {"@type": "Question", "name": "Will AI replace marketers?", "acceptedAnswer": {"@type": "Answer", "text": "AI won't replace marketers, but it will take over most of their routine work: data collection, reports, first drafts. A person still has to decide what to do with the findings and answer for the money. What changes is this: one marketer with AI can handle a workload you used to hire a whole department for."}},
+   {"@type": "Question", "name": "Will AI replace marketers?", "acceptedAnswer": {"@type": "Answer", "text": "AI won't replace marketers, but it will take over most of their routine work: data collection, reports, first drafts. A person still has to decide what to do with the findings and answer for the money. What changes is this: a marketer with AI gets through the routine much faster and has more time for strategy and decisions."}},
    {"@type": "Question", "name": "Where should I start with AI in marketing?", "acceptedAnswer": {"@type": "Answer", "text": "The best place to start with AI in marketing is a weekly report on your numbers. It's the clearest kind of routine: you know how much time it used to take, and it's easy to check whether the AI got something wrong. Then use the same approach for outside sources, and after that for email, content and site checks."}},
-   {"@type": "Question", "name": "What AI tools do I need for marketing?", "acceptedAnswer": {"@type": "Answer", "text": "Marketing with AI takes two things: the model itself (ChatGPT, Claude or Gemini) and access for that model to your data: analytics, ad accounts, email service, website. Without access to your data, AI gives generic advice. With it, AI works like a member of your team."}},
+   {"@type": "Question", "name": "What AI tools do I need for marketing?", "acceptedAnswer": {"@type": "Answer", "text": "Marketing with AI takes two things: the model itself (ChatGPT, Claude or Gemini) and access for that model to your data: analytics, ad accounts, email service, website. Without access to your data, AI gives generic advice. With it, AI works from your real numbers."}},
    {"@type": "Question", "name": "How are AI agents in marketing different from chatting with AI?", "acceptedAnswer": {"@type": "Answer", "text": "AI agents in marketing differ from a chat because they go get the data themselves and work on a schedule: they pull the numbers, prepare a report, submit pages to search engines. A chat only responds to what you paste into it."}},
-   {"@type": "Question", "name": "How much does it cost to bring AI into marketing?", "acceptedAnswer": {"@type": "Answer", "text": "The cost of bringing AI into marketing is a model subscription plus the time to set things up. The subscription price is listed on the model's website. The setup price depends on how many channels you have and where your data is stored. You can start with a 1-hour consultation for €180."}}
+   {"@type": "Question", "name": "How much does it cost to bring AI into marketing?", "acceptedAnswer": {"@type": "Answer", "text": "The cost of bringing AI into marketing is a model subscription plus the time to set things up. The subscription price is listed on the model's website. The setup price depends on how many channels you have and where your data is stored. You can start with a 1-hour consultation for €199."}}
   ]}
  ]
 }</script>
@@ -263,14 +263,185 @@ figure.photo{position:relative}
 .form.sent .msg-ok{display:block}.form.err .msg-err{display:block}
 .alt{margin-top:26px;color:var(--muted);font-size:16px}
 @media(max-width:860px){.price .offer,.form .row2{grid-template-columns:1fr}.lang{top:14px;right:12px}}
-</style>
+
+/* --- hub (главная-витрина) --- */
+.hub-hero{padding:96px 32px 84px}
+.hub-hero h1{font-size:clamp(38px,6.4vw,92px);max-width:1100px;margin:22px auto 26px}
+.hub-hero p{max-width:720px}
+.creds{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:40px}
+.creds span{background:rgba(255,255,255,.62);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(17,17,17,.07);border-radius:999px;padding:8px 16px;font-size:15px;color:#333}
+.creds b{font-weight:500;color:var(--ink)}
+.route{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.route .r{--c:#6B5BFF;--bg:#F1EEFF;text-decoration:none;color:inherit;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#fff;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.route .r2{--c:#E0704F;--bg:#FFEDE6}.route .r3{--c:#2E9E6E;--bg:#E3F5EC}.route .r0{--c:#5E5E5E;--bg:var(--soft)}
+.route .r:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(30,25,60,.35)}
+.route .bad{margin:0;padding:24px 26px 20px;font:400 22px/1.3 var(--fd);letter-spacing:-.02em;flex:1}
+.route .good{margin:0;padding:16px 26px 20px;background:var(--bg);font-size:16px;line-height:1.45;color:#333}
+.route .good b{display:block;font:500 11px var(--fm);letter-spacing:.08em;text-transform:uppercase;color:var(--c);margin-bottom:4px}
+.route i,.svc .more i,.case .more i,.all i{font-style:normal;display:inline-block;transition:transform .2s;color:var(--c,var(--accent))}
+.route .r:hover i,.svc .more:hover i,.case:hover .more i,.all a:hover i{transform:translateX(4px)}
+.konsult{display:grid;grid-template-columns:1fr 1.3fr;gap:40px;align-items:center;padding:34px 36px;border-radius:22px;background:linear-gradient(150deg,#F4F1FF,#FFF4F8);border:1px solid rgba(107,91,255,.22);margin-bottom:18px;scroll-margin-top:90px}
+.konsult .tag{font:500 11px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:#6B5BFF}
+.konsult .sum{font:400 clamp(44px,5vw,66px)/1 var(--fd);letter-spacing:-.04em;margin-top:12px}
+.konsult .sum small{font:400 18px var(--fb);letter-spacing:0;color:var(--muted);white-space:nowrap}
+.konsult p{margin:0 0 20px;color:#333}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc article{--c:#6B5BFF;--bg:#F1EEFF;display:flex;flex-direction:column;border:1px solid var(--line);border-top:4px solid var(--c);border-radius:8px 8px 22px 22px;padding:28px 26px 26px;background:#fff;transition:transform .25s,box-shadow .25s}
+.svc article:hover{transform:translateY(-4px);box-shadow:0 22px 44px -24px var(--c)}
+.svc .s2{--c:#E0704F;--bg:#FFEDE6}.svc .s3{--c:#2E9E6E;--bg:#E3F5EC}
+.svc .ico{width:48px;height:48px;border-radius:14px;background:var(--c);display:grid;place-items:center;margin-bottom:18px;box-shadow:0 10px 22px -10px var(--c)}
+.svc .ico svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font:400 26px/1.15 var(--fd)!important;letter-spacing:-.03em;margin:0 0 16px}
+.svc dl{margin:0 0 20px;flex:1}
+.svc dt{font:500 11px var(--fm);letter-spacing:.08em;text-transform:uppercase;color:var(--c);margin:14px 0 4px}
+.svc dt:first-child{margin-top:0}
+.svc dd{margin:0;color:#444;font-size:16px;line-height:1.5}
+.svc .price-line{background:var(--bg);border-radius:14px;padding:14px 16px;margin-bottom:16px}
+.svc .price-line b{display:block;font:400 24px/1.1 var(--fd);letter-spacing:-.03em}
+.svc .price-line span{display:block;font-size:14px;color:#555;margin-top:4px;line-height:1.4}
+.svc .more{font-weight:500;text-decoration:none;color:var(--c)}
+.vs .me{border-top-color:#A99CFF}
+.vs h3{font-size:clamp(24px,2.2vw,30px)!important}
+.case{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:24px;padding:36px;transition:transform .25s,box-shadow .25s}
+.case:hover{transform:translateY(-3px);box-shadow:0 22px 50px -28px rgba(30,25,60,.4)}
+.case .tag{font:500 11px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:#2E9E6E}
+.case h3{font:400 clamp(26px,2.6vw,36px)/1.15 var(--fd)!important;letter-spacing:-.03em;margin:12px 0 14px}
+.case p{margin:0 0 18px;color:#444}
+.case .more{font-weight:500;color:#2E9E6E;--c:#2E9E6E}
+.case-num{background:#E3F5EC;border-radius:18px;padding:26px}
+.case-num .bar{display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:center;margin-bottom:18px}
+.case-num .bar span{grid-column:1/-1;font-size:14px;color:#335}
+.case-num .bar i{display:block;height:14px;border-radius:8px;background:linear-gradient(90deg,#2E9E6E,#6FD3A4);width:var(--v)}
+.case-num .b2 i{background:#B9D9C9}
+.case-num .bar b{font:400 30px/1 var(--fd);letter-spacing:-.03em;color:#1E4D36}
+.case-num small{font:500 11px var(--fm);letter-spacing:.08em;text-transform:uppercase;color:#2E9E6E}
+.all{margin:22px 0 0}.all a{font-weight:500;text-decoration:none;--c:var(--accent)}
+.steps.three{grid-template-columns:repeat(3,1fr)}
+@media(max-width:980px){.svc{grid-template-columns:1fr}.konsult,.case{grid-template-columns:1fr;gap:24px}}
+@media(max-width:860px){.route{grid-template-columns:1fr}.route .bad{font-size:19px}.hub-hero{padding:56px 20px 56px}.konsult,.case{padding:26px 22px}.steps.three{grid-template-columns:1fr}}
+section[id]{scroll-margin-top:80px}
+
+/* --- blog cards --- */
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+.post{--c:#E0704F;--bg:#FFEDE6;display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);border-top:4px solid var(--c);border-radius:8px 8px 22px 22px;padding:28px 28px 24px;transition:transform .25s,box-shadow .25s}
+.post.p2{--c:#6B5BFF;--bg:#F1EEFF}
+.post:hover{transform:translateY(-4px);box-shadow:0 22px 44px -24px var(--c)}
+.post .ptag{align-self:flex-start;font:500 11px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:var(--c);background:var(--bg);border-radius:99px;padding:6px 12px}
+.post h3{font:400 clamp(24px,2.4vw,30px)/1.15 var(--fd);letter-spacing:-.02em;margin:18px 0 12px}
+.post p{margin:0 0 22px;color:var(--muted);font-size:17px;line-height:1.5;flex:1}
+.post .pmeta{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:16px;font-size:15px;color:var(--muted)}
+.post .pmeta b{font-weight:500;color:var(--ink)}
+.post .pmeta i{font-style:normal;display:inline-block;color:var(--c);transition:transform .2s}
+.post:hover .pmeta i{transform:translateX(4px)}
+/*chrome*/
+/* --- site header & footer --- */
+.hero .lang,main>.lang{display:none}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.82);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+header.site.scrolled{border-bottom-color:var(--line);box-shadow:0 8px 30px -22px rgba(30,25,60,.35)}
+header.site .in{max-width:1240px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;gap:28px}
+header.site a{text-decoration:none;color:var(--ink)}
+header.site .brand{display:flex;flex-direction:column;line-height:1.1;font:500 18px 'Geist',sans-serif;letter-spacing:-.02em;white-space:nowrap}
+header.site .brand small{font:400 11px var(--fm);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+header.site .menu{display:flex;align-items:center;gap:4px;margin-left:auto;font-size:15px}
+header.site .menu>a,header.site .dd-nav>button{padding:9px 14px;border-radius:999px;transition:background .15s}
+header.site .menu>a:hover,header.site .dd-nav>button:hover,header.site .dd-nav.open>button{background:var(--soft)}
+header.site .menu>a[aria-current]{background:var(--soft)}
+.dd-nav{position:relative}
+.dd-nav>button{display:flex;align-items:center;gap:6px;border:0;background:none;font:inherit;color:var(--ink);cursor:pointer}
+.dd-nav>button svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;transition:transform .2s}
+.dd-nav.open>button svg{transform:rotate(180deg)}
+.dd-nav .panel{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%) translateY(6px);width:min(560px,92vw);display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:10px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 24px 60px -20px rgba(30,25,60,.3);opacity:0;visibility:hidden;transition:.18s}
+.dd-nav.open .panel{opacity:1;visibility:visible;transform:translateX(-50%)}
+.dd-nav .panel a{display:block;padding:14px 16px;border-radius:14px;transition:background .15s}
+.dd-nav .panel a:hover,.dd-nav .panel a[aria-current]{background:var(--soft)}
+.dd-nav .panel b{display:block;font-weight:500;font-size:16px;margin-bottom:2px}
+.dd-nav .panel span{font-size:13px;color:var(--muted)}
+.dd-nav .panel a:nth-child(1) b{color:#6B5BFF}
+header.site .right{display:flex;align-items:center;gap:14px}
+header.site .langs{display:flex;gap:2px;font:500 12px var(--fm);letter-spacing:.06em}
+header.site .langs a,header.site .langs span{padding:6px 8px;border-radius:999px;color:var(--muted)}
+header.site .langs span{color:var(--ink);background:rgba(17,17,17,.07)}
+header.site .cta{background:var(--ink);color:#fff!important;padding:10px 20px;border-radius:999px;font-size:15px;font-weight:500;white-space:nowrap;transition:background .15s}
+header.site .cta:hover{background:var(--accent)}
+.burger{display:none;width:42px;height:42px;border:0;border-radius:50%;background:var(--soft);cursor:pointer;position:relative}
+.burger i{position:absolute;left:12px;right:12px;height:1.6px;background:var(--ink);transition:.2s}
+.burger i:first-child{top:16px}.burger i:last-child{top:24px}
+header.site.open .burger i:first-child{top:20px;transform:rotate(45deg)}
+header.site.open .burger i:last-child{top:20px;transform:rotate(-45deg)}
+@media(max-width:980px){
+ header.site .in{padding:10px 20px;gap:12px;flex-wrap:wrap}
+ header.site .right{margin-left:auto}
+ header.site .langs{display:none}
+ .burger{display:block}
+ header.site .menu{display:none;order:9;width:100%;flex-direction:column;align-items:stretch;margin:6px 0 10px;font-size:18px}
+ header.site.open .menu{display:flex}
+ header.site.open .langs{display:flex;order:10;width:100%;padding-bottom:10px}
+ .dd-nav>button{width:100%;justify-content:space-between}
+ .dd-nav .panel{position:static;transform:none!important;width:auto;grid-template-columns:1fr;box-shadow:none;border:0;padding:0 0 0 8px;display:none;opacity:1;visibility:visible}
+ .dd-nav.open .panel{display:grid}
+}
+@media(max-width:420px){header.site .cta{padding:9px 14px;font-size:14px}header.site .brand small{display:none}}
+
+footer.site{border-top:1px solid var(--line);background:var(--soft);color:var(--muted);font-size:15px;padding:0;display:block}
+footer.site .in{max-width:1180px;margin:0 auto;padding:64px 32px 36px}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+footer.site .brand{font:500 22px 'Geist',sans-serif;letter-spacing:-.02em;color:var(--ink);margin:0 0 10px}
+footer.site .about p{margin:0 0 18px;max-width:300px;line-height:1.5}
+footer.site h4{font:500 11px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin:4px 0 16px}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+footer.site a{color:var(--ink);text-decoration:none;margin:0}
+footer.site a:hover{color:var(--accent)}
+footer.site .cta{display:inline-block;background:var(--ink);color:#fff;padding:11px 22px;border-radius:999px;font-weight:500}
+footer.site .cta:hover{background:var(--accent);color:#fff}
+footer.site .bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px;border-top:1px solid #E2DFD9;margin-top:48px;padding-top:22px;font-size:13px}
+@media(max-width:860px){footer.site .cols{grid-template-columns:1fr 1fr;gap:32px}footer.site .about{grid-column:1/-1}footer.site .in{padding:48px 20px 28px}}
+footer.site div{display:block;row-gap:0}
+footer.site .cols{display:grid}
+footer.site .bottom{display:flex}
+footer.site .about .brand{font-size:22px}
+header.site .langs{position:static}
+.burger{flex:none}
+header.site .menu .m-cta{display:none}
+@media(max-width:980px){
+ header.site .in{flex-wrap:wrap}
+ header.site .right .cta{display:none}
+ header.site .brand{font-size:17px}
+ header.site.open .langs{order:0;width:auto;padding:0}
+ header.site .menu .m-cta{display:block;margin-top:10px;text-align:center;background:var(--ink);color:#fff;border-radius:999px;padding:13px 20px;font-weight:500}
+}
+/*/chrome*/</style>
 <script src="/consent.js" defer></script>
 </head>
 <body>
+<header class="site" id="top">
+  <div class="in">
+    <a class="brand" href="/en/">Anastasia Fedina<small>marketing for business</small></a>
+    <nav class="menu" aria-label="Menu">
+      <div class="dd-nav">
+        <button type="button" aria-expanded="false" aria-haspopup="true">Services <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="panel">
+          <a href="/en/#consultation"><b>Consultation</b><span>an hour on your situation</span></a>
+          <a href="/en/marketing-audit/"><b>Marketing audit</b><span>6 weeks: I find where money leaks and fix it</span></a>
+          <a href="/en/growth-marketing/"><b>Fractional CMO</b><span>ongoing marketing for your company</span></a>
+          <a href="/en/self-learning-marketing/"><b>Self-learning marketing with AI agents</b><span>a system built on your numbers</span></a>
+        </div>
+      </div>
+      <a href="/en/#cases">Case studies</a>
+      <a href="/en/blog/">Blog</a>
+      <a href="/en/about/">About me</a>
+      <a class="m-cta" href="/en/#anketa">Discuss your project</a>
+    </nav>
+    <div class="right">
+      <nav class="langs lang" aria-label="Language"><a href="https://fedina-potanina.ru/blog/ii-v-marketinge/" hreflang="ru" lang="ru">RU</a><span>EN</span><a href="/es/blog/ia-en-marketing/" hreflang="es" lang="es">ES</a></nav>
+      <a class="cta" href="/en/#anketa">Discuss your project</a>
+      <button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
 <main>
 <div class="hero">
   <canvas id="aurora" aria-hidden="true"></canvas>
-  <nav class="lang" aria-label="Language"><a href="https://fedina-potanina.ru/blog/ii-v-marketinge/" hreflang="ru" lang="ru">RU</a><span>EN</span><a href="/es/blog/ia-en-marketing/" hreflang="es" lang="es">ES</a></nav>
   <div class="chip"><i></i><a href="/en/blog/" style="color:inherit">Blog</a> · December 17, 2026</div>
   <div class="kicker">AI in marketing</div>
   <h1>AI in marketing:<br><span class="grad">what it actually does</span></h1>
@@ -282,7 +453,7 @@ figure.photo{position:relative}
   <div class="w box">
     <div>
       <h2>The short version</h2>
-      <p class="lead" style="margin:0">AI in marketing already handles routine work well: it pulls the numbers, writes reports and article drafts, checks your site and your emails. It's great at going out to other sites and gathering information on competitors and reviews. It can reply to reviews and comments. Drawing conclusions is where it struggles: it mistakes fake engagement for real interest and a fluke for a pattern, and sometimes it makes up numbers. So what works is a team of two: AI handles the volume, a person checks and decides.</p>
+      <p class="lead" style="margin:0">AI in marketing already handles routine work well: it pulls the numbers, writes reports and article drafts, checks your site and your emails. It's great at going out to other sites and gathering information on competitors and reviews. It can draft replies to reviews and comments for you to approve. Drawing conclusions is where it struggles: it mistakes fake engagement for real interest and a fluke for a pattern, and sometimes it makes up numbers. So what works is a team of two: AI handles the volume, a person checks and decides.</p>
     </div>
     <dl>
       <dt>What to hand to AI</dt><dd>Reports, data collection, first drafts, site checks, email and post analysis</dd>
@@ -300,7 +471,7 @@ figure.photo{position:relative}
     <div class="list">
       <div><h3>Reports and analytics</h3><p>Every Monday, the agent pulls the most important numbers from analytics, ad accounts, email campaigns and the database, and writes a report in plain language. Reports and data collection alone saved up to 8 hours of work a week.</p></div>
       <div><h3>Email</h3><p>AI goes through your email history and finds what brings in money. For example, it analyzed 500 emails to see whether it's worth resending an email to people who didn't open it. A resend brings in almost three times less revenue than the first send, yet causes almost as many unsubscribes. The takeaway: never resend more than once.</p></div>
-      <div><h3>Social media posts</h3><p>AI can do more than gather content for posts, come up with the design and publish them. It can also analyze which topics people like most and what they share. In one channel, a roundup of deals was forwarded to friends 60% more often than a regular post from the same month.</p></div>
+      <div><h3>Social media posts</h3><p>AI can do more than gather content for posts, suggest a design and publish them once you've approved them. It can also analyze which topics people like most and what they share. In one channel, a roundup of deals was forwarded to friends 60% more often than a regular post from the same month.</p></div>
       <div><h3>SEO and your website</h3><p>The agent crawls your site and finds broken links, duplicate pages and pages that nothing links to. It adds internal links to new pages, submits them to Google and other search engines on its own, and then checks whether they've been indexed.</p></div>
       <div><h3>Search demand and content</h3><p>AI compares search demand data (for example, from Google Keyword Planner) with the pages on your site and shows which questions you don't answer yet. I wrote this article after running that check on my own site.</p></div>
       <div><h3>Competitor prices</h3><p>On a schedule, the agent checks competitors' prices and terms and lets you know when something changes.</p></div>
@@ -314,8 +485,8 @@ figure.photo{position:relative}
     <p class="lead">Measure what AI saves in hours and in money, not in gut feeling. Here's what I've seen in real work.</p>
     <div class="cards">
       <div><h3>Team time</h3><p>Reports and data collection alone saved up to 8 hours of work a week, roughly one working day every week. That time goes into hypotheses and decisions instead of data exports.</p></div>
-      <div><h3>Headcount</h3><p>Agents take care of the routine, so a small company doesn't need a whole marketing department, and your own marketer has time for what matters instead of pulling exports.</p></div>
-      <div><h3>Mistakes that cost money</h3><p>The agent catches what a person would miss: one resend too many that makes people unsubscribe, or fake reactions you shouldn't base decisions on.</p></div>
+      <div><h3>Less routine for the team</h3><p>Agents take care of the routine, so your own marketer has time for what matters instead of pulling exports, and a small company doesn't have to hire people just to handle routine work.</p></div>
+      <div><h3>Mistakes that cost money</h3><p>The agent helps catch what's easy to miss by hand: one resend too many that makes people unsubscribe, or fake reactions you shouldn't base decisions on.</p></div>
     </div>
   </div>
 </section>
@@ -327,7 +498,7 @@ figure.photo{position:relative}
     <div class="cards">
       <div><h3>Chat</h3><p>Only responds to what you paste into it. It can't see your numbers, so even the “world's best marketer” from your prompt gives generic advice.</p></div>
       <div><h3>AI agent</h3><p>Goes into your analytics, ad account, email service and website on its own. Runs on a schedule and brings you a finished result.</p></div>
-      <div><h3>Self-learning agent</h3><p>Writes down what was expected from each action. A few weeks later, it checks those expectations against the numbers and updates its rules. Read more about <a href="/en/self-learning-marketing/">self-learning marketing</a>.</p></div>
+      <div><h3>Self-learning agent</h3><p>Writes down what was expected from each action. A few weeks later, it checks those expectations against the numbers and proposes new rules for a person to approve. Read more about <a href="/en/self-learning-marketing/">self-learning marketing</a>.</p></div>
     </div>
   </div>
 </section>
@@ -369,7 +540,7 @@ figure.photo{position:relative}
       <div class="key"><h3>3. Give it access to your data</h3><p>Connect analytics, ads, email and your website. Without that, AI is just a chat with generic advice.</p></div>
       <div><h3>4. Check its conclusions</h3><p>For the first few weeks, verify every number and every conclusion. After that, spot-check.</p></div>
     </div>
-    <p style="margin-top:28px">Step five: write down what you changed and what you expect, and check it against the numbers 2–4 weeks later. That way AI learns from your business, not from other people's advice. If you'd like me to set this up for your site, take a look at my services: <a href="/en/self-learning-marketing/">self-learning marketing setup</a> or fully <a href="/en/growth-marketing/">outsourced marketing</a>.</p>
+    <p style="margin-top:28px">Step five: write down what you changed and what you expect, and check it against the numbers 2–4 weeks later. That way AI learns from your business, not from other people's advice. If you'd like me to set this up for your site, take a look at my services: <a href="/en/self-learning-marketing/">self-learning marketing setup</a> or <a href="/en/growth-marketing/">ongoing marketing for your company</a>, where I run all of it.</p>
   </div>
 </section>
 
@@ -389,11 +560,11 @@ figure.photo{position:relative}
 <section class="faq">
   <div class="w">
     <h2>Questions about AI in marketing</h2>
-    <details><summary>Will AI replace marketers?</summary><p>AI won't replace marketers, but it will take over most of their routine work: data collection, reports, first drafts. A person still has to decide what to do with the findings and answer for the money. What changes is this: one marketer with AI can handle a workload you used to hire a whole department for.</p></details>
+    <details><summary>Will AI replace marketers?</summary><p>AI won't replace marketers, but it will take over most of their routine work: data collection, reports, first drafts. A person still has to decide what to do with the findings and answer for the money. What changes is this: a marketer with AI gets through the routine much faster and has more time for strategy and decisions.</p></details>
     <details><summary>Where should I start with AI in marketing?</summary><p>The best place to start with AI in marketing is a weekly report on your numbers. It's the clearest kind of routine: you know how much time it used to take, and it's easy to check whether the AI got something wrong. Then use the same approach for outside sources, and after that for email, content and site checks.</p></details>
-    <details><summary>What AI tools do I need for marketing?</summary><p>Marketing with AI takes two things: the model itself (ChatGPT, Claude or Gemini) and access for that model to your data: analytics, ad accounts, email service, website. Without access to your data, AI gives generic advice. With it, AI works like a member of your team.</p></details>
+    <details><summary>What AI tools do I need for marketing?</summary><p>Marketing with AI takes two things: the model itself (ChatGPT, Claude or Gemini) and access for that model to your data: analytics, ad accounts, email service, website. Without access to your data, AI gives generic advice. With it, AI works from your real numbers.</p></details>
     <details><summary>How are AI agents in marketing different from chatting with AI?</summary><p>AI agents in marketing differ from a chat because they go get the data themselves and work on a schedule: they pull the numbers, prepare a report, submit pages to search engines. A chat only responds to what you paste into it.</p></details>
-    <details><summary>How much does it cost to bring AI into marketing?</summary><p>The cost of bringing AI into marketing is a model subscription plus the time to set things up. The subscription price is listed on the model's website. The setup price depends on how many channels you have and where your data is stored. You can start with a 1-hour consultation for €180.</p></details>
+    <details><summary>How much does it cost to bring AI into marketing?</summary><p>The cost of bringing AI into marketing is a model subscription plus the time to set things up. The subscription price is listed on the model's website. The setup price depends on how many channels you have and where your data is stored. You can start with a 1-hour consultation for €199.</p></details>
   </div>
 </section>
 
@@ -401,7 +572,7 @@ figure.photo{position:relative}
   <div class="w about">
     <h2>About the author</h2>
     <div>
-      <p>I'm Anastasia (Ana) Fedina. For seven years I led marketing and product in international e-commerce, and before that I worked at Yandex and Mail.Ru Group. Over the past year, I moved our marketing over to AI agents: agents handled reports, emails, articles and posts, and the team put the time it got back into hypotheses and strategy.</p>
+      <p>I'm Anastasia (Ana) Fedina. For seven years I led marketing and product in international e-commerce, and before that I worked at Yandex and Mail.Ru Group. Over the past year, I brought AI agents into our marketing: working to rules I set, they prepared reports, emails, articles and posts, and the team put the time it got back into hypotheses and strategy.</p>
       <p><a href="/en/about/">More about me</a></p>
     </div>
   </div>
@@ -420,11 +591,11 @@ figure.photo{position:relative}
       <div class="row2">
         <label>What are you interested in
           <select name="Interest">
-            <option selected>AI in marketing setup</option>
-            <option>Self-learning marketing setup</option>
-            <option>Outsourced marketing, monthly</option>
-            <option>Consultation, 1 hour (€180)</option>
-            <option>Mentoring for your marketer: lighten the load and bring in AI</option>
+            <option>Consultation, 1 hour (€199)</option>
+            <option>Marketing audit</option>
+            <option>Ongoing marketing</option>
+            <option>Self-learning marketing</option>
+            <option>Mentoring: teach a marketer to work with AI</option>
             <option>Not sure yet</option>
           </select></label>
         <label>Monthly marketing spend
@@ -439,7 +610,7 @@ figure.photo{position:relative}
       <label>Tell me about your business and what you need *<textarea name="Task" required placeholder="Which channels you have, what takes up most of your time"></textarea></label>
       <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn" type="submit">Send</button>
-      <p class="note">You don't have to be the owner: a company's marketer can get in touch too. I'll reply using the contact you give me. I use the details from this form only to reply to you. See the <a href="/en/legal/#privacy">privacy policy</a>.</p>
+      <p class="note">Both the business owner and the company's marketer can get in touch. I'll reply using the contact you give me. I use the details from this form only to reply to you. See the <a href="/en/legal/#privacy">privacy policy</a>.</p>
       <p class="msg-ok">Thank you! Your request has been sent and I'll get back to you soon.</p>
       <p class="msg-err">Something went wrong. Please write to me on <a href="https://t.me/fablethread">Telegram</a>, <a href="https://wa.me/34625775405">WhatsApp</a> or at <a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a>.</p>
     </form>
@@ -448,7 +619,47 @@ figure.photo{position:relative}
 </section>
 </main>
 
-<footer><span class="upd" style="margin:0;width:100%">Published December 17, 2026</span><div><a href="https://t.me/fablethread">Telegram</a><a href="https://wa.me/34625775405">WhatsApp</a><a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a><a href="/en/">Marketing audit</a><a href="/en/growth-marketing/">Outsourced marketing</a><a href="/en/self-learning-marketing/">Self-learning marketing</a><a href="/en/blog/">Blog</a><a href="/en/about/">About me</a><a href="/en/legal/">Legal notice · Privacy · Cookies</a></div><span>© 2026 Fedina-Potanina · AI-powered marketing for small and medium businesses</span><span style="width:100%;font-size:13px">This site uses Yandex Metrica cookies to count visits, but only with your consent.</span></footer>
+<footer class="site">
+  <div class="in">
+    <div class="cols">
+      <div class="about">
+        <p class="brand">Anastasia Fedina</p>
+        <p>Marketing consulting and ongoing marketing for small and medium businesses. Remote, wherever you are.</p>
+        <a class="cta" href="/en/#anketa">Discuss your project</a>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="/en/#consultation">Consultation</a></li>
+          <li><a href="/en/marketing-audit/">Marketing audit</a></li>
+          <li><a href="/en/growth-marketing/">Fractional CMO</a></li>
+          <li><a href="/en/self-learning-marketing/">Self-learning marketing with AI agents</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Materials</h4>
+        <ul>
+          <li><a href="/en/#cases">Case studies</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/about/">About me</a></li>
+          <li><a href="/en/legal/">Legal notice · Privacy · Cookies</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="https://t.me/fablethread">Telegram</a></li>
+          <li><a href="https://wa.me/34625775405">WhatsApp</a></li>
+          <li><a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 Anastasia Fedina · marketing for small and medium businesses</span>
+      <span>This site uses Yandex Metrica cookies to count visits, but only with your consent.</span>
+    </div>
+  </div>
+</footer>
 
 <script>
 if (location.protocol === 'http:' && location.hostname === 'localhost') {
@@ -466,8 +677,9 @@ B.forEach((b,i)=>{const cx=w*(b.ox+.12*Math.sin(k*b.sx+i)),cy=h*(b.oy+.12*Math.c
 const g=x.createRadialGradient(cx,cy,0,cx,cy,R);g.addColorStop(0,`rgba(${b.c},.55)`);g.addColorStop(1,`rgba(${b.c},0)`);x.fillStyle=g;x.fillRect(0,0,w,h)});
 requestAnimationFrame(f)}requestAnimationFrame(f)})();
 // finds sequence
-(function(){const F=[...document.querySelectorAll('.find')];const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){F.forEach((el,i)=>setTimeout(()=>el.classList.add('on'),400+i*900));io.disconnect()}},{threshold:.35});io.observe(document.querySelector('figure.photo'))})();
+(function(){const F=[...document.querySelectorAll('.find')];const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){F.forEach((el,i)=>setTimeout(()=>el.classList.add('on'),400+i*900));io.disconnect()}},{threshold:.35});const ph=document.querySelector('figure.photo');if(ph)io.observe(ph)})();
 </script>
 <script src="/form.js" defer></script>
+<script src="/hubnav.js" defer></script>
 </body>
 </html>

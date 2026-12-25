@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/lang.js"></script>
 <title>Cómo recuperar clientes: pregunta antes de dar un descuento</title>
-<meta name="description" content="Cómo recuperar clientes que dejaron de comprar sin dar descuentos a todos: cómo detectar a quienes se van, qué escribirles y qué mostró la comparación entre quienes respondieron y quienes guardaron silencio.">
+<meta name="description" content="Cómo recuperar clientes que dejaron de comprar sin dar descuentos a todos: cómo detectar a quienes se van, qué escribirles y cuántos volvieron entre quienes respondieron al email y quienes guardaron silencio.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://fedina-potanina.com/es/blog/recuperar-clientes/">
 <link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/blog/kak-vernut-klientov/">
@@ -28,10 +28,10 @@
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
-  {"@type": "Article", "@id": "https://fedina-potanina.com/es/blog/recuperar-clientes/#article", "headline": "Cómo recuperar clientes que dejaron de comprar: un caso con el email «¿Qué ha pasado?»", "description": "Cómo recuperar clientes que dejaron de comprar sin dar descuentos a todos: cómo detectar a quienes se van, qué escribirles y qué mostró la comparación entre quienes respondieron y quienes guardaron silencio.", "inLanguage": "es", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "mainEntityOfPage": "https://fedina-potanina.com/es/blog/recuperar-clientes/", "image": "https://fedina-potanina.com/img/og.jpg", "author": {"@type": "Person", "name": "Anastasia Fedina", "url": "https://fedina-potanina.com/es/sobre-mi/"}, "publisher": {"@id": "https://fedina-potanina.ru/#org"}, "isPartOf": {"@id": "https://fedina-potanina.ru/#site"}},
+  {"@type": "Article", "@id": "https://fedina-potanina.com/es/blog/recuperar-clientes/#article", "headline": "Cómo recuperar clientes que dejaron de comprar: un caso con el email «¿Qué ha pasado?»", "description": "Cómo recuperar clientes que dejaron de comprar sin dar descuentos a todos: cómo detectar a quienes se van, qué escribirles y cuántos volvieron entre quienes respondieron al email y quienes guardaron silencio.", "inLanguage": "es", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "mainEntityOfPage": "https://fedina-potanina.com/es/blog/recuperar-clientes/", "image": "https://fedina-potanina.com/img/og.jpg", "author": {"@type": "Person", "name": "Anastasia Fedina", "url": "https://fedina-potanina.com/es/sobre-mi/"}, "publisher": {"@id": "https://fedina-potanina.ru/#org"}, "isPartOf": {"@id": "https://fedina-potanina.ru/#site"}},
   {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://fedina-potanina.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://fedina-potanina.com/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Cómo recuperar clientes", "item": "https://fedina-potanina.com/es/blog/recuperar-clientes/"}]},
   {"@type": "FAQPage", "mainEntity": [
-   {"@type": "Question", "name": "¿Cómo recuperar clientes perdidos?", "acceptedAnswer": {"@type": "Answer", "text": "Para recuperar clientes perdidos, propongo este orden: primero preguntar qué ha pasado, después corregir la causa y solo entonces darles un motivo para volver. En mi caso, entre los clientes que nunca habían hecho pausas así y esta vez llevaban más de tres meses sin comprar, volvieron más quienes respondieron a la encuesta: un 72% frente a un 35%. Esto no demuestra que la encuesta los hiciera volver, pero responder resultó ser una señal de que el cliente todavía no nos había dado por perdidos."}},
+   {"@type": "Question", "name": "¿Cómo recuperar clientes perdidos?", "acceptedAnswer": {"@type": "Answer", "text": "Para recuperar clientes perdidos, propongo este orden: primero preguntar qué ha pasado, después corregir la causa y solo entonces darles un motivo para volver. En mi caso, entre los clientes que nunca habían hecho pausas así y esta vez llevaban más de tres meses sin comprar, volvieron más quienes respondieron a la encuesta: un 72 % frente a un 35 %. Esto no demuestra que la encuesta los hiciera volver, pero responder resultó ser una señal de que el cliente todavía no nos había dado por perdidos."}},
    {"@type": "Question", "name": "¿Qué escribir a un cliente que ha dejado de comprar?", "acceptedAnswer": {"@type": "Answer", "text": "A un cliente que ha dejado de comprar le escribí un email corto con la pregunta «¿Qué ha pasado?» y una encuesta de tres puntos: una valoración, qué salió mal y qué podemos hacer por ti. La respuesta tiene que llegarle a una persona de verdad."}},
    {"@type": "Question", "name": "¿Hace falta un descuento para recuperar a un cliente?", "acceptedAnswer": {"@type": "Answer", "text": "Un descuento para recuperar a un cliente no hace falta para todos ni desde el principio. Nosotros dimos un código promocional personal válido 30 días solo en el segundo email y solo a quienes llevaban más de tres meses sin comprar."}},
    {"@type": "Question", "name": "¿Cómo saber si un cliente se está yendo?", "acceptedAnswer": {"@type": "Answer", "text": "Para saber si un cliente se está yendo, compáralo con su mejor periodo, no con su media de siempre. El sistema anterior se dejaba sin detectar a una cuarta parte de los clientes en riesgo, y esta comparación sí los encontró."}},
@@ -265,18 +265,189 @@ figure.photo{position:relative}
 .form.sent .msg-ok{display:block}.form.err .msg-err{display:block}
 .alt{margin-top:26px;color:var(--muted);font-size:16px}
 @media(max-width:860px){.price .offer,.form .row2{grid-template-columns:1fr}.lang{top:14px;right:12px}}
-</style>
+
+/* --- hub (главная-витрина) --- */
+.hub-hero{padding:96px 32px 84px}
+.hub-hero h1{font-size:clamp(38px,6.4vw,92px);max-width:1100px;margin:22px auto 26px}
+.hub-hero p{max-width:720px}
+.creds{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:40px}
+.creds span{background:rgba(255,255,255,.62);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(17,17,17,.07);border-radius:999px;padding:8px 16px;font-size:15px;color:#333}
+.creds b{font-weight:500;color:var(--ink)}
+.route{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.route .r{--c:#6B5BFF;--bg:#F1EEFF;text-decoration:none;color:inherit;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#fff;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.route .r2{--c:#E0704F;--bg:#FFEDE6}.route .r3{--c:#2E9E6E;--bg:#E3F5EC}.route .r0{--c:#5E5E5E;--bg:var(--soft)}
+.route .r:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(30,25,60,.35)}
+.route .bad{margin:0;padding:24px 26px 20px;font:400 22px/1.3 var(--fd);letter-spacing:-.02em;flex:1}
+.route .good{margin:0;padding:16px 26px 20px;background:var(--bg);font-size:16px;line-height:1.45;color:#333}
+.route .good b{display:block;font:500 11px var(--fm);letter-spacing:.08em;text-transform:uppercase;color:var(--c);margin-bottom:4px}
+.route i,.svc .more i,.case .more i,.all i{font-style:normal;display:inline-block;transition:transform .2s;color:var(--c,var(--accent))}
+.route .r:hover i,.svc .more:hover i,.case:hover .more i,.all a:hover i{transform:translateX(4px)}
+.konsult{display:grid;grid-template-columns:1fr 1.3fr;gap:40px;align-items:center;padding:34px 36px;border-radius:22px;background:linear-gradient(150deg,#F4F1FF,#FFF4F8);border:1px solid rgba(107,91,255,.22);margin-bottom:18px;scroll-margin-top:90px}
+.konsult .tag{font:500 11px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:#6B5BFF}
+.konsult .sum{font:400 clamp(44px,5vw,66px)/1 var(--fd);letter-spacing:-.04em;margin-top:12px}
+.konsult .sum small{font:400 18px var(--fb);letter-spacing:0;color:var(--muted);white-space:nowrap}
+.konsult p{margin:0 0 20px;color:#333}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc article{--c:#6B5BFF;--bg:#F1EEFF;display:flex;flex-direction:column;border:1px solid var(--line);border-top:4px solid var(--c);border-radius:8px 8px 22px 22px;padding:28px 26px 26px;background:#fff;transition:transform .25s,box-shadow .25s}
+.svc article:hover{transform:translateY(-4px);box-shadow:0 22px 44px -24px var(--c)}
+.svc .s2{--c:#E0704F;--bg:#FFEDE6}.svc .s3{--c:#2E9E6E;--bg:#E3F5EC}
+.svc .ico{width:48px;height:48px;border-radius:14px;background:var(--c);display:grid;place-items:center;margin-bottom:18px;box-shadow:0 10px 22px -10px var(--c)}
+.svc .ico svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font:400 26px/1.15 var(--fd)!important;letter-spacing:-.03em;margin:0 0 16px}
+.svc dl{margin:0 0 20px;flex:1}
+.svc dt{font:500 11px var(--fm);letter-spacing:.08em;text-transform:uppercase;color:var(--c);margin:14px 0 4px}
+.svc dt:first-child{margin-top:0}
+.svc dd{margin:0;color:#444;font-size:16px;line-height:1.5}
+.svc .price-line{background:var(--bg);border-radius:14px;padding:14px 16px;margin-bottom:16px}
+.svc .price-line b{display:block;font:400 24px/1.1 var(--fd);letter-spacing:-.03em}
+.svc .price-line span{display:block;font-size:14px;color:#555;margin-top:4px;line-height:1.4}
+.svc .more{font-weight:500;text-decoration:none;color:var(--c)}
+.vs .me{border-top-color:#A99CFF}
+.vs h3{font-size:clamp(24px,2.2vw,30px)!important}
+.case{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:24px;padding:36px;transition:transform .25s,box-shadow .25s}
+.case:hover{transform:translateY(-3px);box-shadow:0 22px 50px -28px rgba(30,25,60,.4)}
+.case .tag{font:500 11px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:#2E9E6E}
+.case h3{font:400 clamp(26px,2.6vw,36px)/1.15 var(--fd)!important;letter-spacing:-.03em;margin:12px 0 14px}
+.case p{margin:0 0 18px;color:#444}
+.case .more{font-weight:500;color:#2E9E6E;--c:#2E9E6E}
+.case-num{background:#E3F5EC;border-radius:18px;padding:26px}
+.case-num .bar{display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:center;margin-bottom:18px}
+.case-num .bar span{grid-column:1/-1;font-size:14px;color:#335}
+.case-num .bar i{display:block;height:14px;border-radius:8px;background:linear-gradient(90deg,#2E9E6E,#6FD3A4);width:var(--v)}
+.case-num .b2 i{background:#B9D9C9}
+.case-num .bar b{font:400 30px/1 var(--fd);letter-spacing:-.03em;color:#1E4D36}
+.case-num small{font:500 11px var(--fm);letter-spacing:.08em;text-transform:uppercase;color:#2E9E6E}
+.all{margin:22px 0 0}.all a{font-weight:500;text-decoration:none;--c:var(--accent)}
+.steps.three{grid-template-columns:repeat(3,1fr)}
+@media(max-width:980px){.svc{grid-template-columns:1fr}.konsult,.case{grid-template-columns:1fr;gap:24px}}
+@media(max-width:860px){.route{grid-template-columns:1fr}.route .bad{font-size:19px}.hub-hero{padding:56px 20px 56px}.konsult,.case{padding:26px 22px}.steps.three{grid-template-columns:1fr}}
+section[id]{scroll-margin-top:80px}
+
+/* --- blog cards --- */
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+.post{--c:#E0704F;--bg:#FFEDE6;display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);border-top:4px solid var(--c);border-radius:8px 8px 22px 22px;padding:28px 28px 24px;transition:transform .25s,box-shadow .25s}
+.post.p2{--c:#6B5BFF;--bg:#F1EEFF}
+.post:hover{transform:translateY(-4px);box-shadow:0 22px 44px -24px var(--c)}
+.post .ptag{align-self:flex-start;font:500 11px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:var(--c);background:var(--bg);border-radius:99px;padding:6px 12px}
+.post h3{font:400 clamp(24px,2.4vw,30px)/1.15 var(--fd);letter-spacing:-.02em;margin:18px 0 12px}
+.post p{margin:0 0 22px;color:var(--muted);font-size:17px;line-height:1.5;flex:1}
+.post .pmeta{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:16px;font-size:15px;color:var(--muted)}
+.post .pmeta b{font-weight:500;color:var(--ink)}
+.post .pmeta i{font-style:normal;display:inline-block;color:var(--c);transition:transform .2s}
+.post:hover .pmeta i{transform:translateX(4px)}
+/*chrome*/
+/* --- site header & footer --- */
+.hero .lang,main>.lang{display:none}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.82);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+header.site.scrolled{border-bottom-color:var(--line);box-shadow:0 8px 30px -22px rgba(30,25,60,.35)}
+header.site .in{max-width:1240px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;gap:28px}
+header.site a{text-decoration:none;color:var(--ink)}
+header.site .brand{display:flex;flex-direction:column;line-height:1.1;font:500 18px 'Geist',sans-serif;letter-spacing:-.02em;white-space:nowrap}
+header.site .brand small{font:400 11px var(--fm);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+header.site .menu{display:flex;align-items:center;gap:4px;margin-left:auto;font-size:15px}
+header.site .menu>a,header.site .dd-nav>button{padding:9px 14px;border-radius:999px;transition:background .15s}
+header.site .menu>a:hover,header.site .dd-nav>button:hover,header.site .dd-nav.open>button{background:var(--soft)}
+header.site .menu>a[aria-current]{background:var(--soft)}
+.dd-nav{position:relative}
+.dd-nav>button{display:flex;align-items:center;gap:6px;border:0;background:none;font:inherit;color:var(--ink);cursor:pointer}
+.dd-nav>button svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;transition:transform .2s}
+.dd-nav.open>button svg{transform:rotate(180deg)}
+.dd-nav .panel{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%) translateY(6px);width:min(560px,92vw);display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:10px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 24px 60px -20px rgba(30,25,60,.3);opacity:0;visibility:hidden;transition:.18s}
+.dd-nav.open .panel{opacity:1;visibility:visible;transform:translateX(-50%)}
+.dd-nav .panel a{display:block;padding:14px 16px;border-radius:14px;transition:background .15s}
+.dd-nav .panel a:hover,.dd-nav .panel a[aria-current]{background:var(--soft)}
+.dd-nav .panel b{display:block;font-weight:500;font-size:16px;margin-bottom:2px}
+.dd-nav .panel span{font-size:13px;color:var(--muted)}
+.dd-nav .panel a:nth-child(1) b{color:#6B5BFF}
+header.site .right{display:flex;align-items:center;gap:14px}
+header.site .langs{display:flex;gap:2px;font:500 12px var(--fm);letter-spacing:.06em}
+header.site .langs a,header.site .langs span{padding:6px 8px;border-radius:999px;color:var(--muted)}
+header.site .langs span{color:var(--ink);background:rgba(17,17,17,.07)}
+header.site .cta{background:var(--ink);color:#fff!important;padding:10px 20px;border-radius:999px;font-size:15px;font-weight:500;white-space:nowrap;transition:background .15s}
+header.site .cta:hover{background:var(--accent)}
+.burger{display:none;width:42px;height:42px;border:0;border-radius:50%;background:var(--soft);cursor:pointer;position:relative}
+.burger i{position:absolute;left:12px;right:12px;height:1.6px;background:var(--ink);transition:.2s}
+.burger i:first-child{top:16px}.burger i:last-child{top:24px}
+header.site.open .burger i:first-child{top:20px;transform:rotate(45deg)}
+header.site.open .burger i:last-child{top:20px;transform:rotate(-45deg)}
+@media(max-width:980px){
+ header.site .in{padding:10px 20px;gap:12px;flex-wrap:wrap}
+ header.site .right{margin-left:auto}
+ header.site .langs{display:none}
+ .burger{display:block}
+ header.site .menu{display:none;order:9;width:100%;flex-direction:column;align-items:stretch;margin:6px 0 10px;font-size:18px}
+ header.site.open .menu{display:flex}
+ header.site.open .langs{display:flex;order:10;width:100%;padding-bottom:10px}
+ .dd-nav>button{width:100%;justify-content:space-between}
+ .dd-nav .panel{position:static;transform:none!important;width:auto;grid-template-columns:1fr;box-shadow:none;border:0;padding:0 0 0 8px;display:none;opacity:1;visibility:visible}
+ .dd-nav.open .panel{display:grid}
+}
+@media(max-width:420px){header.site .cta{padding:9px 14px;font-size:14px}header.site .brand small{display:none}}
+
+footer.site{border-top:1px solid var(--line);background:var(--soft);color:var(--muted);font-size:15px;padding:0;display:block}
+footer.site .in{max-width:1180px;margin:0 auto;padding:64px 32px 36px}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+footer.site .brand{font:500 22px 'Geist',sans-serif;letter-spacing:-.02em;color:var(--ink);margin:0 0 10px}
+footer.site .about p{margin:0 0 18px;max-width:300px;line-height:1.5}
+footer.site h4{font:500 11px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin:4px 0 16px}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+footer.site a{color:var(--ink);text-decoration:none;margin:0}
+footer.site a:hover{color:var(--accent)}
+footer.site .cta{display:inline-block;background:var(--ink);color:#fff;padding:11px 22px;border-radius:999px;font-weight:500}
+footer.site .cta:hover{background:var(--accent);color:#fff}
+footer.site .bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px;border-top:1px solid #E2DFD9;margin-top:48px;padding-top:22px;font-size:13px}
+@media(max-width:860px){footer.site .cols{grid-template-columns:1fr 1fr;gap:32px}footer.site .about{grid-column:1/-1}footer.site .in{padding:48px 20px 28px}}
+footer.site div{display:block;row-gap:0}
+footer.site .cols{display:grid}
+footer.site .bottom{display:flex}
+footer.site .about .brand{font-size:22px}
+header.site .langs{position:static}
+.burger{flex:none}
+header.site .menu .m-cta{display:none}
+@media(max-width:980px){
+ header.site .in{flex-wrap:wrap}
+ header.site .right .cta{display:none}
+ header.site .brand{font-size:17px}
+ header.site.open .langs{order:0;width:auto;padding:0}
+ header.site .menu .m-cta{display:block;margin-top:10px;text-align:center;background:var(--ink);color:#fff;border-radius:999px;padding:13px 20px;font-weight:500}
+}
+/*/chrome*/</style>
 <script src="/consent.js" defer></script>
 </head>
 <body>
+<header class="site" id="top">
+  <div class="in">
+    <a class="brand" href="/es/">Anastasia Fedina<small>marketing para empresas</small></a>
+    <nav class="menu" aria-label="Menú">
+      <div class="dd-nav">
+        <button type="button" aria-expanded="false" aria-haspopup="true">Servicios <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="panel">
+          <a href="/es/#consulta"><b>Consulta</b><span>una hora sobre tu situación</span></a>
+          <a href="/es/auditoria-de-marketing/"><b>Auditoría de marketing</b><span>6 semanas: encuentro dónde se pierde dinero y lo arreglo</span></a>
+          <a href="/es/marketing-de-crecimiento/"><b>CMO fraccional</b><span>gestión del marketing de tu empresa</span></a>
+          <a href="/es/marketing-que-aprende/"><b>Marketing que aprende de tus datos, con agentes de IA</b><span>un sistema basado en tus números</span></a>
+        </div>
+      </div>
+      <a href="/es/#casos">Casos</a>
+      <a href="/es/blog/">Blog</a>
+      <a href="/es/sobre-mi/">Sobre mí</a>
+      <a class="m-cta" href="/es/#anketa">Hablemos de tu proyecto</a>
+    </nav>
+    <div class="right">
+      <nav class="langs lang" aria-label="Idioma"><a href="https://fedina-potanina.ru/blog/kak-vernut-klientov/" hreflang="ru" lang="ru">RU</a><a href="/en/blog/win-back-customers/" hreflang="en" lang="en">EN</a><span>ES</span></nav>
+      <a class="cta" href="/es/#anketa">Hablemos de tu proyecto</a>
+      <button class="burger" type="button" aria-label="Abrir el menú" aria-expanded="false"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
 <main>
 <div class="hero">
   <canvas id="aurora" aria-hidden="true"></canvas>
-  <nav class="lang" aria-label="Idioma"><a href="https://fedina-potanina.ru/blog/kak-vernut-klientov/" hreflang="ru" lang="ru">RU</a><a href="/en/blog/win-back-customers/" hreflang="en" lang="en">EN</a><span>ES</span></nav>
   <div class="chip"><i></i><a href="/es/blog/" style="color:inherit">Blog</a> · 23 de diciembre de 2026</div>
   <div class="kicker">Caso real</div>
   <h1>Cómo recuperar clientes<br><span class="grad">que dejaron de comprar</span></h1>
-  <p>En la primavera de 2026, los revendedores, es decir, los grandes clientes de un servicio de envíos internacionales de compras desde EE. UU., empezaron a enviar bastantes menos paquetes. Lo habitual en estos casos es mandar un código de descuento a todo el mundo y esperar. Yo lo hice de otra forma: primero encontré a quienes de verdad se estaban yendo, luego les pregunté qué había pasado y nos pusimos con aquello de lo que se quejaban. Te cuento paso a paso cómo recuperar clientes sin repartir descuentos a todos, qué hicimos y qué cifras teníamos a finales de noviembre.</p>
+  <p>En la primavera de 2026, los revendedores (grandes clientes de un servicio de envíos de compras desde EE. UU. que compran para revender) empezaron a enviar bastantes menos paquetes. Lo habitual en estos casos es mandar un código de descuento a todo el mundo y esperar. Yo lo hice de otra forma: primero encontré a quienes de verdad se estaban yendo, luego les pregunté qué había pasado y nos pusimos con aquello de lo que se quejaban. Te cuento paso a paso cómo recuperar clientes sin repartir descuentos a todos, qué hicimos y qué cifras teníamos a finales de noviembre.</p>
   <a class="btn" href="#shagi">5 pasos para tu negocio</a>
 </div>
 
@@ -284,13 +455,13 @@ figure.photo{position:relative}
   <div class="w narrow">
     <h2>En pocas palabras</h2>
     <ul>
-      <li>Teníamos un sistema para detectar clientes en riesgo de irse, montado antes de la era de la IA. Más tarde descubrimos que se dejaba sin detectar a una cuarta parte de ellos.</li>
-      <li>Monté un sistema nuevo que no se fija en la media, que mete a todos en el mismo saco, sino en el comportamiento de cada mayorista y revendedor concreto, y este sí encontró a esos clientes.</li>
+      <li>Teníamos un sistema antiguo para detectar clientes en riesgo de irse que, como se vio más tarde, pasaba por alto a una cuarta parte de ellos.</li>
+      <li>Monté un sistema nuevo que compara a cada revendedor con su propio historial de compras, no con la media de todos los clientes, y este sí encontró a esos clientes.</li>
       <li>Dividí a todos los clientes que se estaban yendo en 4 grupos según el tiempo que llevaban sin comprar y a cada grupo le envié un email «¿Qué ha pasado?».</li>
       <li>El email «¿Qué ha pasado?» recibió 137 respuestas.</li>
-      <li>Entre los clientes que nunca habían hecho pausas así y esta vez llevaban más de tres meses sin comprar, volvió el 72% de quienes respondieron a la encuesta y el 35% de quienes no respondieron.</li>
+      <li>Entre los clientes que nunca habían hecho pausas así y esta vez llevaban más de tres meses sin comprar, volvió el 72 % de quienes respondieron a la encuesta y el 35 % de quienes no respondieron.</li>
     </ul>
-    <p class="lead" style="margin:0">Esto no demuestra que fuera precisamente la encuesta la que hizo volver a los clientes, pero, a juzgar por las cifras, ayudó.</p>
+    <p class="lead" style="margin:0">Esto no demuestra que la encuesta hiciera volver a los clientes, pero quienes respondieron volvieron bastante más a menudo.</p>
   </div>
 </section>
 
@@ -343,12 +514,12 @@ figure.photo{position:relative}
     <h2>Cuántos clientes volvieron</h2>
     <p class="lead">Enviamos los emails el 27 de marzo. Los recibieron todos, pero solo una parte respondió a la encuesta. Así se formaron solos dos grupos para comparar: los que respondieron y los que no. A este tipo de comparación se le llama experimento natural.</p>
     <div class="cards">
-      <div><h3>Más de tres meses sin comprar</h3><p>Y antes nunca habían hecho pausas así en sus pedidos. Volvió el 72% de quienes respondieron a la encuesta, casi tres de cada cuatro. De quienes no respondieron volvió un tercio, el 35%.</p></div>
-      <div><h3>Más de un mes sin comprar</h3><p>Los tres grupos de clientes inactivos. Volvió el 76% de quienes respondieron y el 54% de quienes no respondieron.</p></div>
+      <div><h3>Más de tres meses sin comprar</h3><p>Y antes nunca habían hecho pausas así en sus pedidos. Volvió el 72 % de quienes respondieron a la encuesta, casi tres de cada cuatro. De quienes no respondieron volvió un tercio, el 35 %.</p></div>
+      <div><h3>Más de un mes sin comprar</h3><p>Los tres grupos de clientes inactivos. Volvió el 76 % de quienes respondieron y el 54 % de quienes no respondieron.</p></div>
     </div>
     <div class="narrow" style="margin-top:28px">
       <p>Contamos como recuperado a un cliente si pagó al menos un paquete entre el 27 de marzo y el 30 de noviembre. No significa que volviera a su volumen anterior, sino que vuelve a comprarnos. Los que seguían enviando, aunque menos, no entran en este cálculo: ya estaban pagando paquetes.</p>
-      <p><b>Una advertencia.</b> En este tipo de experimento no es el azar quien reparte los grupos: cada cliente decide si responde o no. Es probable que respondan más los que todavía no se han ido del todo: quieren que cambiemos algo o necesitan contar lo que les duele. Además, a quienes respondieron les escribió una persona de atención al cliente, y a quienes no respondieron les llegó el segundo email. A los que llevaban más de tres meses sin comprar les incluimos un código promocional, y aun así volvieron menos. Dejar un grupo de control sin escribirle nada habría salido demasiado caro para el proyecto, así que no hicimos un test A/B propiamente dicho. Por eso no afirmo que fuera la encuesta la que hizo volver a los clientes. Pero en nuestro caso volvieron más quienes respondieron, así que merece la pena empezar por ellos.</p>
+      <p><b>Una advertencia.</b> En este tipo de experimento no es el azar quien reparte los grupos: cada cliente decide si responde o no. Es probable que respondan más los que todavía no se han ido del todo: quieren que cambiemos algo o quieren quejarse. Además, a quienes respondieron les escribió una persona de atención al cliente, y a quienes no respondieron les llegó el segundo email. A los que llevaban más de tres meses sin comprar les incluimos un código promocional, y aun así volvieron menos. Dejar un grupo de control sin escribirle nada habría salido demasiado caro para el proyecto, así que no hicimos un test A/B propiamente dicho. Por eso no afirmo que fuera la encuesta la que hizo volver a los clientes. Pero en nuestro caso volvieron más quienes respondieron, así que merece la pena empezar por ellos.</p>
     </div>
   </div>
 </section>
@@ -357,20 +528,20 @@ figure.photo{position:relative}
   <div class="w">
     <h2>Cómo recuperar clientes en tu negocio: <em>5 pasos</em></h2>
     <div class="steps">
-      <div><h3>1. Detecta a los que se apagan</h3><p>Compara a cada cliente con su mejor periodo y encuentra a los que están comprando cada vez menos.</p></div>
-      <div><h3>2. Divídelos por tiempo sin comprar</h3><p>Sepáralos según cuánto tiempo llevan sin comprar.</p></div>
+      <div><h3>1. Detecta a los que se apagan</h3><p>Compara a cada cliente con su mejor periodo.</p></div>
+      <div><h3>2. Divídelos por tiempo sin comprar</h3><p>Compran menos, 1–3 meses, 3–6 meses, más de seis meses.</p></div>
       <div class="key"><h3>3. Pregunta qué ha pasado</h3><p>La respuesta tiene que llegarle a una persona de verdad.</p></div>
-      <div><h3>4. Corrige lo principal</h3><p>Arregla aquello de lo que más se quejan, o al menos inténtalo.</p></div>
+      <div><h3>4. Corrige lo principal</h3><p>Arregla aquello de lo que más se quejan.</p></div>
     </div>
-    <p style="margin-top:28px">Quinto paso: el descuento, en un segundo momento y solo para quienes llevan más de tres meses sin comprar. Yo lo hice así porque un descuento no corrige la causa por la que el cliente se fue: primero la causa, después el motivo para volver.</p>
-    <p>Si tus clientes han dejado de comprar y no sabes por qué, en una consulta de una hora analizamos tu situación y vemos si necesitas una <a href="/es/">auditoría de marketing</a>.</p>
+    <p style="margin-top:28px"><b>5. El descuento, solo en el segundo email.</b> Dáselo a quienes llevan más de tres meses sin comprar: un descuento no corrige la causa por la que el cliente se fue, así que primero la causa y después el motivo para volver.</p>
+    <p>Si tus clientes han dejado de comprar y no sabes por qué, en una consulta de una hora analizamos tu situación. Detectar a los clientes que se van y recuperarlos puedo hacerlo yo misma: forma parte de la <a href="/es/auditoria-de-marketing/">auditoría de marketing</a> y de la <a href="/es/marketing-de-crecimiento/">gestión del marketing</a>.</p>
   </div>
 </section>
 
 <section class="faq">
   <div class="w">
     <h2>Preguntas frecuentes</h2>
-    <details><summary>¿Cómo recuperar clientes perdidos?</summary><p>Para recuperar clientes perdidos, propongo este orden: primero preguntar qué ha pasado, después corregir la causa y solo entonces darles un motivo para volver. En mi caso, entre los clientes que nunca habían hecho pausas así y esta vez llevaban más de tres meses sin comprar, volvieron más quienes respondieron a la encuesta: un 72% frente a un 35%. Esto no demuestra que la encuesta los hiciera volver, pero responder resultó ser una señal de que el cliente todavía no nos había dado por perdidos.</p></details>
+    <details><summary>¿Cómo recuperar clientes perdidos?</summary><p>Para recuperar clientes perdidos, propongo este orden: primero preguntar qué ha pasado, después corregir la causa y solo entonces darles un motivo para volver. En mi caso, entre los clientes que nunca habían hecho pausas así y esta vez llevaban más de tres meses sin comprar, volvieron más quienes respondieron a la encuesta: un 72 % frente a un 35 %. Esto no demuestra que la encuesta los hiciera volver, pero responder resultó ser una señal de que el cliente todavía no nos había dado por perdidos.</p></details>
     <details><summary>¿Qué escribir a un cliente que ha dejado de comprar?</summary><p>A un cliente que ha dejado de comprar le escribí un email corto con la pregunta «¿Qué ha pasado?» y una encuesta de tres puntos: una valoración, qué salió mal y qué podemos hacer por ti. La respuesta tiene que llegarle a una persona de verdad.</p></details>
     <details><summary>¿Hace falta un descuento para recuperar a un cliente?</summary><p>Un descuento para recuperar a un cliente no hace falta para todos ni desde el principio. Nosotros dimos un código promocional personal válido 30 días solo en el segundo email y solo a quienes llevaban más de tres meses sin comprar.</p></details>
     <details><summary>¿Cómo saber si un cliente se está yendo?</summary><p>Para saber si un cliente se está yendo, compáralo con su mejor periodo, no con su media de siempre. El sistema anterior se dejaba sin detectar a una cuarta parte de los clientes en riesgo, y esta comparación sí los encontró.</p></details>
@@ -401,11 +572,11 @@ figure.photo{position:relative}
       <div class="row2">
         <label>Qué te interesa
           <select name="Interés">
-            <option>Consulta, 1 hora (180 €)</option>
+            <option>Consulta, 1 hora (199 €)</option>
             <option selected>Auditoría de marketing</option>
-            <option>Marketing externalizado, cada mes</option>
-            <option>IA en marketing</option>
-            <option>Enseñar a mi responsable de marketing a trabajar con IA</option>
+            <option>Gestión del marketing</option>
+            <option>Marketing que aprende de tus datos</option>
+            <option>Mentoría: enseñar a tu responsable de marketing a trabajar con IA</option>
             <option>Aún no lo sé</option>
           </select></label>
         <label>Gasto mensual en marketing
@@ -417,7 +588,7 @@ figure.photo{position:relative}
             <option>Más de 20.000 €</option>
           </select></label>
       </div>
-      <label>Cuéntame sobre tu negocio y qué necesitas *<textarea name="Tarea" required placeholder="A qué te dedicas, qué ha cambiado, qué has probado ya"></textarea></label>
+      <label>Háblame de tu negocio y de lo que necesitas *<textarea name="Tarea" required placeholder="A qué te dedicas, qué ha cambiado, qué has probado ya"></textarea></label>
       <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn" type="submit">Enviar</button>
       <p class="note">Puede escribirme tanto el dueño como la persona de marketing de la empresa. Te responderé donde me indiques. Uso los datos del formulario solo para responderte. Más información en la <a href="/es/legal/#privacidad">política de privacidad</a>.</p>
@@ -429,7 +600,47 @@ figure.photo{position:relative}
 </section>
 </main>
 
-<footer><span class="upd" style="margin:0;width:100%">Publicado el 23 de diciembre de 2026</span><div><a href="https://t.me/fablethread">Telegram</a><a href="https://wa.me/34625775405">WhatsApp</a><a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a><a href="/es/">Auditoría de marketing</a><a href="/es/marketing-de-crecimiento/">Marketing externalizado</a><a href="/es/marketing-que-aprende/">Marketing que aprende</a><a href="/es/blog/">Blog</a><a href="/es/sobre-mi/">Sobre mí</a><a href="/es/legal/">Aviso legal · Privacidad · Cookies</a></div><span>© 2026 Fedina-Potanina · auditoría de marketing para pymes</span><span style="width:100%;font-size:13px">Si lo aceptas, uso Yandex Metrica y sus cookies para contar las visitas.</span></footer>
+<footer class="site">
+  <div class="in">
+    <div class="cols">
+      <div class="about">
+        <p class="brand">Anastasia Fedina</p>
+        <p>Consultoría de marketing y gestión del marketing para pymes. En remoto, desde cualquier lugar.</p>
+        <a class="cta" href="/es/#anketa">Hablemos de tu proyecto</a>
+      </div>
+      <div>
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="/es/#consulta">Consulta</a></li>
+          <li><a href="/es/auditoria-de-marketing/">Auditoría de marketing</a></li>
+          <li><a href="/es/marketing-de-crecimiento/">CMO fraccional</a></li>
+          <li><a href="/es/marketing-que-aprende/">Marketing que aprende de tus datos, con agentes de IA</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Materiales</h4>
+        <ul>
+          <li><a href="/es/#casos">Casos</a></li>
+          <li><a href="/es/blog/">Blog</a></li>
+          <li><a href="/es/sobre-mi/">Sobre mí</a></li>
+          <li><a href="/es/legal/">Aviso legal · Privacidad · Cookies</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="https://t.me/fablethread">Telegram</a></li>
+          <li><a href="https://wa.me/34625775405">WhatsApp</a></li>
+          <li><a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 Anastasia Fedina · marketing para pymes</span>
+      <span>Si lo aceptas, uso Yandex Metrica y sus cookies para contar las visitas.</span>
+    </div>
+  </div>
+</footer>
 
 <script>
 if (location.protocol === 'http:' && location.hostname === 'localhost') {
@@ -447,8 +658,9 @@ B.forEach((b,i)=>{const cx=w*(b.ox+.12*Math.sin(k*b.sx+i)),cy=h*(b.oy+.12*Math.c
 const g=x.createRadialGradient(cx,cy,0,cx,cy,R);g.addColorStop(0,`rgba(${b.c},.55)`);g.addColorStop(1,`rgba(${b.c},0)`);x.fillStyle=g;x.fillRect(0,0,w,h)});
 requestAnimationFrame(f)}requestAnimationFrame(f)})();
 // finds sequence
-(function(){const F=[...document.querySelectorAll('.find')];const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){F.forEach((el,i)=>setTimeout(()=>el.classList.add('on'),400+i*900));io.disconnect()}},{threshold:.35});io.observe(document.querySelector('figure.photo'))})();
+(function(){const F=[...document.querySelectorAll('.find')];const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){F.forEach((el,i)=>setTimeout(()=>el.classList.add('on'),400+i*900));io.disconnect()}},{threshold:.35});const ph=document.querySelector('figure.photo');if(ph)io.observe(ph)})();
 </script>
 <script src="/form.js" defer></script>
+<script src="/hubnav.js" defer></script>
 </body>
 </html>
