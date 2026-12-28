@@ -23,7 +23,7 @@
 <meta property="og:image:height" content="630">
 <link rel="preload" as="image" href="/img/abs3.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@500&family=Geologica:wght@400;500&family=Golos+Text:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
@@ -32,7 +32,7 @@
   {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://fedina-potanina.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Gestión del marketing de tu empresa", "item": "https://fedina-potanina.com/es/marketing-de-crecimiento/"}]},
   {"@type": "FAQPage", "mainEntity": [
    {"@type": "Question", "name": "¿Qué es la gestión del marketing de tu empresa?", "acceptedAnswer": {"@type": "Answer", "text": "La gestión del marketing de tu empresa significa que una sola persona lleva el marketing de tu negocio cada mes: fija objetivos, gestiona la publicidad, mejora la web, escribe los emails y te rinde cuentas con cifras. Es, en la práctica, una directora de marketing externa, lo que también se llama CMO fraccional."}},
-   {"@type": "Question", "name": "¿En qué se diferencia el growth marketing con IA?", "acceptedAnswer": {"@type": "Answer", "text": "El growth marketing con IA se diferencia en que la IA hace el trabajo repetitivo desde el primer día: informes, recogida de datos, borradores de textos y seguimiento de precios de la competencia. Yo marco las tareas, reviso el resultado y decido, así que mi tiempo y el de tu equipo se dedican a probar ideas y crecer, no a la rutina."}},
+   {"@type": "Question", "name": "¿En qué se diferencia el growth marketing con IA?", "acceptedAnswer": {"@type": "Answer", "text": "El growth marketing con IA se diferencia en que la IA hace el trabajo repetitivo desde el primer día: informes, recogida de datos, borradores de textos y seguimiento de precios de la competencia. Yo marco las tareas, reviso el resultado y decido, así que mi tiempo y el de tu equipo se dedican a probar ideas y crecer."}},
    {"@type": "Question", "name": "¿Cuánto cuesta la gestión del marketing?", "acceptedAnswer": {"@type": "Answer", "text": "La gestión del marketing cuesta 2.400 € al mes los 3 primeros meses. Es la fase de arranque: reviso tus números, evalúo a tu equipo, configuro la analítica y los informes y pongo en marcha los primeros cambios. Después cuesta 1.800 € al mes. Con un contrato de 6 a 12 meses, el precio de 1.800 € al mes queda fijo durante todo el contrato y no sube. Empezamos con una consulta de una hora por 199 €: si después me encargas la gestión del marketing, te descuento 153 € (el 77 % del precio de la consulta) de la primera factura. La inversión en publicidad se paga aparte."}},
    {"@type": "Question", "name": "¿Cuál es la duración mínima?", "acceptedAnswer": {"@type": "Answer", "text": "La duración mínima es de 3 meses. El crecimiento tarda en notarse en los números: el primer mes lo dedico a revisar y ponerlo todo en marcha, y a partir de ahí se ve qué funciona."}},
    {"@type": "Question", "name": "¿Necesito una auditoría antes?", "acceptedAnswer": {"@type": "Answer", "text": "No necesitas una auditoría previa: la revisión de tus números forma parte del primer mes. Si ya hiciste conmigo la auditoría y puesta en marcha de 6 semanas, seguimos donde terminó la auditoría, sin un mes de revisión, y la auditoría cuenta como parte de los 3 primeros meses: no pagas dos veces lo mismo; por esos 3 meses pagas 3.600 € más, no 7.200 €."}},
@@ -415,6 +415,158 @@ header.site .menu .m-cta{display:none}
 }
 /*/chrome*/</style>
 <script src="/consent.js" defer></script>
+<style id="clean">/* 28.12.2026: снимаем «нейрослоп» (список из 20 признаков), сайт остается сиреневым.
+   Оставлено по решению Насти: скругление, тонкая обводка и легкая тень у карточек, стеклянная картинка abs3.jpg.
+   Плюс правки дизайнера (5 быстрых побед + заливка только у главного, цены не рвутся, сиреневые подписи на стекле).
+   Цвет: сплошной сиреневый #6B5BFF и светлый #F1EEFF, без градиентов. Шрифт: только Geist.
+   Подключается последним стилем (id=clean) на всех страницах через apply_chrome.py. */
+
+/* переменные: один акцент, один шрифт, без кремового */
+*{--accent:#6B5BFF!important;--soft:#fff!important;--fm:'Geist',sans-serif!important;--fd:'Geist',sans-serif!important;--fb:'Geist',sans-serif!important}
+body,body *:not(svg):not(svg *){font-family:'Geist',sans-serif!important}
+
+/* 1. градиенты: ни в фоне, ни в тексте */
+*:not(select),*::before,*::after{background-image:none!important}
+.grad,h1 span,h2 em,h2 span,.keep h3{color:inherit!important;-webkit-text-fill-color:currentColor!important;animation:none!important;font-style:normal!important}
+.keep h3{color:#fff!important;-webkit-text-fill-color:#fff!important}
+#aurora,.chat::before,.chat:before{display:none!important}
+.hero{background:#F1EEFF!important}
+footer.site{background:#fff!important}
+
+/* 2. тени: огромных нет, у карточек легкая (ниже) */
+*,*::before,*::after{box-shadow:none!important;text-shadow:none!important}
+.chip{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+
+/* 3. скругления: карточки 16px, кнопки-таблетки, поля 8px */
+body *:not(form):not(form *){border-radius:0!important}
+.route .r,.svc article,.konsult,.price .card,.pipe .ph,.cards div,.case-num,.pgroups>div,.fixes>div,.case,.pipe .pre,.pipe .next,.case-num .bar i{border-radius:16px!important}
+.svc .price-line{border-radius:12px!important}
+.btn,.btn-me,a.cta,.cta,button,form button{border-radius:999px!important}
+form input:not([type=checkbox]):not([type=radio]),form select,form textarea,form .dd *{border-radius:8px!important}
+
+/* 4. обводки и тонкие линии над заголовками у блоков убираем (форма, FAQ, таблицы остаются) */
+main *:not(form):not(form *):not(details):not(summary):not(table):not(thead):not(tbody):not(tr):not(th):not(td):not(hr):not(blockquote),
+main section,section.svc-sec,section.faq,section.final{border:0!important}
+
+/* 5. карточки: обычные белые с тонкой сиреневой обводкой и легкой тенью; заливка только у главного */
+.route .r,.svc article,.pgroups>div,.tiles>div,.r0,.r1,.r2,.r3,.s1,.s2,.s3{--c:#6B5BFF!important;--bg:#F1EEFF!important}
+.route .r,.svc article,.pipe .ph,.cards div,.pgroups>div,.fixes>div,.case,.price .card:not(.main),.pipe .pre,.pipe .next{background:#fff!important;border:1px solid #E4DFFC!important}
+.good,.route .good,.fix .good,.pgroups li,.chip{background:transparent!important}
+.route .r,.svc article,.konsult,.price .card,.pipe .ph,.cards div,.case,.pgroups>div,.fixes>div{box-shadow:0 1px 2px rgba(30,25,60,.04),0 10px 24px -14px rgba(30,25,60,.18)!important}
+/* главное в разделе: светло-сиреневая заливка */
+.konsult,.price .card.main,.case-num,.svc .price-line{background:#F1EEFF!important;border:1px solid #E4DFFC!important}
+.svc .price-line{border:0!important}
+#korotko .w{background:#F1EEFF;border-radius:24px!important;padding:32px 40px!important;box-sizing:border-box}
+#korotko li{font-size:18px}
+/* одна карточка на страницу сплошным сиреневым: «Внедрение» на аудите, «Маркетолог с ИИ-агентами» на ведении */
+.pipe .key,section:has(+ #ekonomiya) .cards>div:last-child{background:#6B5BFF!important;border-color:#6B5BFF!important;color:#fff!important}
+.pipe .key p,.pipe .key .wk,.pipe .key h3,section:has(+ #ekonomiya) .cards>div:last-child h3,section:has(+ #ekonomiya) .cards>div:last-child p{color:#fff!important}
+.good,.route .good,.fix .good,.pipe .end .wk,.pipe .p2 .wk{color:#333!important}
+.case .more,.case .more i{color:#6B5BFF!important}
+.case-num .bar b{color:#111!important}
+.case-num .bar i{background:#6B5BFF!important}
+.case-num .b2 i{background:#C9C0FF!important}
+.route .r:hover,.svc article:hover,.case:hover,.pgroups>div:hover,.pipe .ph:hover,.find:hover,.fix:hover{transform:none!important}
+.pipe .span{display:none!important}
+
+/* стеклянные карточки на картинке (вернули 28.12), подписи сиреневые */
+.find{background:rgba(255,255,255,.72)!important;backdrop-filter:blur(18px) saturate(160%)!important;-webkit-backdrop-filter:blur(18px) saturate(160%)!important;border:1px solid rgba(255,255,255,.9)!important;box-shadow:0 20px 50px rgba(30,25,60,.12),inset 0 1px 0 #fff!important;border-radius:16px!important}
+.find b,.find.warn b{color:#6B5BFF!important;font-size:14px!important;font-weight:500!important}
+
+/* кнопки сиреневые */
+.btn,a.cta,header.site .cta,footer.site .cta,form button[type=submit],form .btn{background:#6B5BFF!important;color:#fff!important;border:0!important}
+.btn:hover,a.cta:hover,header.site .cta:hover,footer.site .cta:hover,form button[type=submit]:hover{background:#5A4AF0!important}
+
+/* 6. иконки, цветные точки, номера шагов 01-03 */
+.ico,.svc .ico,.pgroups .pic,.chip i,.find b::before,.find b:before,.fix .bad::before,.fix .bad:before,.pgroups li::before,.pgroups li:before,.steps div::before,.steps div:before{display:none!important}
+
+/* 7. подписи капсом над заголовками убираем; подписи внутри блоков обычным текстом, тише заголовков */
+.kicker,.me-k,.hero .kicker{display:none!important}
+*{text-transform:none!important}
+.find b,.good b,.route .good b,.tag,.case .tag,dl dt,.keep .n,.case-num small,.pipe .wk,.msg .who,.ptag,.chat .note,
+header.site .brand small,footer.site h4,header.site .langs{letter-spacing:0!important}
+.good b,.route .good b,.fix .good b,.tag,.case .tag,.case-num small,.pipe .wk,.ptag{font-size:14px!important;font-weight:500!important;color:#6B5BFF!important}
+dl dt{font-size:15px!important;font-weight:500!important;color:#111!important}
+.keep .n{font-size:14px!important;font-weight:500!important;color:#A99CFF!important}
+footer.site h4{font-size:14px!important;font-weight:600!important}
+.steps .key h3{color:inherit!important}
+.hero .chip:not(:has(a)){display:none!important}
+.chip{display:block!important;border:0!important;padding:0!important;font:400 15px 'Geist',sans-serif!important;letter-spacing:0!important;color:#5E5E5E!important}
+
+/* ===== дизайнер, быстрая победа 1: вес заголовков ===== */
+main h2{font-weight:500!important;font-size:clamp(34px,4.4vw,56px)!important;line-height:1.05!important;letter-spacing:-.03em!important}
+main h3{font-weight:500!important;font-size:22px!important;line-height:1.25!important;letter-spacing:-.01em!important}
+.steps h3,.cards h3,.tiles h3,.mods h3,.fixes .bad,.fix .bad,.route .bad{font-weight:500!important;font-size:20px!important;color:#111!important;letter-spacing:-.01em!important}
+.keep h3{font-size:clamp(24px,2.2vw,30px)!important}
+section.faq summary{font-weight:500!important;font-size:20px!important}
+
+/* быстрая победа 2: главная цена крупная сиреневая, вторая черная и меньше */
+.sum{font-weight:500!important;letter-spacing:-.03em!important;line-height:1!important}
+.sum small{font-size:16px!important;font-weight:400!important;color:#5E5E5E!important;letter-spacing:0!important;white-space:nowrap!important}
+.konsult .sum,.price .card.main .sum{font-size:64px!important;color:#6B5BFF!important}
+.price .card.main .sum~.sum{font-size:48px!important;color:#111!important}
+.price .card:not(.main) .sum{font-size:48px!important;color:#111!important}
+#ekonomiya .card:not(.main) .sum{font-size:36px!important;font-weight:400!important;color:#5E5E5E!important}
+.svc .price-line b{font-size:28px!important;font-weight:500!important;color:#6B5BFF!important;line-height:1.15!important}
+.svc .s2 .price-line b{font-size:20px!important}
+.svc .s3 .price-line b{font-size:20px!important;color:#111!important}
+
+/* быстрая победа 3: пример отчета на «Ведении» виден и в палитре сайта */
+.chat.rev{opacity:1!important;transform:none!important}
+.chat{background:#F1EEFF!important;border:1px solid #E4DFFC!important;border-radius:24px!important;color:#111!important}
+.chat .bar i{background:#C9C0FF!important;border-radius:50%!important}
+.chat .msg{background:#fff!important;color:#111!important;font-size:16px!important;border:0!important;border-radius:16px!important}
+.chat .msg.u{background:#6B5BFF!important;color:#fff!important}
+.chat .who{font-size:14px!important;font-weight:500!important;color:#6B5BFF!important}
+.chat .caret{background:#6B5BFF!important}
+.chat .note{color:#5E5E5E!important;font-size:13px!important}
+
+/* быстрая победа 5: форма главный блок страницы */
+section.final .form{background:#F1EEFF;border-radius:32px!important;padding:56px 64px!important;max-width:840px;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box}
+section.final .form input:not([type=checkbox]):not([type=radio]),section.final .form select,section.final .form textarea{background:#fff!important;border:1px solid #E4DFFC!important}
+section.final .form input:not([type=checkbox]):not([type=radio]),section.final .form select{min-height:52px}
+section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!important;font-weight:500!important}
+
+/* быстрая победа 4: телефон */
+@media(max-width:980px){
+  header.site .right .cta{display:inline-flex!important;align-items:center;height:40px;padding:0 16px!important;font-size:15px!important;font-weight:500!important;white-space:nowrap}
+  header.site:not(.open) .in{flex-wrap:nowrap!important}
+  header.site.open .right .cta{display:none!important}
+  header.site .menu .m-cta{background:#6B5BFF!important;color:#fff!important;border-radius:999px!important}
+}
+@media(max-width:420px){
+  header.site .brand{font-size:16px!important;white-space:nowrap}
+  header.site .right .cta{padding:0 14px!important;font-size:14px!important;height:38px}
+  header.site:not(.open) .in{gap:10px!important}
+}
+@media(max-width:700px){
+  .hero h1{font-size:44px!important;line-height:1!important}
+  .hub-hero h1{font-size:40px!important}
+  main h2{font-size:30px!important}
+  main h3{font-size:20px!important}
+  main .btn,main .btn-me,.hero .btn,.hero .btn-me{display:flex!important;width:100%!important;box-sizing:border-box;justify-content:center;align-items:center;white-space:nowrap;min-height:60px;padding:0 20px!important;font-size:17px!important;font-weight:500!important}
+  .konsult .sum,.price .card.main .sum{font-size:44px!important}
+  .price .card.main .sum~.sum,.price .card:not(.main) .sum{font-size:36px!important}
+  section.final .form{padding:24px 20px!important;border-radius:24px!important}
+  section.final .form button.btn{width:100%;min-width:0}
+  #korotko .w{padding:24px 20px!important}
+}
+
+/* 28.12: облако сигналов на стеклянной картинке вместо трех карточек и подписи «пример того, как выглядит работа» */
+.alerts{position:absolute;inset:0;pointer-events:none}
+.al{position:absolute;left:var(--x);top:var(--y);width:min(380px,44%);box-sizing:border-box;padding:14px 18px 15px;
+  background:rgba(255,255,255,.8)!important;backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);
+  border:1px solid rgba(255,255,255,.95)!important;border-radius:16px!important;box-shadow:0 18px 44px rgba(30,25,60,.14)!important;
+  font-size:16px;line-height:1.35;color:#111;opacity:0;transform:translateY(-70vh) rotate(var(--r));
+  transition:transform .9s cubic-bezier(.3,1.25,.5,1),opacity .3s,top .7s cubic-bezier(.2,.7,.1,1),left .7s cubic-bezier(.2,.7,.1,1),width .7s cubic-bezier(.2,.7,.1,1),border-color .4s}
+.al.in{opacity:1;transform:translateY(0) rotate(var(--r))}
+.al.done{left:var(--fx);top:var(--fy);width:var(--fw);transform:none;border-color:#E4DFFC!important}
+.al i{display:flex;align-items:center;gap:8px;font-style:normal;font-size:13px;font-weight:500;color:#5E5E5E;margin-bottom:4px}
+.al i::before{content:"";width:8px;height:8px;border-radius:50%;background:#B9B4C8;flex:none}
+.al.done i{color:#6B5BFF}.al.done i::before{background:#6B5BFF}
+.al .s{display:none}.al.done .p{display:none}.al.done .s{display:block}
+@media(max-width:700px){figure.photo:has(.alerts){height:600px!important}.al{width:88%}.al:nth-child(n+5){display:none}}
+</style>
 </head>
 <body>
 <header class="site" id="top">
@@ -449,25 +601,29 @@ header.site .menu .m-cta{display:none}
   <div class="chip"><i></i>La IA se encarga de la rutina, yo&nbsp;decido</div>
   <div class="kicker">marketing con IA</div>
   <h1>CMO fraccional:<br><span class="grad">gestión del marketing de tu empresa</span></h1>
-  <p>Llevo el marketing de tu negocio mes a mes: estrategia, publicidad, web, email y analítica. Mis agentes de IA me quitan el trabajo repetitivo, así que pagas por mi experiencia y por resultados, no por horas de trabajo manual. Los 3 primeros meses cuestan 2.400 € al mes y después, 1.800 € al mes: incluso el arranque cuesta menos de la mitad que un director de marketing en plantilla.</p>
+  <p>Llevo el marketing de tu negocio mes a mes: estrategia, publicidad, web, email y analítica. Mis agentes de IA me quitan el trabajo repetitivo, así que pagas por mi experiencia y por resultados. Los 3 primeros meses cuestan 2.400 € al mes y después, 1.800 € al mes: incluso el arranque cuesta menos de la mitad que un director de marketing en plantilla.</p>
   <a class="btn" href="#anketa">Hablemos de tu marketing</a>
   <small><a href="#tri-mesyaca">Los 3 primeros meses, arranque. Después, gestión continua</a></small>
 </div>
 
 <figure class="photo"><img src="/img/abs3.jpg" alt="Marketing con IA: paneles de interfaz de cristal" width="1600" height="900" fetchpriority="high">
-  <div class="finds" aria-hidden="true">
-    <div class="find warn"><b>Primera semana</b>Desactivo los anuncios que no traen clientes</div>
-    <div class="find"><b>La IA lo prepara, yo lo reviso</b>Un informe con tus números cada lunes antes de las 9</div>
-    <div class="find"><b>Suben</b>Las compras repetidas tras los emails a quien solo compró una vez</div>
-    <small>un ejemplo de cómo es el trabajo</small>
+  <div class="alerts" aria-hidden="true">
+    <div class="al" style="--x:4%;--y:8%;--r:-6deg"><i>Publicidad</i><span class="p">Gastas en publicidad y no sabes en qué</span><span class="s">Llevo tu publicidad y cada semana quito lo que gasta dinero en vano</span></div>
+    <div class="al" style="--x:31%;--y:3%;--r:5deg"><i>Web</i><span class="p">Tu web tiene visitas, pero pocos contactos</span><span class="s">Mejoro las páginas donde la gente se va sin contactar contigo</span></div>
+    <div class="al" style="--x:13%;--y:30%;--r:3deg"><i>Email</i><span class="p">Los clientes compran una vez y desaparecen</span><span class="s">Escribo emails a quien solo compró una vez o lleva tiempo sin volver</span></div>
+    <div class="al" style="--x:39%;--y:25%;--r:-4deg"><i>Promociones</i><span class="p">La promoción trajo pedidos, pero no dejó beneficio</span><span class="s">Calculo antes si una promoción sale rentable y no lanzo las que dan pérdidas</span></div>
+    <div class="al" style="--x:6%;--y:52%;--r:5deg"><i>Analítica</i><span class="p">No sabes de dónde vienen tus clientes</span><span class="s">Te enseño cuánto te cuesta cada cliente y qué canal lo trajo</span></div>
+    <div class="al" style="--x:33%;--y:49%;--r:-3deg"><i>Informes</i><span class="p">Te llegan informes, pero nada cambia</span><span class="s">Cada semana te envío un informe y decido qué hacer después</span></div>
   </div>
 </figure>
+
+
 
 <section class="def" id="chto-takoe">
   <div class="w box">
     <div>
       <h2>Marketing con IA, en pocas palabras</h2>
-      <p class="lead" style="margin:0">El marketing con IA se centra en que crezcan las ventas, no en informes bonitos: pruebo ideas y las mido con tus números, me quedo con lo que da dinero y descarto el resto. A este enfoque se le llama AI-first growth: desde el primer día la IA hace el trabajo repetitivo, y yo reparto las tareas, reviso y decido.</p>
+      <p class="lead" style="margin:0">El marketing con IA se centra en que crezcan las ventas: pruebo ideas y las mido con tus números, me quedo con lo que da dinero y descarto el resto. A este enfoque se le llama AI-first growth: desde el primer día la IA hace el trabajo repetitivo, y yo reparto las tareas, reviso y decido.</p>
     </div>
     <dl>
       <dt>Para quién</dt><dd>Pymes que necesitan marketing, pero no un departamento de marketing</dd>
@@ -493,7 +649,7 @@ header.site .menu .m-cta{display:none}
       <li>Quieres crecer, pero no quieres contratar un equipo</li>
       <li>Recibes informes, pero nadie decide nada a partir de ellos</li>
       <li>Has oído que la IA ahorra dinero, pero no hay nadie que la configure y la supervise</li>
-      <li>Necesitas a alguien que responda por los números, no por el número de publicaciones</li>
+      <li>Necesitas a alguien que se haga responsable de los números</li>
     </ul>
   </div>
 </section>
@@ -501,7 +657,7 @@ header.site .menu .m-cta{display:none}
 <section>
   <div class="w">
     <h2>Qué incluye</h2>
-    <p class="lead">Llevo el marketing completo, no un solo canal. Cada mes me centro en lo que más dinero trae en ese momento.</p>
+    <p class="lead">Llevo el marketing completo. Cada mes me centro en lo que más dinero trae en ese momento.</p>
     <div class="list">
       <div><h3>Estrategia y plan</h3><p>Hacia dónde crecer, qué canales mantener y cuáles añadir. Un plan mensual con un objetivo medible.</p></div>
       <div><h3>Publicidad</h3><p>Configuro y llevo tus anuncios, y cada semana quito lo que gasta dinero sin dar resultados.</p></div>
@@ -520,7 +676,7 @@ header.site .menu .m-cta{display:none}
     <div>
       <h2>Cómo trabaja la IA en&nbsp;<em>tu marketing</em></h2>
       <p class="lead">Cada día mis agentes de IA recopilan los datos y preparan informes y borradores. A una persona le llevaría días. Yo reviso cada conclusión y decido qué hacer después.</p>
-      <p>Así, mi tiempo se va en decisiones y resultados, no en trabajo manual, y si tienes equipo, la IA también le libera tiempo.</p>
+      <p>Así, mi tiempo se va en decisiones y resultados, y si tienes equipo, la IA también le libera tiempo.</p>
     </div>
     <div class="chat rev" id="chat">
       <div class="bar"><i></i><i></i><i></i></div>
@@ -536,7 +692,7 @@ header.site .menu .m-cta{display:none}
     <h2>Cómo <em>trabajo</em></h2>
     <p class="lead">El primer mes lo dedico a revisar y ponerlo todo en marcha. Después trabajo con un ritmo fijo y miro los números.</p>
     <div class="steps">
-      <div><h3>Consulta</h3><p>Una llamada de una hora por 199 €: me hablas de tu negocio y tus objetivos, y acordamos las tareas y los accesos que necesito.</p></div>
+      <div><h3>Consulta</h3><p>Una llamada de una hora por 199 €: me hablas de tu negocio y tus objetivos, y acordamos las tareas y los accesos que necesito.</p></div>
       <div><h3>Primer mes</h3><p>Reviso tus números, arreglo lo que más dinero te cuesta y preparo un plan de crecimiento.</p></div>
       <div class="key"><h3>Cada semana</h3><p>Hago, mido y te envío un informe. Lo que no funciona, lo quito.</p></div>
       <div><h3>Cada mes</h3><p>Los resultados en cifras y el plan del mes siguiente. Decidimos juntos.</p></div>
@@ -548,7 +704,7 @@ header.site .menu .m-cta{display:none}
   <div class="w">
     <h2>Por qué el mínimo es de <em>3 meses</em></h2>
     <p class="lead">En un mes se pueden encontrar errores y arreglar lo que más dinero te cuesta, pero el crecimiento todavía no se nota en los números. Tres meses es el tiempo que hace falta para ver qué funciona y qué no.</p>
-    <p><b>Primeros 3 meses: 2.400 € al mes.</b> Es la fase de arranque: reviso tus números, evalúo a tu equipo, configuro la analítica, los informes y los agentes de IA, y pongo en marcha yo misma los primeros cambios. Al final del tercer mes ves los números de antes y de después.<br><b>Después: 1.800 € al mes.</b> La base ya está hecha, así que la gestión continua cuesta menos. Un informe cada semana y un balance cada mes.</p>
+    <p><b>Primeros 3 meses: 2.400 € al mes.</b> Es la fase de arranque: reviso tus números, evalúo a tu equipo, configuro la analítica, los informes y los agentes de IA, y pongo en marcha yo misma los primeros cambios. Al final del tercer mes ves los números de antes y de después.<br><b>Después: 1.800 € al mes.</b> La base ya está hecha, así que la gestión continua cuesta menos. Un informe cada semana y un balance cada mes.</p>
     <div class="cards">
       <div><h3>Mes 1: revisión y puesta en marcha</h3><p>Reviso tus números, evalúo a tu equipo, arreglo lo que más dinero te cuesta y configuro la analítica y los informes. Sin esto, después no hay con qué comparar.</p></div>
       <div><h3>Mes 2: pruebas</h3><p>Tras los cambios, las campañas van acumulando datos y los emails llegan a tus clientes. Ya hay primeras cifras, pero todavía es pronto para sacar conclusiones.</p></div>
@@ -572,11 +728,11 @@ header.site .menu .m-cta{display:none}
 <section class="price" id="ekonomiya">
   <div class="w">
     <h2>Más barato que un <em>director de marketing en plantilla</em></h2>
-    <p class="lead">En España, una persona con experiencia al frente del marketing le cuesta a la empresa entre 6.600 y 7.500 € al mes, contando la Seguridad Social a cargo de la empresa. Después de los 3 primeros meses, trabajar conmigo cuesta 1.800 € al mes, más de un 70 % menos que contratar a alguien a jornada completa. Incluso el arranque, a 2.400 € al mes los 3 primeros meses, cuesta menos de la mitad que un director de marketing en plantilla. En una empresa pequeña, una sola persona se ocupa de la estrategia, la publicidad, la web, el email y la analítica.</p>
+    <p class="lead">En España, una persona con experiencia al frente del marketing le cuesta a la empresa entre 6.600 y 7.500 € al mes, contando la Seguridad Social a cargo de la empresa. Después de los 3 primeros meses, trabajar conmigo cuesta 1.800 € al mes, más de un 70 % menos que contratar a alguien a jornada completa. Incluso el arranque, a 2.400 € al mes los 3 primeros meses, cuesta menos de la mitad que un director de marketing en plantilla. En una empresa pequeña, una sola persona se ocupa de la estrategia, la publicidad, la web, el email y la analítica.</p>
     <div class="offer">
       <div class="card">
         <div class="tag">Director de marketing en plantilla</div>
-        <div class="sum">6.600–7.500 € <small>· al mes</small></div>
+        <div class="sum">6.600–7.500 € <small>· al mes</small></div>
         <ul>
           <li>sueldo más Seguridad Social a cargo de la empresa</li>
           <li>encontrar y contratar a alguien puede llevar meses</li>
@@ -586,9 +742,9 @@ header.site .menu .m-cta{display:none}
       </div>
       <div class="card main">
         <div class="tag">Gestión del marketing conmigo</div>
-        <div class="sum">1.800 € <small>+ IVA · al mes después del arranque</small></div>
+        <div class="sum">1.800 € <small>+ IVA · al mes después del arranque</small></div>
         <ul>
-          <li>los 3 primeros meses, en el arranque: 2.400 € al mes</li>
+          <li>los 3 primeros meses, en el arranque: 2.400 € al mes</li>
           <li>experiencia como directora de marketing</li>
           <li>la rutina la hacen mis agentes de IA</li>
           <li>en una empresa pequeña: estrategia, publicidad, web, email y analítica con una sola persona</li>
@@ -597,7 +753,7 @@ header.site .menu .m-cta{display:none}
         <a class="btn" href="#anketa">Hablemos de tu marketing</a>
       </div>
     </div>
-    <p class="note" style="font-size:13px;color:var(--muted);margin-top:18px">Cálculo: el sueldo de una dirección de marketing con experiencia en España ronda los 60.000–70.000 € brutos al año (Jobted, NettoCalc, 2026), más la Seguridad Social a cargo de la empresa: alrededor de un 31 % hasta la base máxima de 5.101,20 € al mes (Orden PJC/297/2026). El ahorro está calculado sobre mi precio después de los 3 primeros meses, 1.800 € al mes.</p>
+    <p class="note" style="font-size:13px;color:var(--muted);margin-top:18px">Cálculo: el sueldo de una dirección de marketing con experiencia en España ronda los 60.000–70.000 € brutos al año (Jobted, NettoCalc, 2026), más la Seguridad Social a cargo de la empresa: alrededor de un 31 % hasta la base máxima de 5.101,20 € al mes (Orden PJC/297/2026). El ahorro está calculado sobre mi precio después de los 3 primeros meses, 1.800 € al mes.</p>
   </div>
 </section>
 
@@ -617,29 +773,29 @@ header.site .menu .m-cta{display:none}
 <section class="price" id="cena">
   <div class="w">
     <h2>Cuánto cuesta la <em>gestión del marketing</em></h2>
-    <p class="lead">El precio es el mismo para todos: 2.400 € al mes los 3 primeros meses y después, 1.800 € al mes. La inversión en publicidad se paga aparte.</p>
+    <p class="lead">El precio es el mismo para todos: 2.400 € al mes los 3 primeros meses y después, 1.800 € al mes. La inversión en publicidad se paga aparte.</p>
     <div class="offer">
       <div class="card main">
         <div class="tag">Gestión del marketing</div>
-        <div class="sum">2.400 € <small>+ IVA · al mes, los 3 primeros meses</small></div>
-        <p><b>Primeros 3 meses: 2.400 € al mes.</b> Arranque: revisión de tus números, evaluación del equipo, configuración de la analítica y los informes, y primeros cambios.</p>
-        <div class="sum">1.800 € <small>+ IVA · al mes, después</small></div>
-        <p><b>Después: 1.800 € al mes.</b> La base ya está hecha, así que la gestión continua cuesta menos.</p>
+        <div class="sum">2.400 € <small>+ IVA · al mes, los 3 primeros meses</small></div>
+        <p><b>Primeros 3 meses: 2.400 € al mes.</b> Arranque: revisión de tus números, evaluación del equipo, configuración de la analítica y los informes, y primeros cambios.</p>
+        <div class="sum">1.800 € <small>+ IVA · al mes, después</small></div>
+        <p><b>Después: 1.800 € al mes.</b> La base ya está hecha, así que la gestión continua cuesta menos.</p>
         <ul>
           <li>estrategia, plan y objetivos medibles</li>
           <li>publicidad, web, email y analítica</li>
           <li>agentes de IA para informes y datos</li>
           <li>un informe cada semana y un balance cada mes</li>
           <li><a href="#tri-mesyaca">mínimo 3 meses</a>; la inversión en publicidad se paga aparte</li>
-          <li>con un contrato de 6 a 12 meses, el precio de 1.800 € al mes queda fijo durante todo el contrato y no sube: de media, 2.100 € al mes en 6 meses y 1.950 € al mes en 12</li>
+          <li>con un contrato de 6 a 12 meses, el precio de 1.800 € al mes queda fijo durante todo el contrato y no sube: de media, 2.100 € al mes en 6 meses y 1.950 € al mes en 12</li>
           <li>contrato por escrito</li>
         </ul>
         <a class="btn" href="#anketa">Hablemos de tu marketing</a>
       </div>
       <div class="card">
         <div class="tag">Consulta</div>
-        <div class="sum">199 € <small>+ IVA · 1 hora</small></div>
-        <p>¿No sabes si necesitas que lleve el marketing de tu empresa? En una hora vemos tu situación y te digo por dónde empezar: la auditoría y puesta en marcha, la gestión del marketing o solo unos cuantos ajustes. Si después me encargas la gestión del marketing, te descuento 153 € (el 77 % del precio de la consulta) de la primera factura.</p>
+        <div class="sum">199 € <small>+ IVA · 1 hora</small></div>
+        <p>¿No sabes si necesitas que lleve el marketing de tu empresa? En una hora vemos tu situación y te digo por dónde empezar: la auditoría y puesta en marcha, la gestión del marketing o solo unos cuantos ajustes. Si después me encargas la gestión del marketing, te descuento 153 € (el 77 % del precio de la consulta) de la primera factura.</p>
       </div>
     </div>
   </div>
@@ -649,10 +805,10 @@ header.site .menu .m-cta{display:none}
   <div class="w">
     <h2>Preguntas sobre la gestión del marketing</h2>
     <details><summary>¿Qué es la gestión del marketing de tu empresa?</summary><p>La gestión del marketing de tu empresa significa que una sola persona lleva el marketing de tu negocio cada mes: fija objetivos, gestiona la publicidad, mejora la web, escribe los emails y te rinde cuentas con cifras. Es, en la práctica, una directora de marketing externa, lo que también se llama CMO fraccional.</p></details>
-    <details><summary>¿En qué se diferencia el growth marketing con IA?</summary><p>El growth marketing con IA se diferencia en que la IA hace el trabajo repetitivo desde el primer día: informes, recogida de datos, borradores de textos y seguimiento de precios de la competencia. Yo marco las tareas, reviso el resultado y decido, así que mi tiempo y el de tu equipo se dedican a probar ideas y crecer, no a la rutina.</p></details>
-    <details><summary>¿Cuánto cuesta la gestión del marketing?</summary><p>La gestión del marketing cuesta 2.400 € al mes los 3 primeros meses. Es la fase de arranque: reviso tus números, evalúo a tu equipo, configuro la analítica y los informes y pongo en marcha los primeros cambios. Después cuesta 1.800 € al mes. Con un contrato de 6 a 12 meses, el precio de 1.800 € al mes queda fijo durante todo el contrato y no sube. Empezamos con una consulta de una hora por 199 €: si después me encargas la gestión del marketing, te descuento 153 € (el 77 % del precio de la consulta) de la primera factura. La inversión en publicidad se paga aparte.</p></details>
+    <details><summary>¿En qué se diferencia el growth marketing con IA?</summary><p>El growth marketing con IA se diferencia en que la IA hace el trabajo repetitivo desde el primer día: informes, recogida de datos, borradores de textos y seguimiento de precios de la competencia. Yo marco las tareas, reviso el resultado y decido, así que mi tiempo y el de tu equipo se dedican a probar ideas y crecer.</p></details>
+    <details><summary>¿Cuánto cuesta la gestión del marketing?</summary><p>La gestión del marketing cuesta 2.400 € al mes los 3 primeros meses. Es la fase de arranque: reviso tus números, evalúo a tu equipo, configuro la analítica y los informes y pongo en marcha los primeros cambios. Después cuesta 1.800 € al mes. Con un contrato de 6 a 12 meses, el precio de 1.800 € al mes queda fijo durante todo el contrato y no sube. Empezamos con una consulta de una hora por 199 €: si después me encargas la gestión del marketing, te descuento 153 € (el 77 % del precio de la consulta) de la primera factura. La inversión en publicidad se paga aparte.</p></details>
     <details><summary>¿Cuál es la duración mínima?</summary><p>La duración mínima es de 3 meses. El crecimiento tarda en notarse en los números: el primer mes lo dedico a revisar y ponerlo todo en marcha, y a partir de ahí se ve qué funciona.</p></details>
-    <details><summary>¿Necesito una auditoría antes?</summary><p>No necesitas una auditoría previa: la revisión de tus números forma parte del primer mes. Si ya hiciste conmigo la auditoría y puesta en marcha de 6 semanas, seguimos donde terminó la auditoría, sin un mes de revisión, y la auditoría cuenta como parte de los 3 primeros meses: no pagas dos veces lo mismo; por esos 3 meses pagas 3.600 € más, no 7.200 €.</p></details>
+    <details><summary>¿Necesito una auditoría antes?</summary><p>No necesitas una auditoría previa: la revisión de tus números forma parte del primer mes. Si ya hiciste conmigo la auditoría y puesta en marcha de 6 semanas, seguimos donde terminó la auditoría, sin un mes de revisión, y la auditoría cuenta como parte de los 3 primeros meses: no pagas dos veces lo mismo; por esos 3 meses pagas 3.600 € más, no 7.200 €.</p></details>
     <details><summary>¿Con quién voy a hablar?</summary><p>Vas a hablar directamente conmigo todo el tiempo, desde los números, los objetivos y el plan del principio hasta los informes de cada mes. Yo dirijo el trabajo y respondo de los resultados.</p></details>
     <details><summary>¿Con qué me quedo si dejamos de trabajar juntos?</summary><p>Si dejamos de trabajar juntos, te quedas con todo: cuentas de publicidad, analítica, informes, los agentes de IA y sus instrucciones. Lo configuro todo en tus propias cuentas.</p></details>
   </div>
@@ -671,7 +827,7 @@ header.site .menu .m-cta{display:none}
       <div class="row2">
         <label>Qué te interesa
           <select name="Interés">
-            <option>Consulta, 1 hora (199 €)</option>
+            <option>Consulta, 1 hora (199 €)</option>
             <option>Auditoría de marketing</option>
             <option selected>Gestión del marketing</option>
             <option>Marketing que aprende de tus datos</option>
@@ -681,10 +837,10 @@ header.site .menu .m-cta{display:none}
         <label>Gasto mensual en marketing
           <select name="Presupuesto">
             <option>No lo sé</option>
-            <option>Menos de 1.000 €</option>
-            <option>1.000 – 5.000 €</option>
-            <option>5.000 – 20.000 €</option>
-            <option>Más de 20.000 €</option>
+            <option>Menos de 1.000 €</option>
+            <option>1.000 – 5.000 €</option>
+            <option>5.000 – 20.000 €</option>
+            <option>Más de 20.000 €</option>
           </select></label>
       </div>
       <label>Cuéntame qué necesitas *<textarea name="Tarea" required placeholder="A qué te dedicas, qué has probado, qué te preocupa"></textarea></label>
@@ -760,6 +916,7 @@ requestAnimationFrame(f)}requestAnimationFrame(f)})();
 (function(){const F=[...document.querySelectorAll('.find')];const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){F.forEach((el,i)=>setTimeout(()=>el.classList.add('on'),400+i*900));io.disconnect()}},{threshold:.35});const ph=document.querySelector('figure.photo');if(ph)io.observe(ph)})();
 </script>
 <script src="/form.js" defer></script>
+<script src="/alerts.js" defer></script>
 <script src="/hubnav.js" defer></script>
 </body>
 </html>

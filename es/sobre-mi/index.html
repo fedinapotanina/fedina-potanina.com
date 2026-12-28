@@ -20,7 +20,7 @@
 <meta property="og:locale" content="es_ES">
 <meta property="og:image" content="https://fedina-potanina.com/img/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@500&family=Geologica:wght@400;500&family=Golos+Text:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
@@ -281,6 +281,158 @@ header.top .nav a{margin-left:26px}
 @media(max-width:860px){.lang{top:14px;right:12px}}
 </style>
 <script src="/consent.js" defer></script>
+<style id="clean">/* 28.12.2026: снимаем «нейрослоп» (список из 20 признаков), сайт остается сиреневым.
+   Оставлено по решению Насти: скругление, тонкая обводка и легкая тень у карточек, стеклянная картинка abs3.jpg.
+   Плюс правки дизайнера (5 быстрых побед + заливка только у главного, цены не рвутся, сиреневые подписи на стекле).
+   Цвет: сплошной сиреневый #6B5BFF и светлый #F1EEFF, без градиентов. Шрифт: только Geist.
+   Подключается последним стилем (id=clean) на всех страницах через apply_chrome.py. */
+
+/* переменные: один акцент, один шрифт, без кремового */
+*{--accent:#6B5BFF!important;--soft:#fff!important;--fm:'Geist',sans-serif!important;--fd:'Geist',sans-serif!important;--fb:'Geist',sans-serif!important}
+body,body *:not(svg):not(svg *){font-family:'Geist',sans-serif!important}
+
+/* 1. градиенты: ни в фоне, ни в тексте */
+*:not(select),*::before,*::after{background-image:none!important}
+.grad,h1 span,h2 em,h2 span,.keep h3{color:inherit!important;-webkit-text-fill-color:currentColor!important;animation:none!important;font-style:normal!important}
+.keep h3{color:#fff!important;-webkit-text-fill-color:#fff!important}
+#aurora,.chat::before,.chat:before{display:none!important}
+.hero{background:#F1EEFF!important}
+footer.site{background:#fff!important}
+
+/* 2. тени: огромных нет, у карточек легкая (ниже) */
+*,*::before,*::after{box-shadow:none!important;text-shadow:none!important}
+.chip{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+
+/* 3. скругления: карточки 16px, кнопки-таблетки, поля 8px */
+body *:not(form):not(form *){border-radius:0!important}
+.route .r,.svc article,.konsult,.price .card,.pipe .ph,.cards div,.case-num,.pgroups>div,.fixes>div,.case,.pipe .pre,.pipe .next,.case-num .bar i{border-radius:16px!important}
+.svc .price-line{border-radius:12px!important}
+.btn,.btn-me,a.cta,.cta,button,form button{border-radius:999px!important}
+form input:not([type=checkbox]):not([type=radio]),form select,form textarea,form .dd *{border-radius:8px!important}
+
+/* 4. обводки и тонкие линии над заголовками у блоков убираем (форма, FAQ, таблицы остаются) */
+main *:not(form):not(form *):not(details):not(summary):not(table):not(thead):not(tbody):not(tr):not(th):not(td):not(hr):not(blockquote),
+main section,section.svc-sec,section.faq,section.final{border:0!important}
+
+/* 5. карточки: обычные белые с тонкой сиреневой обводкой и легкой тенью; заливка только у главного */
+.route .r,.svc article,.pgroups>div,.tiles>div,.r0,.r1,.r2,.r3,.s1,.s2,.s3{--c:#6B5BFF!important;--bg:#F1EEFF!important}
+.route .r,.svc article,.pipe .ph,.cards div,.pgroups>div,.fixes>div,.case,.price .card:not(.main),.pipe .pre,.pipe .next{background:#fff!important;border:1px solid #E4DFFC!important}
+.good,.route .good,.fix .good,.pgroups li,.chip{background:transparent!important}
+.route .r,.svc article,.konsult,.price .card,.pipe .ph,.cards div,.case,.pgroups>div,.fixes>div{box-shadow:0 1px 2px rgba(30,25,60,.04),0 10px 24px -14px rgba(30,25,60,.18)!important}
+/* главное в разделе: светло-сиреневая заливка */
+.konsult,.price .card.main,.case-num,.svc .price-line{background:#F1EEFF!important;border:1px solid #E4DFFC!important}
+.svc .price-line{border:0!important}
+#korotko .w{background:#F1EEFF;border-radius:24px!important;padding:32px 40px!important;box-sizing:border-box}
+#korotko li{font-size:18px}
+/* одна карточка на страницу сплошным сиреневым: «Внедрение» на аудите, «Маркетолог с ИИ-агентами» на ведении */
+.pipe .key,section:has(+ #ekonomiya) .cards>div:last-child{background:#6B5BFF!important;border-color:#6B5BFF!important;color:#fff!important}
+.pipe .key p,.pipe .key .wk,.pipe .key h3,section:has(+ #ekonomiya) .cards>div:last-child h3,section:has(+ #ekonomiya) .cards>div:last-child p{color:#fff!important}
+.good,.route .good,.fix .good,.pipe .end .wk,.pipe .p2 .wk{color:#333!important}
+.case .more,.case .more i{color:#6B5BFF!important}
+.case-num .bar b{color:#111!important}
+.case-num .bar i{background:#6B5BFF!important}
+.case-num .b2 i{background:#C9C0FF!important}
+.route .r:hover,.svc article:hover,.case:hover,.pgroups>div:hover,.pipe .ph:hover,.find:hover,.fix:hover{transform:none!important}
+.pipe .span{display:none!important}
+
+/* стеклянные карточки на картинке (вернули 28.12), подписи сиреневые */
+.find{background:rgba(255,255,255,.72)!important;backdrop-filter:blur(18px) saturate(160%)!important;-webkit-backdrop-filter:blur(18px) saturate(160%)!important;border:1px solid rgba(255,255,255,.9)!important;box-shadow:0 20px 50px rgba(30,25,60,.12),inset 0 1px 0 #fff!important;border-radius:16px!important}
+.find b,.find.warn b{color:#6B5BFF!important;font-size:14px!important;font-weight:500!important}
+
+/* кнопки сиреневые */
+.btn,a.cta,header.site .cta,footer.site .cta,form button[type=submit],form .btn{background:#6B5BFF!important;color:#fff!important;border:0!important}
+.btn:hover,a.cta:hover,header.site .cta:hover,footer.site .cta:hover,form button[type=submit]:hover{background:#5A4AF0!important}
+
+/* 6. иконки, цветные точки, номера шагов 01-03 */
+.ico,.svc .ico,.pgroups .pic,.chip i,.find b::before,.find b:before,.fix .bad::before,.fix .bad:before,.pgroups li::before,.pgroups li:before,.steps div::before,.steps div:before{display:none!important}
+
+/* 7. подписи капсом над заголовками убираем; подписи внутри блоков обычным текстом, тише заголовков */
+.kicker,.me-k,.hero .kicker{display:none!important}
+*{text-transform:none!important}
+.find b,.good b,.route .good b,.tag,.case .tag,dl dt,.keep .n,.case-num small,.pipe .wk,.msg .who,.ptag,.chat .note,
+header.site .brand small,footer.site h4,header.site .langs{letter-spacing:0!important}
+.good b,.route .good b,.fix .good b,.tag,.case .tag,.case-num small,.pipe .wk,.ptag{font-size:14px!important;font-weight:500!important;color:#6B5BFF!important}
+dl dt{font-size:15px!important;font-weight:500!important;color:#111!important}
+.keep .n{font-size:14px!important;font-weight:500!important;color:#A99CFF!important}
+footer.site h4{font-size:14px!important;font-weight:600!important}
+.steps .key h3{color:inherit!important}
+.hero .chip:not(:has(a)){display:none!important}
+.chip{display:block!important;border:0!important;padding:0!important;font:400 15px 'Geist',sans-serif!important;letter-spacing:0!important;color:#5E5E5E!important}
+
+/* ===== дизайнер, быстрая победа 1: вес заголовков ===== */
+main h2{font-weight:500!important;font-size:clamp(34px,4.4vw,56px)!important;line-height:1.05!important;letter-spacing:-.03em!important}
+main h3{font-weight:500!important;font-size:22px!important;line-height:1.25!important;letter-spacing:-.01em!important}
+.steps h3,.cards h3,.tiles h3,.mods h3,.fixes .bad,.fix .bad,.route .bad{font-weight:500!important;font-size:20px!important;color:#111!important;letter-spacing:-.01em!important}
+.keep h3{font-size:clamp(24px,2.2vw,30px)!important}
+section.faq summary{font-weight:500!important;font-size:20px!important}
+
+/* быстрая победа 2: главная цена крупная сиреневая, вторая черная и меньше */
+.sum{font-weight:500!important;letter-spacing:-.03em!important;line-height:1!important}
+.sum small{font-size:16px!important;font-weight:400!important;color:#5E5E5E!important;letter-spacing:0!important;white-space:nowrap!important}
+.konsult .sum,.price .card.main .sum{font-size:64px!important;color:#6B5BFF!important}
+.price .card.main .sum~.sum{font-size:48px!important;color:#111!important}
+.price .card:not(.main) .sum{font-size:48px!important;color:#111!important}
+#ekonomiya .card:not(.main) .sum{font-size:36px!important;font-weight:400!important;color:#5E5E5E!important}
+.svc .price-line b{font-size:28px!important;font-weight:500!important;color:#6B5BFF!important;line-height:1.15!important}
+.svc .s2 .price-line b{font-size:20px!important}
+.svc .s3 .price-line b{font-size:20px!important;color:#111!important}
+
+/* быстрая победа 3: пример отчета на «Ведении» виден и в палитре сайта */
+.chat.rev{opacity:1!important;transform:none!important}
+.chat{background:#F1EEFF!important;border:1px solid #E4DFFC!important;border-radius:24px!important;color:#111!important}
+.chat .bar i{background:#C9C0FF!important;border-radius:50%!important}
+.chat .msg{background:#fff!important;color:#111!important;font-size:16px!important;border:0!important;border-radius:16px!important}
+.chat .msg.u{background:#6B5BFF!important;color:#fff!important}
+.chat .who{font-size:14px!important;font-weight:500!important;color:#6B5BFF!important}
+.chat .caret{background:#6B5BFF!important}
+.chat .note{color:#5E5E5E!important;font-size:13px!important}
+
+/* быстрая победа 5: форма главный блок страницы */
+section.final .form{background:#F1EEFF;border-radius:32px!important;padding:56px 64px!important;max-width:840px;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box}
+section.final .form input:not([type=checkbox]):not([type=radio]),section.final .form select,section.final .form textarea{background:#fff!important;border:1px solid #E4DFFC!important}
+section.final .form input:not([type=checkbox]):not([type=radio]),section.final .form select{min-height:52px}
+section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!important;font-weight:500!important}
+
+/* быстрая победа 4: телефон */
+@media(max-width:980px){
+  header.site .right .cta{display:inline-flex!important;align-items:center;height:40px;padding:0 16px!important;font-size:15px!important;font-weight:500!important;white-space:nowrap}
+  header.site:not(.open) .in{flex-wrap:nowrap!important}
+  header.site.open .right .cta{display:none!important}
+  header.site .menu .m-cta{background:#6B5BFF!important;color:#fff!important;border-radius:999px!important}
+}
+@media(max-width:420px){
+  header.site .brand{font-size:16px!important;white-space:nowrap}
+  header.site .right .cta{padding:0 14px!important;font-size:14px!important;height:38px}
+  header.site:not(.open) .in{gap:10px!important}
+}
+@media(max-width:700px){
+  .hero h1{font-size:44px!important;line-height:1!important}
+  .hub-hero h1{font-size:40px!important}
+  main h2{font-size:30px!important}
+  main h3{font-size:20px!important}
+  main .btn,main .btn-me,.hero .btn,.hero .btn-me{display:flex!important;width:100%!important;box-sizing:border-box;justify-content:center;align-items:center;white-space:nowrap;min-height:60px;padding:0 20px!important;font-size:17px!important;font-weight:500!important}
+  .konsult .sum,.price .card.main .sum{font-size:44px!important}
+  .price .card.main .sum~.sum,.price .card:not(.main) .sum{font-size:36px!important}
+  section.final .form{padding:24px 20px!important;border-radius:24px!important}
+  section.final .form button.btn{width:100%;min-width:0}
+  #korotko .w{padding:24px 20px!important}
+}
+
+/* 28.12: облако сигналов на стеклянной картинке вместо трех карточек и подписи «пример того, как выглядит работа» */
+.alerts{position:absolute;inset:0;pointer-events:none}
+.al{position:absolute;left:var(--x);top:var(--y);width:min(380px,44%);box-sizing:border-box;padding:14px 18px 15px;
+  background:rgba(255,255,255,.8)!important;backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);
+  border:1px solid rgba(255,255,255,.95)!important;border-radius:16px!important;box-shadow:0 18px 44px rgba(30,25,60,.14)!important;
+  font-size:16px;line-height:1.35;color:#111;opacity:0;transform:translateY(-70vh) rotate(var(--r));
+  transition:transform .9s cubic-bezier(.3,1.25,.5,1),opacity .3s,top .7s cubic-bezier(.2,.7,.1,1),left .7s cubic-bezier(.2,.7,.1,1),width .7s cubic-bezier(.2,.7,.1,1),border-color .4s}
+.al.in{opacity:1;transform:translateY(0) rotate(var(--r))}
+.al.done{left:var(--fx);top:var(--fy);width:var(--fw);transform:none;border-color:#E4DFFC!important}
+.al i{display:flex;align-items:center;gap:8px;font-style:normal;font-size:13px;font-weight:500;color:#5E5E5E;margin-bottom:4px}
+.al i::before{content:"";width:8px;height:8px;border-radius:50%;background:#B9B4C8;flex:none}
+.al.done i{color:#6B5BFF}.al.done i::before{background:#6B5BFF}
+.al .s{display:none}.al.done .p{display:none}.al.done .s{display:block}
+@media(max-width:700px){figure.photo:has(.alerts){height:600px!important}.al{width:88%}.al:nth-child(n+5){display:none}}
+</style>
 </head>
 <body>
 <header class="site" id="top">
@@ -318,8 +470,8 @@ header.top .nav a{margin-left:26px}
     <div>
       <p class="me-k">sobre mí</p>
       <h1>Anastasia <span class="grad">Fedina</span></h1>
-      <p class="role">Marketing que hace crecer las ventas,<br>con agentes de IA y 20 años de experiencia</p>
-      <p class="facts">Growth marketing · los últimos 7 años he dirigido el marketing y el producto en comercio electrónico internacional</p>
+      <p class="role">Growth marketing:<br>marketing que hace crecer tus ventas</p>
+      <p class="facts">20 años de experiencia · los últimos 7 años he dirigido el marketing y el producto en comercio electrónico internacional</p>
       <a class="btn-me" href="/es/#anketa">Revisar mi marketing <i>→</i></a>
     </div>
   </div>
@@ -331,7 +483,7 @@ header.top .nav a{margin-left:26px}
     <p>Llámame Ana. Llevo el marketing de pequeñas y medianas empresas junto con mis agentes de IA: ellos se encargan de la rutina, y las decisiones, la revisión y la responsabilidad del resultado son cosa mía. Los agentes recogen datos, cuadran las cifras y preparan informes, artículos SEO, emails, posts para redes sociales y landing pages siguiendo mis reglas: con la voz de la marca y con los hechos comprobados.</p>
     <p>Empiezo con una auditoría de marketing para encontrar dónde se pierde el dinero. Después pongo en marcha yo misma las soluciones: marco objetivos, lanzo, mido y apago lo que no sale rentable. Para la empresa, eso supone contar con una directora de marketing sin tenerla en plantilla.</p>
     <p>Este mismo sistema puedo configurarlo para tu web: los agentes apuntan qué ha funcionado y qué no, y lo tienen en cuenta la próxima vez. Si tienes gente de marketing en el equipo, les enseño a encargar tareas a los agentes y a revisar su trabajo.</p>
-    <p>Para mí el marketing es un sistema: hipótesis que compruebo y pasos probados que siguen en marcha. Doy una tarea por terminada cuando el resultado se ve en los números, no cuando está lista la presentación. Hago el trabajo yo misma y trato directamente con el dueño del negocio. Hablo ruso, inglés y español.</p>
+    <p>Para mí el marketing es un sistema: hipótesis que compruebo y pasos probados que siguen en marcha. Doy una tarea por terminada cuando el resultado se ve en los números. Hago el trabajo yo misma y trato directamente con el dueño del negocio. Hablo ruso, inglés y español.</p>
     <p>Desde 2017 tengo una pequeña consultoría propia: asesoro y hago auditorías de marketing para startups y proyectos personales. Ahora quiero convertirla en mi negocio principal.</p>
     <p>Si necesitas a alguien que descubra dónde estás perdiendo dinero, lo compruebe con datos, lance lo que es rentable, apague lo que no y lleve la IA a tu día a día, esa soy yo.</p>
   </div>
@@ -340,10 +492,10 @@ header.top .nav a{margin-left:26px}
 <section class="prose">
   <div class="w narrow">
     <h2>Lo que he hecho hasta ahora</h2>
-    <p>Durante los últimos siete años he dirigido el marketing y el producto en comercio electrónico internacional, en una empresa con tres marcas. Llegué a principios de 2019, cuando la empresa apenas empezaba a montar su marketing, y a finales de ese año ya lo dirigía. En 2025 la empresa gestionó 2,5 veces más paquetes que en 2018, antes de mi llegada, y 2025 fue el mejor año de su historia. La empresa superó el COVID y un fuerte golpe en su mercado. Cuando se fue un gran cliente mayorista, en menos de un año recuperé su volumen: en 2026 llegaron al almacén más paquetes de clientes que en 2025, el año récord. Los clientes mayoristas (a partir de 100 paquetes al año) eran fieles: el 96 % seguía con la empresa al año siguiente.</p>
-    <p>Lancé desde cero dos de las tres marcas, y una de ellas llegó al 65 % de todos los envíos del grupo. La empresa no tenía product manager, así que también llevé el producto: nuevas páginas de inicio, un área de cliente rediseñada, un programa de fidelización con niveles, cashback y logros, las subastas de eBay y la opción de pagar el producto y el envío en una sola compra.</p>
-    <p>Los clientes empezaron a volver más a menudo: el porcentaje de los que repiten en el plazo de un año creció del 36 % en 2018 al 49 % en 2025. Los emails y el retargeting ayudaban a los recién llegados a hacer su segundo pedido, y el 48 % de los clientes nuevos pasó a enviar un segundo paquete en su primer año, 10 puntos más que antes de mi llegada.</p>
-    <p>El dinero a menudo se pierde justo al final, en el pago. En la página donde el cliente recargaba su saldo para pagar un pedido o el envío, empecé a mostrar el tipo de cambio, todas las comisiones y el importe final. El porcentaje de pagos completados subió del 56 % al 69 %, y el de pagos fallidos bajó del 29 % al 19 %. Creé un proceso de alta y una formación específicos para revendedores (clientes que compran para revender): una vez que empezaban a trabajar, un cliente así enviaba 3,5 veces más paquetes que un particular.</p>
+    <p>Durante los últimos siete años he dirigido el marketing y el producto en comercio electrónico internacional, en una empresa con tres marcas. Llegué a principios de 2019, cuando la empresa apenas empezaba a montar su marketing, y a finales de ese año ya lo dirigía. En 2025 la empresa gestionó 2,5 veces más paquetes que en 2018, antes de mi llegada, y 2025 fue el mejor año de su historia. La empresa superó el COVID y un fuerte golpe en su mercado. Cuando se fue un gran cliente mayorista, en menos de un año recuperé su volumen: en 2026 llegaron al almacén más paquetes de clientes que en 2025, el año récord. Los clientes mayoristas (a partir de 100 paquetes al año) eran fieles: el 96 % seguía con la empresa al año siguiente.</p>
+    <p>Lancé desde cero dos de las tres marcas, y una de ellas llegó al 65 % de todos los envíos del grupo. La empresa no tenía product manager, así que también llevé el producto: nuevas páginas de inicio, un área de cliente rediseñada, un programa de fidelización con niveles, cashback y logros, las subastas de eBay y la opción de pagar el producto y el envío en una sola compra.</p>
+    <p>Los clientes empezaron a volver más a menudo: el porcentaje de los que repiten en el plazo de un año creció del 36 % en 2018 al 49 % en 2025. Los emails y el retargeting ayudaban a los recién llegados a hacer su segundo pedido, y el 48 % de los clientes nuevos pasó a enviar un segundo paquete en su primer año, 10 puntos más que antes de mi llegada.</p>
+    <p>El dinero a menudo se pierde justo al final, en el pago. En la página donde el cliente recargaba su saldo para pagar un pedido o el envío, empecé a mostrar el tipo de cambio, todas las comisiones y el importe final. El porcentaje de pagos completados subió del 56 % al 69 %, y el de pagos fallidos bajó del 29 % al 19 %. Creé un proceso de alta y una formación específicos para revendedores (clientes que compran para revender): una vez que empezaban a trabajar, un cliente así enviaba 3,5 veces más paquetes que un particular.</p>
     <p>En mi último año introduje agentes de IA en el marketing y enseñé al equipo a darles tareas. Los agentes recogían datos, hacían conciliaciones e informes y preparaban emails a clientes, artículos SEO y posts para redes sociales, mientras el equipo se dedicaba a las hipótesis, a entender a los clientes y a la estrategia. Solo en recogida de datos e informes, el equipo ahorraba hasta 8 horas de trabajo cada semana. Antes de irme, escribí para los agentes de IA un manual de diseño de las tres marcas en forma de servidor MCP: con él, los agentes montan páginas y pantallas del área de cliente a partir de plantillas comunes y las revisan ellos mismos antes de publicarlas.</p>
     <p>Muchas veces me han tocado productos difíciles de promocionar. En Mail.Ru Group fueron un correo gratuito, cuyo valor no se ve a simple vista, y un almacenamiento en la nube que llegó al mercado después de Yandex Disk, Google Drive e iCloud. Después vinieron los envíos internacionales, donde primero hay que explicarle al cliente qué son y para qué le sirven.</p>
   </div>
@@ -374,7 +526,7 @@ header.top .nav a{margin-left:26px}
 
 <section class="prose final-me">
   <div class="w narrow">
-    <p>Empieza con una consulta de una hora por 199 €: puedes reservarla <a href="/es/#anketa">con el formulario de la página principal</a>. Si después me encargas una auditoría, la gestión del marketing o la configuración del marketing que aprende de tus datos, te descuento 153 € (el 77 % del precio de la consulta) de la primera factura. Lo más cómodo es escribirme por <a href="https://t.me/fablethread">Telegram</a>, <a href="https://wa.me/34625775405">WhatsApp</a> o a <a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a>.</p>
+    <p>Empieza con una consulta de una hora por 199 €: puedes reservarla <a href="/es/#anketa">con el formulario de la página principal</a>. Si después me encargas una auditoría, la gestión del marketing o la configuración del marketing que aprende de tus datos, te descuento 153 € (el 77 % del precio de la consulta) de la primera factura. Lo más cómodo es escribirme por <a href="https://t.me/fablethread">Telegram</a>, <a href="https://wa.me/34625775405">WhatsApp</a> o a <a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a>.</p>
   </div>
 </section>
 </main>
