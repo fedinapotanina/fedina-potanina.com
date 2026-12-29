@@ -132,7 +132,7 @@
      "name": "¿Qué accesos necesita una auditoría de marketing?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Una auditoría de marketing necesita como mínimo las cuentas de publicidad y la analítica web. Si además me enseñas los contactos, las ventas, las compras repetidas y los costes, las conclusiones serán más precisas. Para la auditoría me basta con acceso de solo lectura, y pido permisos de edición solo donde vaya a poner algo en marcha."
+      "text": "Una auditoría de marketing necesita como mínimo las cuentas de publicidad y la analítica web. Si además me enseñas los contactos, las ventas, las compras repetidas y los costes, las conclusiones serán más precisas. Para la auditoría me basta con acceso de solo lectura, y pido permisos de edición solo donde vaya a poner algo en marcha. Si no tienes medición de ventas y tengo que configurarla, también necesitaré acceso a la web y al sistema donde registras los contactos y las ventas."
      }
     },
     {
@@ -148,7 +148,7 @@
      "name": "¿Cuánto cuesta una auditoría de marketing?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "La auditoría de marketing, con el plan y la puesta en marcha, cuesta 3.600 €. Es un precio fijo por las 6 semanas. Si después de los resultados decides que siga llevando tu marketing, la auditoría cuenta como parte de los 3 primeros meses: no pagas dos veces lo mismo. Por ejemplo, por los 3 primeros meses pagas 3.600 € más, no 7.200 €. Puedes empezar con una consulta de una hora por 199 €. Si después me encargas la auditoría, te descuento 153 € (el 77 % del precio de la consulta) de la primera factura."
+      "text": "La auditoría de marketing, con el plan y la puesta en marcha, cuesta 3.600 €. Es un precio fijo por las 6 semanas. Si después de los resultados decides que siga llevando tu marketing, la auditoría cuenta como parte de los 3 primeros meses: no pagas dos veces lo mismo. Puedes empezar con una consulta de una hora por 199 €. Si después me encargas la auditoría, la consulta te sale con un 77 % de descuento."
      }
     },
     {
@@ -180,7 +180,7 @@
      "name": "¿Revisas marketplaces, distribuidores y ventas offline?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No reviso marketplaces, ventas a través de distribuidores ni tiendas físicas. Hago la auditoría de marketing y llevo el marketing solo en canales online: web, publicidad, emails, redes sociales y analítica."
+      "text": "No reviso marketplaces, ventas a través de distribuidores ni tiendas físicas. Hago la auditoría y llevo el marketing solo en internet: web, publicidad, emails, redes sociales y analítica."
      }
     },
     {
@@ -613,9 +613,16 @@ body,body *:not(svg):not(svg *){font-family:'Geist',sans-serif!important}
 
 /* 1. градиенты: ни в фоне, ни в тексте */
 *:not(select),*::before,*::after{background-image:none!important}
-.grad,h1 span,h2 em,h2 span,.keep h3{color:inherit!important;-webkit-text-fill-color:currentColor!important;animation:none!important;font-style:normal!important}
+h2 em,h2 span,.keep h3{color:inherit!important;-webkit-text-fill-color:currentColor!important;animation:none!important;font-style:normal!important}
 .keep h3{color:#fff!important;-webkit-text-fill-color:#fff!important}
 #aurora,.chat::before,.chat:before{display:none!important}
+/* главный заголовок: один акцент градиентом, читаемый размер и межстрочный */
+h1 .grad{background-image:linear-gradient(100deg,#111 20%,#6B5BFF 50%,#C76B98 70%,#111 90%)!important;background-size:220% 100%!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important;animation:sheen 7s ease-in-out infinite!important;font-style:normal!important}
+@keyframes sheen{50%{background-position:100% 0}}
+@media(prefers-reduced-motion:reduce){h1 .grad{animation:none!important;background-position:40% 0!important}}
+.hero h1{letter-spacing:-.02em!important;line-height:1.04!important}
+.hub-hero h1{font-size:clamp(38px,4.4vw,60px)!important;max-width:1100px!important}
+.hub-hero h1 .grad{display:block}
 .hero{background:#F1EEFF!important}
 footer.site{background:#fff!important}
 
@@ -727,7 +734,7 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 }
 @media(max-width:700px){
   .hero h1{font-size:44px!important;line-height:1!important}
-  .hub-hero h1{font-size:40px!important}
+  .hub-hero h1{font-size:34px!important;line-height:1.08!important}
   main h2{font-size:30px!important}
   main h3{font-size:20px!important}
   main .btn,main .btn-me,.hero .btn,.hero .btn-me{display:flex!important;width:100%!important;box-sizing:border-box;justify-content:center;align-items:center;white-space:nowrap;min-height:60px;padding:0 20px!important;font-size:17px!important;font-weight:500!important}
@@ -752,6 +759,37 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 .al.done i{color:#6B5BFF}.al.done i::before{background:#6B5BFF}
 .al .s{display:none}.al.done .p{display:none}.al.done .s{display:block}
 @media(max-width:700px){figure.photo:has(.alerts){height:600px!important}.al{width:88%}.al:nth-child(n+5){display:none}}
+
+/* первый экран главной: ситуация клиента слева, фото справа */
+.hero-me{text-align:center!important;padding:72px 32px 80px!important}
+.hero-me .hm{position:relative;max-width:1180px;margin:0 auto;display:block}
+.hero-me .hm-txt{max-width:960px;margin:0 auto}
+.hero-me h1{margin:0 0 24px!important;max-width:none!important;font-size:clamp(40px,4.6vw,64px)!important;line-height:1.06!important}
+.hero-me h1 .grad{display:inline!important}
+.hero-me p{margin:0 auto 32px!important;max-width:640px!important;font-size:21px!important;line-height:1.5}
+.hero-me .hm-photo{margin:0;justify-self:end;width:100%;max-width:360px}
+.hero-me .hm-photo img{display:block;width:100%;height:auto;border-radius:16px!important}
+.hero-me figcaption{margin-top:12px;font-size:15px;color:#5E5E5E}
+@media(max-width:860px){
+  .hero-me{padding:28px 20px 44px!important}
+  .hero-me .hm{grid-template-columns:1fr;gap:22px}
+  .hero-me .hm-photo{order:-1;justify-self:start;display:flex;align-items:center;gap:14px;max-width:none}
+  .hero-me .hm-photo img{width:72px;height:72px;object-fit:cover;object-position:50% 18%;border-radius:999px!important;flex:none}
+  .hero-me figcaption{margin:0;font-size:16px;color:#111}
+  .hero-me h1{font-size:36px!important;line-height:1.08!important}
+  .hero-me p{font-size:18px!important}
+}
+
+/* карточки услуг: выгода первой строкой, цена обычным пунктом списка; консультация без крупной цены */
+.svc .gain{font-size:20px;line-height:1.4;color:#111;font-weight:500;margin:6px 0 20px}
+.konsult .sum{font-size:24px!important;color:#111!important;font-weight:500!important;line-height:1.3!important}
+.konsult .hook{color:#6B5BFF;font-size:18px;font-weight:500;margin-top:10px;line-height:1.35;max-width:340px}
+/* цена простым текстом, без крупных цифр (28.12) */
+.sum,.konsult .sum,.price .card.main .sum,.price .card.main .sum~.sum,.price .card:not(.main) .sum{font:500 20px/1.35 var(--fb)!important;letter-spacing:0!important;color:#111!important;margin:10px 0 8px!important}
+.sum small{font-size:inherit!important;font-weight:400!important;color:#5E5E5E!important;white-space:normal!important}
+/* заголовки внутренних страниц и статей как на главной, не 117px (28.12) */
+.hero:not(.hero-me) h1{font-size:clamp(36px,4.6vw,62px)!important;line-height:1.06!important;letter-spacing:-.02em!important}
+@media(max-width:860px){.hero:not(.hero-me) h1{font-size:34px!important;line-height:1.1!important}}
 </style>
 </head>
 <body>
@@ -762,19 +800,18 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
       <div class="dd-nav">
         <button type="button" aria-expanded="false" aria-haspopup="true">Servicios <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
         <div class="panel">
-          <a href="/es/#consulta"><b>Consulta</b><span>una hora sobre tu situación</span></a>
+          <a href="/es/#consulta"><b>Consulta</b><span>1 hora: miro tu marketing</span></a>
           <a href="/es/auditoria-de-marketing/" aria-current="page"><b>Auditoría de marketing</b><span>6 semanas: encuentro dónde se pierde dinero y lo arreglo</span></a>
           <a href="/es/marketing-de-crecimiento/"><b>CMO fraccional</b><span>gestión del marketing de tu empresa</span></a>
-          <a href="/es/marketing-que-aprende/"><b>Marketing que aprende de tus datos, con agentes de IA</b><span>un sistema basado en tus números</span></a>
+          <a href="/es/marketing-que-aprende/"><b>Marketing que aprende de tus datos</b><span>un sistema basado en tus números</span></a>
         </div>
       </div>
-      <a href="/es/#casos">Casos</a>
       <a href="/es/blog/">Blog</a>
       <a href="/es/sobre-mi/">Sobre mí</a>
       <a class="m-cta" href="/es/#anketa">Hablemos de tu proyecto</a>
     </nav>
     <div class="right">
-      <nav class="langs lang" aria-label="Idioma"><a href="https://fedina-potanina.ru/marketingovyj-audit/" hreflang="ru" lang="ru">RU</a><a href="/en/marketing-audit/" hreflang="en" lang="en">EN</a><span>ES</span></nav>
+      <nav class="langs lang" aria-label="Idioma"><a href="https://fedina-potanina.ru/" hreflang="ru" lang="ru">RU</a><a href="/en/" hreflang="en" lang="en">EN</a><span>ES</span></nav>
       <a class="cta" href="/es/#anketa">Hablemos de tu proyecto</a>
       <button class="burger" type="button" aria-label="Abrir el menú" aria-expanded="false"><i></i><i></i></button>
     </div>
@@ -782,40 +819,145 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 </header>
 
 <main>
-<div class="hero">
-  <canvas id="aurora" aria-hidden="true"></canvas>
-  <div class="kicker">consultoría de marketing para pymes</div>
-  <h1>Auditoría de<br><span class="grad">marketing</span></h1>
-  <p>Encuentro dónde pierde dinero tu marketing y en 6 semanas lo arreglo yo misma.</p>
-  <a class="btn" href="#anketa">Háblame de tu negocio</a>
-  <small>Primero un formulario corto, luego una consulta de 199 €</small>
-</div>
+<!--hero:start--><style id="hx5">
+.hx5{position:relative;background:#E6E0FF;overflow:hidden;isolation:isolate;padding:104px 32px 112px;text-align:center}
+.hx5 .wp5{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.65}
+.hx5 .wp5m{display:none}
+.hx5::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 38% 56% at 50% 52%,rgba(230,224,255,1) 0%,rgba(230,224,255,.92) 55%,rgba(230,224,255,0) 100%)}
+.hx5 .hx-txt{position:relative;z-index:2;max-width:720px;margin:0 auto}
+.hx5 h1{font-family:'Geist',sans-serif!important;font-weight:500!important;letter-spacing:-.035em!important;color:#111;margin:0 0 22px!important;max-width:none!important;font-size:clamp(40px,4.6vw,66px)!important;line-height:1.05!important}
+.hx5 h1 .grad{display:inline!important}
+.hx5 .hx-txt p{color:#333;font-size:20px!important;line-height:1.5!important;margin:0 auto 30px!important;max-width:600px}
+.hx5 .btn{min-width:0!important;min-height:0!important;padding:18px 34px!important;font-size:18px!important;border-radius:999px!important;transition:background .2s,transform .2s}
+.hx5 .btn:hover{background:#5A4AF0!important;transform:translateY(-1px)}
+@media (prefers-reduced-motion:reduce){.hx5 *{transition:none!important}}
+@media(max-width:800px){
+ .hx5{padding:56px 20px 64px}
+ .hx5 .wp5{display:none}.hx5 .wp5m{display:block}
+ .hx5::after{background:radial-gradient(ellipse 75% 42% at 50% 46%,rgba(230,224,255,.9) 0%,rgba(230,224,255,.6) 60%,rgba(230,224,255,0) 100%)}
+ .hx5 h1{font-size:36px!important;line-height:1.08!important}.hx5 .hx-txt p{font-size:18px!important}
+ .hx5 .btn{width:100%;text-align:center;box-sizing:border-box}
+}
 
-<figure class="photo"><img src="/img/abs3.jpg" alt="Auditoría de marketing con IA: paneles de interfaz de cristal" width="1600" height="900" fetchpriority="high">
-  <div class="alerts" aria-hidden="true">
-    <div class="al" style="--x:4%;--y:8%;--r:-6deg"><i>Publicidad</i><span class="p">Pagas publicidad, pero no llegan más clientes</span><span class="s">Apago los anuncios que sobran y paso el presupuesto a canales que traen clientes</span></div>
-    <div class="al" style="--x:31%;--y:3%;--r:5deg"><i>Web</i><span class="p">Hay visitas, pero casi nadie te contacta</span><span class="s">Encuentro las páginas en las que se va la gente y las rehago</span></div>
-    <div class="al" style="--x:13%;--y:30%;--r:3deg"><i>Compras repetidas</i><span class="p">Los clientes compran una vez y no vuelven</span><span class="s">Escribo y configuro emails para que los clientes vuelvan a comprar</span></div>
-    <div class="al" style="--x:39%;--y:25%;--r:-4deg"><i>Promociones</i><span class="p">Los descuentos y las promociones se comen el beneficio</span><span class="s">Calculo lo que te cuesta cada pedido y te enseño qué promociones dan pérdidas</span></div>
-    <div class="al" style="--x:6%;--y:52%;--r:5deg"><i>Analítica</i><span class="p">No sabes qué publicidad trae ventas</span><span class="s">Te enseño qué publicidad trae clientes y cuál no</span></div>
-    <div class="al" style="--x:33%;--y:49%;--r:-3deg"><i>Configuración</i><span class="p">Tu responsable de marketing se fue. ¿Qué dejó configurado?</span><span class="s">Averiguo qué está configurado y dónde, y te explico qué parte funciona</span></div>
+.hx5 .gr5{position:absolute;inset:0;z-index:1;pointer-events:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .25  0 0 0 0 .2  0 0 0 0 .5  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");opacity:.35;mix-blend-mode:soft-light}
+.hx5-mesh::after,.hx5-grid::after,.hx5-curve::after{background:radial-gradient(ellipse 36% 52% at 50% 52%,rgba(246,244,255,.95) 0%,rgba(246,244,255,.7) 50%,rgba(246,244,255,0) 100%)!important}
+
+.hx5-mesh{background:#EEEAFF}
+.hx5-mesh .ms{position:absolute;inset:-30%;z-index:0;pointer-events:none;
+ background:radial-gradient(closest-side at 22% 28%,rgba(143,130,255,.55),transparent),
+ radial-gradient(closest-side at 80% 22%,rgba(150,185,255,.5),transparent),
+ radial-gradient(closest-side at 76% 78%,rgba(242,168,208,.55),transparent),
+ radial-gradient(closest-side at 26% 80%,rgba(196,180,255,.55),transparent);
+ filter:blur(30px);animation:ms5 26s ease-in-out infinite alternate}
+@keyframes ms5{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(3%,-2%) rotate(8deg)}100%{transform:translate(-3%,2%) rotate(-6deg)}}
+
+.hx5-grid{background:#ECE8FF}
+.hx5-grid .gd{position:absolute;inset:0;z-index:0;pointer-events:none;
+ background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:56px 56px;background-position:center center;
+ -webkit-mask-image:radial-gradient(ellipse 75% 85% at 50% 50%,#000 30%,transparent 100%);mask-image:radial-gradient(ellipse 75% 85% at 50% 50%,#000 30%,transparent 100%);opacity:.9}
+.hx5-grid .gw{position:absolute;left:50%;top:46%;width:900px;height:520px;transform:translate(-50%,-50%);z-index:0;pointer-events:none;
+ background:radial-gradient(closest-side,rgba(143,130,255,.38),rgba(199,107,152,.12) 60%,transparent);filter:blur(20px)}
+
+.hx5-curve{background:#fff}
+.hx5-curve .cv5{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.hx5-curve .cv5m{display:none}
+@media(max-width:800px){.hx5-curve .cv5d{display:none}.hx5-curve .cv5m{display:block}}
+.hx5-curve .ln{stroke-dasharray:100;stroke-dashoffset:100;animation:ln5 2.2s cubic-bezier(.3,.6,.2,1) .2s forwards}
+.hx5-curve .ar{opacity:0;animation:fd5 1.2s ease 1.2s forwards}
+.hx5-curve .dt{opacity:0;animation:fd5 .5s ease forwards}
+@keyframes ln5{to{stroke-dashoffset:0}}
+.hx5-curve .br{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);animation:br5 .9s cubic-bezier(.3,.7,.2,1) forwards}
+@keyframes br5{to{transform:scaleY(1)}}
+@keyframes fd5{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.hx5-curve .br{transform:none}.hx5-curve .ln{stroke-dashoffset:0}.hx5-curve .ar,.hx5-curve .dt{opacity:1}}
+.hx h1 .grad{background-image:linear-gradient(100deg,#6B5BFF 0%,#8F82FF 45%,#C76B98 100%)!important;background-size:100% 100%!important;background-position:0 0!important}.hx5 .hx-txt p{max-width:720px;text-wrap:balance}</style>
+<div class="hx hx6 hx6-rise"><div class="hx-txt"><h1>Auditoría de <span class="grad">marketing</span></h1><p>Encuentro dónde pierde dinero tu marketing y en 6 semanas lo arreglo yo misma.</p><a class="btn" href="#anketa">Háblame de tu negocio</a></div><div class="g6"><svg class="g6d" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g6sd" x1="0" x2="1"><stop offset="0" stop-color="#C9C0FF"/><stop offset=".55" stop-color="#6B5BFF"/><stop offset="1" stop-color="#C76B98"/></linearGradient><linearGradient id="g6ad" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#8F82FF" stop-opacity=".22"/><stop offset="1" stop-color="#6B5BFF" stop-opacity="0"/></linearGradient><linearGradient id="g6bd" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#C9C0FF" stop-opacity=".75"/><stop offset="1" stop-color="#F1EEFF" stop-opacity=".05"/></linearGradient><filter id="g6gd" x="-5%" y="-30%" width="110%" height="160%"><feGaussianBlur stdDeviation="9"/></filter></defs><path class="ar" d="M0 285.0 C 365.8 279.9, 620.6 255.9, 842.4 204.9 S 1196.6 69.9, 1440 27.9 L1440 300 L0 300 Z" fill="url(#g6ad)"/><path class="ln" pathLength="100" d="M0 285.0 C 365.8 279.9, 620.6 255.9, 842.4 204.9 S 1196.6 69.9, 1440 27.9" fill="none" stroke="url(#g6sd)" stroke-width="12" filter="url(#g6gd)" opacity=".5"/><path class="ln" pathLength="100" d="M0 285.0 C 365.8 279.9, 620.6 255.9, 842.4 204.9 S 1196.6 69.9, 1440 27.9" fill="none" stroke="url(#g6sd)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="g6m" viewBox="0 0 390 210" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g6sm" x1="0" x2="1"><stop offset="0" stop-color="#C9C0FF"/><stop offset=".55" stop-color="#6B5BFF"/><stop offset="1" stop-color="#C76B98"/></linearGradient><linearGradient id="g6am" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#8F82FF" stop-opacity=".22"/><stop offset="1" stop-color="#6B5BFF" stop-opacity="0"/></linearGradient><linearGradient id="g6bm" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#C9C0FF" stop-opacity=".75"/><stop offset="1" stop-color="#F1EEFF" stop-opacity=".05"/></linearGradient><filter id="g6gm" x="-5%" y="-30%" width="110%" height="160%"><feGaussianBlur stdDeviation="6"/></filter></defs><path class="ar" d="M0 199.5 C 99.1 195.9, 168.1 179.1, 228.1 143.4 S 324.1 48.9, 390 19.5 L390 210 L0 210 Z" fill="url(#g6am)"/><path class="ln" pathLength="100" d="M0 199.5 C 99.1 195.9, 168.1 179.1, 228.1 143.4 S 324.1 48.9, 390 19.5" fill="none" stroke="url(#g6sm)" stroke-width="9" filter="url(#g6gm)" opacity=".5"/><path class="ln" pathLength="100" d="M0 199.5 C 99.1 195.9, 168.1 179.1, 228.1 143.4 S 324.1 48.9, 390 19.5" fill="none" stroke="url(#g6sm)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div><!--hero:end-->
+<!--bs:start-->
+<style id="bs">
+.bs{padding:104px 0 112px;position:relative;background:#F5F5F7!important}
+.bs h2{margin:0 0 40px!important}
+.bs .bs-lead{max-width:680px;margin:-22px 0 40px;font-size:21px;line-height:1.45;color:#6E6E73}
+.bs .bs-stage{position:relative}
+.bs .bs-board{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;position:relative}
+.bs .bs-c{position:relative;background:#fff!important;border-radius:28px!important;padding:30px 30px 34px;
+ transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .5s ease}
+.bs .bs-c i{display:flex;align-items:center;gap:8px;font-style:normal;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A86A0;margin:0 0 14px;transition:color .4s}
+.bs .bs-c i::before{content:"";width:7px;height:7px;border-radius:50%!important;background:#C3BFD0!important;flex:none;transition:background .4s}
+.bs .bs-c .p{margin:0;font-size:20px;line-height:1.35;color:#1D1D1F;transition:font-size .5s,color .5s}
+.bs .bs-c .ln{display:block;height:2px;width:0;border-radius:2px!important;background:#8F82FF!important;margin:0;transition:width .6s .15s ease,margin .45s ease}
+.bs .bs-c .sw{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s .2s ease}
+.bs .bs-c .sw>div{overflow:hidden}
+.bs .bs-c .s{margin:0;font-size:22px;line-height:1.3;font-weight:600;letter-spacing:-.015em;color:#1D1D1F;opacity:0;transform:translateY(8px);transition:opacity .5s .4s,transform .5s .4s}
+.bs .bs-c.done i{color:#6B5BFF}
+.bs .bs-c.done i::before{background:#6B5BFF!important}
+.bs .bs-c.done .p{font-size:15px;color:#86868B}
+.bs .bs-c.done .ln{width:48px;margin:14px 0}
+.bs .bs-c.done .sw{grid-template-rows:1fr}
+.bs .bs-c.done .s{opacity:1;transform:none}
+.bs.js-on .bs-c{opacity:0;transform:translate(var(--dx),calc(var(--dy) - 90px)) rotate(var(--r))}
+.bs.js-on .bs-c.in{opacity:1;transform:translate(var(--dx),var(--dy)) rotate(var(--r))}
+.bs.js-on .bs-c.done{transform:none}
+@media(max-width:1000px){.bs .bs-board{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){
+ .bs{padding:64px 0 72px}
+ .bs h2{margin-bottom:26px!important}
+ .bs .bs-lead{font-size:17px;margin:-12px 0 26px}
+ .bs .bs-board{grid-template-columns:1fr;gap:12px}
+ .bs .bs-c{padding:24px 22px 26px;border-radius:24px!important}
+ .bs .bs-c .p{font-size:18px}
+ .bs .bs-c .s{font-size:19px}
+ .bs.js-on .bs-c{transform:translate(calc(var(--dx)/6),calc(var(--dy)/3 - 60px)) rotate(calc(var(--r)/2))}
+ .bs.js-on .bs-c.in{transform:translate(calc(var(--dx)/6),calc(var(--dy)/3)) rotate(calc(var(--r)/2))}
+ .bs.js-on .bs-c.done{transform:none}
+}
+@media (prefers-reduced-motion:reduce){.bs .bs-c,.bs .bs-c *{transition:none!important}}
+</style>
+<section class="bs">
+  <div class="w">
+    <h2>Qué cambia cuando empiezo contigo</h2>
+    <div class="bs-stage">
+    <div class="bs-board">
+      <div class="bs-c" style="--dx:58%;--dy:34%;--r:-7deg"><i>Publicidad</i><p class="p">Pagas publicidad, pero no llegan más clientes</p><span class="ln"></span><div class="sw"><div><p class="s">Apago los anuncios que sobran y paso el presupuesto a los que traen clientes</p></div></div></div>
+      <div class="bs-c" style="--dx:4%;--dy:46%;--r:5deg"><i>Web</i><p class="p">Hay visitas, pero casi nadie te contacta</p><span class="ln"></span><div class="sw"><div><p class="s">Encuentro las páginas en las que se va la gente y las rehago</p></div></div></div>
+      <div class="bs-c" style="--dx:-56%;--dy:30%;--r:-4deg"><i>Compras repetidas</i><p class="p">Los clientes compran una vez y no vuelven</p><span class="ln"></span><div class="sw"><div><p class="s">Escribo y configuro emails para que los clientes vuelvan a comprar</p></div></div></div>
+      <div class="bs-c" style="--dx:52%;--dy:-36%;--r:6deg"><i>Promociones</i><p class="p">Los descuentos y las promociones se comen el beneficio</p><span class="ln"></span><div class="sw"><div><p class="s">Calculo lo que te cuesta cada pedido y te enseño qué promociones dan pérdidas</p></div></div></div>
+      <div class="bs-c" style="--dx:-6%;--dy:-44%;--r:-5deg"><i>Analítica</i><p class="p">No sabes qué publicidad trae ventas</p><span class="ln"></span><div class="sw"><div><p class="s">Configuro un informe que muestra qué anuncio ha traído cada venta</p></div></div></div>
+      <div class="bs-c" style="--dx:-60%;--dy:-30%;--r:4deg"><i>Configuración</i><p class="p">Tu responsable de marketing se fue. ¿Qué dejó configurado?</p><span class="ln"></span><div class="sw"><div><p class="s">Averiguo qué está configurado y dónde, y te explico qué parte funciona</p></div></div></div>
+    </div></div>
   </div>
-</figure>
-
-
-
+</section>
+<script>
+(function(){
+  var S=document.querySelectorAll('.bs');
+  [].forEach.call(S,function(sec){
+    var C=[].slice.call(sec.querySelectorAll('.bs-c'));
+    if(!C.length) return;
+    if(!('IntersectionObserver' in window)||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){
+      C.forEach(function(c){c.classList.add('in','done');});return;}
+    sec.classList.add('js-on');
+    var io=new IntersectionObserver(function(e){
+      if(!e[0].isIntersecting) return; io.disconnect();
+      C.forEach(function(c,i){setTimeout(function(){c.classList.add('in');},150+i*170);});
+      var t=150+C.length*170+900;
+      C.forEach(function(c,i){setTimeout(function(){c.classList.add('done');},t+i*380);});
+    },{threshold:0.3});
+    io.observe(sec.querySelector('.bs-board'));
+  });
+})();
+</script>
+<!--bs:end-->
 <section>
   <div class="w">
     <h2>¿Te suena?</h2>
     <p class="lead">Una pyme necesita una auditoría de marketing cuando gasta dinero en marketing y no tiene claro si funciona. Estos son los problemas con los que me llegan y lo que hago con cada uno.</p>
     <div class="fixes">
       <div class="fix"><p class="bad">Pagas publicidad, pero no llegan más clientes</p><p class="good"><b>Lo que hago</b>Encuentro los anuncios que gastan dinero en vano, los apago y paso el presupuesto a donde llegan los clientes</p></div>
-      <div class="fix"><p class="bad">No sabes qué publicidad trae ventas</p><p class="good"><b>Lo que hago</b>Te enseño qué publicidad trae clientes y cuál no</p></div>
+      <div class="fix"><p class="bad">No sabes qué publicidad trae ventas</p><p class="good"><b>Lo que hago</b>Configuro la medición de ventas si no la tienes: un informe que muestra qué anuncio ha traído cada venta. Con él te resulta más fácil llevar el marketing y decidir dónde invertir</p></div>
       <div class="fix"><p class="bad">La gente entra en tu web, pero casi nadie te contacta</p><p class="good"><b>Lo que hago</b>Encuentro en qué punto se va la gente y rehago esas páginas</p></div>
       <div class="fix"><p class="bad">Los clientes compran una vez y no vuelven</p><p class="good"><b>Lo que hago</b>Escribo y configuro emails para que los <a href="/es/blog/recuperar-clientes/">clientes vuelvan a comprar</a></p></div>
       <div class="fix"><p class="bad">Los descuentos y las promociones se comen el beneficio</p><p class="good"><b>Lo que hago</b>Calculo cuánto te cuesta de verdad cada pedido y te enseño qué precios y promociones dan pérdidas y qué cambiar en ellos</p></div>
       <div class="fix"><p class="bad">No entiendes los informes de tu responsable de marketing o de tu agencia</p><p class="good"><b>Lo que hago</b>Reviso los informes y te explico con palabras sencillas qué funciona y qué no</p></div>
-      <div class="fix"><p class="bad">Tu equipo pasa horas haciendo a mano informes, posts y emails</p><p class="good"><b>Lo que hago</b>Paso esa rutina <a href="/es/marketing-que-aprende/">a la IA</a> para que tu equipo tenga tiempo para las tareas que traen dinero, y le escribo instrucciones para encargar tareas a la IA y revisar el resultado. Es un servicio aparte, no entra en las 6 semanas</p></div>
+      <div class="fix"><p class="bad">Tu equipo pasa horas haciendo a mano informes, posts y emails</p><p class="good"><b>Lo que hago</b>Paso esa rutina <a href="/es/marketing-que-aprende/">a la IA</a> y enseño a tu equipo a encargarle tareas y revisar el resultado. Así le queda tiempo para lo que trae dinero. Es un servicio aparte, no entra en las 6 semanas</p></div>
       <div class="fix"><p class="bad">Tu responsable de marketing se fue y nadie sabe qué dejó configurado</p><p class="good"><b>Lo que hago</b>Averiguo qué está configurado y dónde, y te explico qué parte funciona</p></div>
     </div>
   </div>
@@ -825,7 +967,7 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
   <div class="w">
     <h2>También miro <em>el equipo</em></h2>
     <p class="lead">El marketing lo hacen personas, así que la auditoría incluye una evaluación del equipo con mi propio método. Veo cómo se trabaja hoy: quién hace qué, cuánto tiempo se va en tareas rutinarias y qué habilidades y herramientas faltan. Comento los resultados con la dirección y con el equipo: qué formar y dónde faltan manos o herramientas. Si el equipo necesita una persona más, te ayudo a encontrarla para tu plantilla.</p>
-    <p>He dirigido el marketing de tres marcas y he formado y montado equipos. Lo que me importa es que el marketing dé dinero y que las personas tengan tiempo y herramientas, también IA. Aquí la IA le quita rutina al equipo. No sustituye a nadie.</p>
+    <p>He dirigido el marketing, he montado equipos y los he formado. Lo que me importa es que el marketing dé dinero y que las personas tengan tiempo y herramientas, también IA. Aquí la IA le quita rutina al equipo. No sustituye a nadie.</p>
   </div>
 </section>
 
@@ -835,10 +977,10 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
     <p class="lead">Yo misma encuentro dónde se pierde el dinero y yo misma lo arreglo. La inversión en publicidad la pagas aparte.</p>
     <div class="pipe">
       <div class="span"><span>6 semanas · 3.600 €</span></div>
-      <div class="ph pre"><span class="wk">Antes de empezar</span><h3>Consulta</h3><p>Una llamada de una hora sobre tu objetivo y los accesos</p></div>
+      <div class="ph pre"><span class="wk">Antes de empezar</span><h3>Consulta</h3><p>Una hora online: tu objetivo y los accesos</p></div>
       <div class="ph"><span class="wk">Semana 1</span><h3>Análisis</h3><p>Con ayuda de la IA encuentro a dónde va el dinero</p></div>
       <div class="ph p2"><span class="wk">Semana 2</span><h3>Plan</h3><p>Qué apagar, qué reforzar y con qué cifra comprobarlo</p></div>
-      <div class="ph key"><span class="wk">Semanas 3–6</span><h3>Puesta en marcha</h3><p>Lanzo la publicidad, las landing pages y los emails. Si algo no funciona, lo cambio sin coste extra dentro de esas mismas 6 semanas</p></div>
+      <div class="ph key"><span class="wk">Semanas 3 a 6</span><h3>Puesta en marcha</h3><p>Configuro la medición de ventas si no la tienes y lanzo la publicidad, las landing pages y los emails. Si algo no funciona, lo cambio sin coste extra dentro de esas mismas 6 semanas</p></div>
       <div class="ph end"><span class="wk">Final de la semana 6</span><h3>Resultados</h3><p>Los números de antes y de después: qué ha funcionado y qué no</p></div>
       <div class="ph next"><span class="wk">Después</span><h3>Gestión del marketing de tu empresa</h3><p>Llevo tu marketing con el plan de la auditoría, sin un mes de revisión: seguimos justo donde lo dejamos. La auditoría cuenta como parte de <a href="/es/marketing-de-crecimiento/">los 3 primeros meses</a>: no pagas dos veces lo mismo</p></div>
     </div>
@@ -849,7 +991,7 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
   <div class="w about">
     <h2>Sobre mí</h2>
     <div>
-      <p>Soy Anastasia Fedina, aunque puedes llamarme Ana. Durante los últimos ocho años he dirigido el marketing y el producto en comercio electrónico internacional, en una empresa con tres marcas. Antes fui Senior Marketing Manager en Yandex, y antes de eso trabajé en Mail.Ru Group.</p>
+      <p>Soy Anastasia Fedina, aunque puedes llamarme Ana. Durante los últimos ocho años he dirigido el marketing y el producto en comercio electrónico internacional. Antes fui Senior Marketing Manager en Yandex, y antes de eso trabajé en Mail.Ru Group.</p>
       <p><b>Hago el trabajo yo misma:</b> publicidad, landing pages, emails y analítica. La IA acelera mucho el trabajo, y las decisiones y la revisión siguen en mis manos.</p>
       <p><b>Durante las 6 semanas tratas directamente conmigo,</b> y yo respondo de los resultados.</p>
       <p><a href="/es/sobre-mi/">Más sobre mi experiencia</a></p>
@@ -860,17 +1002,17 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 <section class="price" id="precio">
   <div class="w">
     <h2>Precio: <em>empieza con una consulta</em></h2>
-    <p class="lead">No hace falta encargar un gran proyecto de entrada. En una hora repasamos juntos tu situación y vemos si necesitas una auditoría.</p>
+    <p class="lead">No hace falta encargar un gran proyecto de entrada. En una hora miro tu situación y te digo si necesitas una auditoría.</p>
     <div class="offer">
       <div class="card main">
         <div class="tag">Consulta</div>
         <div class="sum">199 € <small>+ IVA · 1 hora</small></div>
         <ul>
-          <li>videollamada conmigo</li>
-          <li>reviso la publicidad, la web y los números que me enseñes</li>
+          <li>una hora online conmigo</li>
+          <li>miro la publicidad, la web y los números que me enseñes</li>
           <li>respondo a tus preguntas sobre marketing e IA</li>
-          <li>después de la llamada te envío por escrito por dónde empezar y si necesitas una auditoría</li>
-          <li>si después me encargas la auditoría, te descuento 153 € (el 77 % del precio de la consulta) de su factura</li>
+          <li>después de la consulta te envío un plan por escrito: por dónde empezar y si necesitas una auditoría</li>
+          <li>si después me encargas la auditoría, la consulta te sale con un 77 % de descuento</li>
         </ul>
         <a class="btn" href="#anketa">Reservar una consulta</a>
       </div>
@@ -882,13 +1024,14 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
           <li>evaluación del equipo: qué formar, dónde reforzar, qué perfil falta</li>
           <li>plan: qué apagar, qué reforzar y a dónde mover el dinero</li>
           <li>4 semanas de puesta en marcha: publicidad, landing pages, emails</li>
+          <li>configuración de la medición de ventas, si no la tienes</li>
           <li>resultados con números de antes y después</li>
           <li>un precio fijo por todo el proyecto</li>
           <li>la inversión en publicidad la pagas aparte</li>
           <li>trabajo con contrato por escrito</li>
         </ul>
         <p>Si una solución no funciona, la cambio sin coste extra en esas mismas 6 semanas. Si al final de las 6 semanas no hay resultados, te lo digo claramente y cierro el proyecto.</p>
-        <p>Si después de los resultados decides que siga llevando tu marketing, la auditoría cuenta como parte de los 3 primeros meses: no pagas dos veces lo mismo. Por ejemplo, por los 3 primeros meses pagas 3.600 € más, no 7.200 €. <a href="/es/marketing-de-crecimiento/">La gestión del marketing</a> cuesta 2.400 € al mes los 3 primeros meses y después, 1.800 € al mes.</p>
+        <p>Si después de los resultados decides que siga llevando tu marketing, la auditoría cuenta como parte de los 3 primeros meses: no pagas dos veces lo mismo. <a href="/es/marketing-de-crecimiento/">La gestión del marketing</a> cuesta 2.400 € al mes los 3 primeros meses y después, 1.800 € al mes.</p>
       </div>
     </div>
   </div>
@@ -899,13 +1042,13 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
     <h2>Preguntas sobre la auditoría de marketing</h2>
     <details><summary>¿Qué es una auditoría de marketing?</summary><p>Una auditoría de marketing muestra en qué gasta la empresa su dinero de marketing y qué parte de ese gasto trae clientes. Después de la auditoría sabrás qué mantener, qué apagar y a dónde mover el presupuesto.</p></details>
     <details><summary>¿Hay que saber de marketing para encargar una auditoría de marketing?</summary><p>No hace falta saber de marketing para encargar una auditoría de marketing. Te explico las conclusiones con palabras sencillas, sin tecnicismos.</p></details>
-    <details><summary>¿Qué accesos necesita una auditoría de marketing?</summary><p>Una auditoría de marketing necesita como mínimo las cuentas de publicidad y la analítica web. Si además me enseñas los contactos, las ventas, las compras repetidas y los costes, las conclusiones serán más precisas. Para la auditoría me basta con acceso de solo lectura, y pido permisos de edición solo donde vaya a poner algo en marcha.</p></details>
+    <details><summary>¿Qué accesos necesita una auditoría de marketing?</summary><p>Una auditoría de marketing necesita como mínimo las cuentas de publicidad y la analítica web. Si además me enseñas los contactos, las ventas, las compras repetidas y los costes, las conclusiones serán más precisas. Para la auditoría me basta con acceso de solo lectura, y pido permisos de edición solo donde vaya a poner algo en marcha. Si no tienes medición de ventas y tengo que configurarla, también necesitaré acceso a la web y al sistema donde registras los contactos y las ventas.</p></details>
     <details><summary>¿Cuánto dura una auditoría de marketing?</summary><p>La auditoría de marketing con la puesta en marcha dura 6 semanas: una semana de auditoría, una de plan y 4 de puesta en marcha. Al final te enseño los resultados con números.</p></details>
-    <details><summary>¿Cuánto cuesta una auditoría de marketing?</summary><p>La auditoría de marketing, con el plan y la puesta en marcha, cuesta 3.600 €. Es un precio fijo por las 6 semanas. Si después de los resultados decides que siga llevando tu marketing, la auditoría cuenta como parte de los 3 primeros meses: no pagas dos veces lo mismo. Por ejemplo, por los 3 primeros meses pagas 3.600 € más, no 7.200 €. Puedes empezar con una consulta de una hora por 199 €. Si después me encargas la auditoría, te descuento 153 € (el 77 % del precio de la consulta) de la primera factura.</p></details>
+    <details><summary>¿Cuánto cuesta una auditoría de marketing?</summary><p>La auditoría de marketing, con el plan y la puesta en marcha, cuesta 3.600 €. Es un precio fijo por las 6 semanas. Si después de los resultados decides que siga llevando tu marketing, la auditoría cuenta como parte de los 3 primeros meses: no pagas dos veces lo mismo. Puedes empezar con una consulta de una hora por 199 €. Si después me encargas la auditoría, la consulta te sale con un 77 % de descuento.</p></details>
     <details><summary>¿Y si una solución no funciona?</summary><p>Si una solución que pongo en marcha no funciona, la cambio dentro de esas mismas 6 semanas sin cargo adicional. Antes de ponerla en marcha, anotamos en el plan con qué cifra sabremos que ha funcionado. Si al final de las 6 semanas no hay resultados, te lo digo con franqueza y cierro el proyecto: no tienes que pagar nada por alargarlo.</p></details>
     <details><summary>¿En qué se diferencia una auditoría de marketing del trabajo de una agencia?</summary><p>Una auditoría de marketing se diferencia del trabajo de una agencia en que no tengo ningún interés en que crezca tu presupuesto de publicidad. Mi trabajo es encontrar dónde se pierde el dinero y quedarme con lo que funciona.</p></details>
     <details><summary>¿Se puede auditar un departamento de marketing?</summary><p>Se puede auditar un departamento de marketing: veo cómo planifica el equipo, en qué gasta el presupuesto y cómo informa de los resultados. Evalúo al equipo con mi propio método y comento los resultados con la dirección y con el equipo: qué formar, dónde reforzar y dónde falta una persona más. Si hace falta, te ayudo a encontrarla para tu plantilla. Aquí la IA le quita rutina a las personas. No las sustituye.</p></details>
-    <details><summary>¿Revisas marketplaces, distribuidores y ventas offline?</summary><p>No reviso marketplaces, ventas a través de distribuidores ni tiendas físicas. Hago la auditoría de marketing y llevo el marketing solo en canales online: web, publicidad, emails, redes sociales y analítica.</p></details>
+    <details><summary>¿Revisas marketplaces, distribuidores y ventas offline?</summary><p>No reviso marketplaces, ventas a través de distribuidores ni tiendas físicas. Hago la auditoría y llevo el marketing solo en internet: web, publicidad, emails, redes sociales y analítica.</p></details>
     <details><summary>¿Puedes enseñar a mi responsable de marketing a trabajar con IA?</summary><p>Puedo enseñar a tu responsable de marketing a trabajar con IA: para eso está la mentoría. Configuramos juntos agentes de IA para tus tareas. Tu responsable de marketing lo hace todo y yo lo reviso y comento los errores, hasta que se las arregle sin mí. El precio te lo doy después del formulario y la consulta.</p></details>
     <details><summary>¿Dónde se procesan mis datos?</summary><p>Dónde y en qué servicios se procesan tus datos lo acordamos antes de empezar. No le paso tus datos a nadie y puedo firmar un acuerdo de confidencialidad.</p></details>
     <details><summary>¿Implementas IA en empresas?</summary><p>Implemento IA en empresas solo para el marketing: informes, posts, emails, revisión de textos, seguimiento de la competencia. Otros procesos de la empresa no los llevo.</p></details>
@@ -917,7 +1060,7 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 <section class="final" id="anketa">
   <div class="w">
     <h2>Háblame de tu negocio</h2>
-    <p class="lead" style="margin:0 auto 34px">A qué te dedicas, cuánto gastas en marketing y qué has probado ya. Te diré si puedo ayudarte y te propondré una hora para la consulta.</p>
+    <p class="lead" style="margin:0 auto 34px">A qué te dedicas, cuánto gastas en marketing y qué has probado ya. Te diré qué te conviene y te propondré una hora para la consulta.</p>
     <form class="form" id="lead" data-lang="es" novalidate>
       <div class="row2">
         <label>Tu nombre *<input name="Nombre" required autocomplete="name"></label>
@@ -938,8 +1081,8 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
           <select name="Presupuesto">
             <option>No lo sé</option>
             <option>Menos de 1.000 €</option>
-            <option>1.000 – 5.000 €</option>
-            <option>5.000 – 20.000 €</option>
+            <option>De 1.000 a 5.000 €</option>
+            <option>De 5.000 a 20.000 €</option>
             <option>Más de 20.000 €</option>
           </select></label>
       </div>
@@ -975,7 +1118,6 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
       <div>
         <h4>Materiales</h4>
         <ul>
-          <li><a href="/es/#casos">Casos</a></li>
           <li><a href="/es/blog/">Blog</a></li>
           <li><a href="/es/sobre-mi/">Sobre mí</a></li>
           <li><a href="/es/legal/">Aviso legal · Privacidad · Cookies</a></li>
@@ -1005,7 +1147,7 @@ if (location.protocol === 'http:' && location.hostname === 'localhost') {
 </script>
 <script>
 // aurora
-(function(){const c=document.getElementById('aurora'),x=c.getContext('2d');let w,h,t0=performance.now();
+(function(){const c=document.getElementById('aurora');if(!c)return;const x=c.getContext('2d');let w,h,t0=performance.now();
 function rs(){w=c.width=c.offsetWidth*devicePixelRatio;h=c.height=c.offsetHeight*devicePixelRatio}rs();addEventListener('resize',rs);
 const B=[{c:[169,156,255],r:.45,sx:.18,sy:.12,ox:.25,oy:.35},{c:[255,196,214],r:.4,sx:.13,sy:.17,ox:.75,oy:.3},{c:[190,226,255],r:.42,sx:.1,sy:.14,ox:.55,oy:.85}];
 function f(now){const k=(now-t0)/1000;x.clearRect(0,0,w,h);x.globalCompositeOperation='source-over';
@@ -1016,7 +1158,153 @@ requestAnimationFrame(f)}requestAnimationFrame(f)})();
 (function(){const F=[...document.querySelectorAll('.find')];const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){F.forEach((el,i)=>setTimeout(()=>el.classList.add('on'),400+i*900));io.disconnect()}},{threshold:.35});const ph=document.querySelector('figure.photo');if(ph)io.observe(ph)})();
 </script>
 <script src="/form.js" defer></script>
-<script src="/alerts.js" defer></script>
-<script src="/hubnav.js" defer></script>
+<style id="theme">/* 29.12.2026: оформление «как iPhone» (Настя выбрала вариант A из razbor/koncepty-dizajna-v2-2026-12-29.html).
+   Белые и светло-серые (#F5F5F7) секции, белые карточки со скруглением 28, крупные плотные заголовки,
+   первый экран: текст по центру стопкой, график роста полосой под ним. Цвета и кнопки-таблетки прежние.
+   Подключается ПОСЛЕДНИМ стилем страницы (перед <script src="/hubnav.js" defer></script>
+</body>) через apply_chrome.py, поэтому перебивает clean.css. */
+
+/* шрифт: на Mac и iPhone системный SF Pro, на остальных Geist */
+html body,html body *:not(svg):not(svg *){font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Geist",sans-serif!important}
+html body h1,html body h2,html body h3,html body h1 *,html body h2 *,html body h3 *,html body .bs-c .s,html body .flow .fs b,html body summary{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Geist",sans-serif!important}
+html body{color:#1D1D1F;-webkit-font-smoothing:antialiased}
+
+/* заголовки */
+/* :not(#_) поднимает вес селектора выше классов страниц (.svc-v2 .kv2 h3 и т.п.) */
+html body main h2:not(#_){font-weight:600!important;font-size:clamp(30px,3.9vw,48px)!important;line-height:1.08!important;letter-spacing:-.032em!important;color:#1D1D1F}
+html body main h3:not(#_){font-weight:600!important;letter-spacing:-.02em!important}
+html body main .lead{color:#6E6E73;font-size:21px;line-height:1.45}
+html body h1 .grad{background-image:linear-gradient(95deg,#6B5BFF 0%,#8F82FF 45%,#C76B98 100%)!important;background-size:100% 100%!important;background-position:0 0!important;animation:none!important}
+
+/* кнопки-таблетки прежние, чуть плотнее */
+html body main .btn{font-weight:500!important;letter-spacing:-.005em}
+
+/* шапка: белая полупрозрачная, тонкая линия снизу */
+html body header.site{background:rgba(255,255,255,.86)!important;border-bottom:1px solid #E8E8ED!important}
+html body header.site .brand{font-weight:600!important;letter-spacing:-.02em!important}
+html body header.site .menu{font-size:14px}
+
+/* секции */
+html body main section{padding-top:104px;padding-bottom:104px}
+html body main section.final{background:#F5F5F7!important}
+html body main section.final .form{background:#fff!important;border-radius:28px!important}
+html body main section.final .form input:not([type=checkbox]):not([type=radio]),html body main section.final .form select,html body main section.final .form textarea{border:1px solid #D2D2D7!important;background:#fff!important}
+html body main section.dark{background:#000!important;color:#F5F5F7}
+html body main section.dark h2:not(#_),html body main section.dark h3:not(#_){color:#F5F5F7!important}
+html body main section.dark p{color:#A1A1A6!important}
+/* блог на главной: серая секция, белая карточка */
+html body main section#blog{background:#F5F5F7!important}
+html body main section#blog .case{background:#fff!important;border:0!important;border-radius:28px!important;box-shadow:none!important}
+html body main section#blog .case h3:not(#_){font-size:clamp(24px,2.4vw,32px)!important}
+
+/* ===== первый экран ===== */
+html body .hx6{position:relative;background:#fff!important;text-align:center;padding:72px 0 0;overflow:hidden}
+html body .hx6::before,html body .hx6::after{display:none!important}
+html body .hx6 .hx-txt{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:0 32px}
+html body .hx6 h1{font-size:clamp(40px,5.3vw,76px)!important;line-height:1.03!important;font-weight:600!important;letter-spacing:-.045em!important;color:#1D1D1F!important;margin:0 auto 22px!important;max-width:1120px!important;text-wrap:balance}
+html body .hx6 .hx-txt p{font-size:clamp(18px,1.55vw,22px)!important;line-height:1.45!important;color:#6E6E73!important;max-width:780px!important;margin:0 auto 32px!important;text-wrap:balance}
+html body .hx6 .btn{padding:17px 32px!important;font-size:18px!important}
+/* поле графика в тех же пропорциях, что и экран: линия и свечение не сплющиваются */
+/* график подтянут под кнопку: правый верхний край линии заходит на уровень кнопки, кнопку не перекрывает */
+html body .hx6 .g6{position:relative;z-index:1;margin-top:-5vw;pointer-events:none}
+html body .hx6 .g6 svg{display:block;width:100%;overflow:visible}
+html body .hx6 .g6 .g6d{height:auto;aspect-ratio:1440/300}
+html body .hx6 .g6 .g6m{display:none}
+@media(max-width:640px){html body .hx6 .g6{margin-top:4px}html body .hx6 .g6 .g6d{display:none}html body .hx6 .g6 .g6m{display:block;height:clamp(190px,54vw,250px)}}
+html body .hx6 .ln{stroke-dasharray:100;stroke-dashoffset:100;animation:g6ln 2.4s cubic-bezier(.3,.6,.2,1) .25s forwards!important}
+html body .hx6 .ar{opacity:0;animation:g6fd 1.2s ease 1.1s forwards!important}
+html body .hx6 .br{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);animation:g6br .9s cubic-bezier(.3,.7,.2,1) forwards!important}
+@keyframes g6ln{to{stroke-dashoffset:0}}
+@keyframes g6fd{to{opacity:1}}
+@keyframes g6br{to{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){html body .hx6 .ln{stroke-dashoffset:0;animation:none!important}html body .hx6 .ar{opacity:1;animation:none!important}html body .hx6 .br{transform:none;animation:none!important}}
+@media(max-width:640px){html body .hx6{padding-top:64px}html body .hx6 .hx-txt{padding:0 20px}html body .hx6 .btn{width:100%;justify-content:center}}
+
+/* ===== «Кому подходит»: строки «ситуация → решение» ===== */
+html body .pains-v2 .row{border-top:1px solid #E8E8ED!important;background:none!important;border-radius:0!important;padding:30px 0!important;gap:56px}
+html body .pains-v2 .pl .row:last-child{border-bottom:1px solid #E8E8ED!important}
+html body .pains-v2 .row .pb{color:#6E6E73!important;font-size:18px!important;font-weight:400!important}
+html body .pains-v2 .row .ps{color:#1D1D1F!important;font-size:23px!important;font-weight:600!important;letter-spacing:-.018em!important}
+
+/* ===== главная, «С чем ко мне приходят»: боли слева, черта, услуга справа ===== */
+html body .flow{gap:0!important}
+html body .flow .grp{grid-template-columns:1fr 64px 1.1fr!important;padding:34px 0;border-top:1px solid #E8E8ED!important}
+html body .flow .grp:last-child{border-bottom:1px solid #E8E8ED!important}
+html body .flow .fp{grid-auto-rows:auto!important;gap:10px!important}
+html body .flow .fp p{background:none!important;padding:0!important;border-radius:0!important;font-size:17px!important;color:#6E6E73!important}
+html body .flow .fc{align-self:center!important;height:2px!important;background:#B9AEFF!important;margin:0 14px;border-radius:2px!important}
+html body .flow .fc::before,html body .flow .fc::after{display:none!important}
+html body .flow .fs{display:block!important;background:none!important;border:0!important;padding:0!important;box-shadow:none!important}
+html body .flow .fs::before{display:none!important}
+html body .flow .fs b{display:block;font-size:30px!important;font-weight:600!important;letter-spacing:-.025em!important;color:#1D1D1F!important;margin:0 0 8px}
+html body .flow .fs p{font-size:19px!important;font-weight:400!important;line-height:1.4!important;letter-spacing:0!important;color:#1D1D1F!important;margin:0 0 10px!important}
+html body .flow .fs i{display:inline-block;font-size:17px!important;color:#6B5BFF!important}
+html body .flow .grp:hover .fs{background:none!important}
+html body .flow .grp:hover .fs b{color:#6B5BFF!important}
+html body .pains-v2 .pcta{background:#F5F5F7!important;border-radius:28px!important;margin-top:40px;box-shadow:none!important}
+html body .pains-v2 .pcta:hover{background:#EEEEF2!important}
+html body .pains-v2 .pcta .pb{color:#6E6E73!important;font-size:15px!important}
+html body .pains-v2 .pcta .ps{color:#424245!important;font-size:17px!important}
+html body .pains-v2 .pcta .ps b{display:block!important;color:#1D1D1F!important;font-size:26px!important;font-weight:600!important;letter-spacing:-.02em;margin:4px 0 4px!important}
+html body .pains-v2 .pcta .pbtn{background:#6B5BFF!important;color:#fff!important;border-radius:999px!important;padding:15px 26px!important;font-weight:500}
+@media(max-width:900px){html body .flow .grp{grid-template-columns:1fr!important;gap:16px}html body .flow .fc{width:48px;margin:0}html body .flow .fs b{font-size:24px!important}}
+
+/* ===== услуги на главной и «Как устроена работа» ===== */
+html body .svc-v2 .kv2{background:#F5F5F7!important;border-radius:28px!important}
+html body .svc-v2 .kv-disc{background:#fff!important;color:#4B3CE0!important}
+html body .svc-v2 .kv-path::before{background:#D2D2D7!important}
+html body .svc-v2 .sv article{background:#F5F5F7!important;border:0!important;border-radius:28px!important;box-shadow:none!important}
+html body .svc-v2 .sv h3{font-size:34px!important;font-weight:600!important}
+html body .svc-v2 .gain{color:#1D1D1F}
+html body .svc-v2 .sv-d p{color:#424245}
+
+/* ===== страницы услуг ===== */
+html body .vd-inc .il>div{border-top:1px solid #E8E8ED!important}
+html body .vd-inc h3{font-weight:600!important}
+html body .vd-inc .il p{color:#424245!important}
+html body .vd-note{background:#F5F5F7!important;border:0!important;border-radius:28px!important;color:#424245!important}
+html body .vd-note b{color:#1D1D1F!important;font-weight:600!important}
+html body .vd-price .pg{background:#F5F5F7!important;border-radius:28px!important}
+
+/* ===== вопросы ===== */
+html body section.faq details{border-top:1px solid #E8E8ED!important}
+html body section.faq details:last-child{border-bottom:1px solid #E8E8ED!important}
+html body section.faq summary{font-weight:600!important;font-size:20px!important;letter-spacing:-.015em;color:#1D1D1F}
+html body section.faq p{color:#6E6E73!important}
+
+/* ===== подвал ===== */
+html body footer.site{border-top:1px solid #E8E8ED!important;background:#fff!important}
+
+/* ===== первый экран «Обо мне», блога и статей: белый, крупный плотный заголовок ===== */
+html body .hero{background:#fff!important}
+html body .hero canvas{display:none!important}
+html body .hero h1:not(#_){font-weight:600!important;letter-spacing:-.045em!important;line-height:1.04!important;color:#1D1D1F;text-wrap:balance}
+html body .hero p{color:#6E6E73}
+
+/* ===== карточки старых страниц (аудит, обо мне, статьи): светло-серые, без рамок и теней, скругление 28 ===== */
+html body main :is(.fixes>div,.price .card,.pipe .ph,.route .r,.svc article,.konsult,.cards>div,.pgroups>div,.case-num):not(.key){background:#F5F5F7!important;border:0!important;box-shadow:none!important;border-radius:28px!important}
+html body main :is(.fixes>div,.price .card,.pipe .ph,.route .r,.svc article,.konsult,.cards>div,.pgroups>div,.case-num):hover{transform:none!important;box-shadow:none!important}
+html body main .pipe .key,html body main section:has(+ #ekonomiya) .cards>div:last-child:not(#_){border-radius:28px!important;box-shadow:none!important;background:#6B5BFF!important}
+html body main .fix .bad{font-weight:400!important;color:#6E6E73!important}
+html body main .fix .bad::before{display:none!important}
+html body main .fix .good{color:#1D1D1F!important;font-size:18px!important;font-weight:500!important}
+html body main .fix .good b{color:#6B5BFF!important;font-weight:500!important}
+html body main .price .card .sum{font-weight:600!important;letter-spacing:-.03em!important}
+html body .hero.me h1:not(#_){font-size:clamp(40px,5vw,68px)!important}
+html body #korotko .w{background:#F5F5F7!important;border-radius:28px!important}
+
+/* ===== блог: карточки статей светло-серые, метка «Кейс/Статья» мелким сиреневым текстом ===== */
+html body main .hero + section{padding-top:24px}
+html body main .posts .post{background:#F5F5F7!important;border:0!important;box-shadow:none!important;border-radius:28px!important;padding:36px 36px 32px!important;transition:background .2s}
+html body main .posts .post:hover{background:#EEEEF2!important;transform:none!important}
+html body main .posts .ptag{background:none!important;padding:0!important;border:0!important;color:#6B5BFF!important;font-size:12px!important;font-weight:600!important;letter-spacing:.06em!important;text-transform:uppercase}
+html body main .posts .post h3:not(#_){font-size:clamp(21px,1.9vw,26px)!important;line-height:1.2!important;color:#1D1D1F!important}
+html body main .posts .post p{color:#6E6E73!important}
+html body main .posts .pmeta{color:#86868B!important}
+html body main .posts .pmeta b{color:#6B5BFF!important;font-weight:500!important}
+
+/* ===== «Обо мне»: разделы чередуются белым и светло-серым ===== */
+html body main section.prose:nth-of-type(even){background:#F5F5F7!important}
+</style>
 </body>
 </html>

@@ -31,12 +31,12 @@
   {"@type": "Service", "@id": "https://fedina-potanina.com/en/growth-marketing/#service", "name": "Ongoing AI-first growth marketing for your company", "serviceType": "Ongoing marketing", "description": "Strategy, ads, website, email and analytics every month. AI handles the repetitive work; Anastasia (Ana) Fedina makes the decisions and checks the results.", "provider": {"@id": "https://fedina-potanina.ru/#org"}, "areaServed": "Worldwide", "audience": {"@type": "BusinessAudience", "name": "Small and medium-sized businesses"}, "offers": [{"@type": "Offer", "name": "Setup: the first 3 months", "priceSpecification": {"@type": "UnitPriceSpecification", "price": 2400, "priceCurrency": "EUR", "unitText": "month"}}, {"@type": "Offer", "name": "Ongoing marketing after the first 3 months", "priceSpecification": {"@type": "UnitPriceSpecification", "price": 1800, "priceCurrency": "EUR", "unitText": "month"}}]},
   {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fedina-potanina.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Ongoing marketing for your company", "item": "https://fedina-potanina.com/en/growth-marketing/"}]},
   {"@type": "FAQPage", "mainEntity": [
-   {"@type": "Question", "name": "What does ongoing marketing for your company mean?", "acceptedAnswer": {"@type": "Answer", "text": "Ongoing marketing for your company means one person is responsible for your marketing every month: setting goals, running ads, improving the website, writing emails and reporting on the numbers. In short, an external head of marketing, also known as a fractional CMO."}},
-   {"@type": "Question", "name": "How is AI-first growth marketing different?", "acceptedAnswer": {"@type": "Answer", "text": "AI-first growth marketing is different because AI handles the repetitive work from day one: reports, data collection, first drafts, competitor price checks. I set the tasks, check the output and make the decisions, so my time and your team's time go into testing ideas and growth."}},
-   {"@type": "Question", "name": "How much does ongoing marketing cost?", "acceptedAnswer": {"@type": "Answer", "text": "Ongoing marketing costs €2,400 a month for the first 3 months. This is the setup phase: I go through your numbers, assess your team, set up analytics and reporting and roll out the first fixes. After that it costs €1,800 a month. On a contract for 6 to 12 months, the price of €1,800 a month is fixed for the whole term and won't go up. We start with a one-hour consultation for €199: if you then hire me for ongoing marketing, I'll take €153 (77% of the consultation fee) off the first invoice. Ad spend is paid separately."}},
-   {"@type": "Question", "name": "What is the minimum term?", "acceptedAnswer": {"@type": "Answer", "text": "The minimum term is 3 months. It takes time for growth to show up in the numbers: the first month is spent on review and launch, and after that you can see what works."}},
-   {"@type": "Question", "name": "Do I need an audit first?", "acceptedAnswer": {"@type": "Answer", "text": "You don't need a separate audit first: reviewing your numbers is part of the first month. If you've already done the 6-week audit and implementation with me, we pick up where the audit ended, with no review month needed, and the audit counts toward the first 3 months, so you never pay twice: for those 3 months you pay €3,600 more, not €7,200."}},
-   {"@type": "Question", "name": "Who will I be in touch with?", "acceptedAnswer": {"@type": "Answer", "text": "You will be in touch with me directly throughout, from agreeing on goals and a plan to the monthly reports. I lead the work and am accountable for the results."}},
+   {"@type": "Question", "name": "What is a fractional CMO?", "acceptedAnswer": {"@type": "Answer", "text": "A fractional CMO is an external head of marketing: one person responsible for your marketing every month, from setting goals and running ads to improving the website, writing emails and reporting on the numbers."}},
+   {"@type": "Question", "name": "How do you use AI in ongoing marketing?", "acceptedAnswer": {"@type": "Answer", "text": "In ongoing marketing, AI handles the repetitive work from day one: reports, data collection, first drafts, competitor price checks. I set the tasks, check the output and make the decisions, so my time and your team's time go into testing ideas and growth."}},
+   {"@type": "Question", "name": "How much does ongoing marketing cost?", "acceptedAnswer": {"@type": "Answer", "text": "Ongoing marketing costs €2,400 a month for the first 3 months. This is the setup phase: I go through your numbers, assess your team, set up analytics and reporting and roll out the first fixes. After that it costs €1,800 a month. On a contract for 6 to 12 months, the price of €1,800 a month is fixed for the whole term and won't go up. We start with a one-hour consultation for €199: if you then hire me for ongoing marketing, you get 77% off the consultation. Ad spend is paid separately."}},
+   {"@type": "Question", "name": "What is the minimum term?", "acceptedAnswer": {"@type": "Answer", "text": "The minimum term is 3 months. The first month goes on review and launch, and by the end of month 3 the numbers show what works."}},
+   {"@type": "Question", "name": "Do I need an audit first?", "acceptedAnswer": {"@type": "Answer", "text": "You don't need a separate audit first: reviewing your numbers is part of the first month. If you've already done the 6-week audit and implementation with me, we pick up where the audit ended, with no review month needed, and the audit counts toward the first 3 months, so you never pay twice."}},
+   {"@type": "Question", "name": "Who will I be in touch with?", "acceptedAnswer": {"@type": "Answer", "text": "You will be in touch with me directly throughout, from agreeing on goals and a plan to the weekly reports and monthly reviews. I lead the work and am accountable for the results."}},
    {"@type": "Question", "name": "What do I keep if we stop working together?", "acceptedAnswer": {"@type": "Answer", "text": "If we stop working together, you keep everything: ad accounts, analytics, reports, AI agents and the instructions for them. I set it all up in your own accounts."}}
   ]}
  ]
@@ -427,9 +427,16 @@ body,body *:not(svg):not(svg *){font-family:'Geist',sans-serif!important}
 
 /* 1. градиенты: ни в фоне, ни в тексте */
 *:not(select),*::before,*::after{background-image:none!important}
-.grad,h1 span,h2 em,h2 span,.keep h3{color:inherit!important;-webkit-text-fill-color:currentColor!important;animation:none!important;font-style:normal!important}
+h2 em,h2 span,.keep h3{color:inherit!important;-webkit-text-fill-color:currentColor!important;animation:none!important;font-style:normal!important}
 .keep h3{color:#fff!important;-webkit-text-fill-color:#fff!important}
 #aurora,.chat::before,.chat:before{display:none!important}
+/* главный заголовок: один акцент градиентом, читаемый размер и межстрочный */
+h1 .grad{background-image:linear-gradient(100deg,#111 20%,#6B5BFF 50%,#C76B98 70%,#111 90%)!important;background-size:220% 100%!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important;animation:sheen 7s ease-in-out infinite!important;font-style:normal!important}
+@keyframes sheen{50%{background-position:100% 0}}
+@media(prefers-reduced-motion:reduce){h1 .grad{animation:none!important;background-position:40% 0!important}}
+.hero h1{letter-spacing:-.02em!important;line-height:1.04!important}
+.hub-hero h1{font-size:clamp(38px,4.4vw,60px)!important;max-width:1100px!important}
+.hub-hero h1 .grad{display:block}
 .hero{background:#F1EEFF!important}
 footer.site{background:#fff!important}
 
@@ -541,7 +548,7 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 }
 @media(max-width:700px){
   .hero h1{font-size:44px!important;line-height:1!important}
-  .hub-hero h1{font-size:40px!important}
+  .hub-hero h1{font-size:34px!important;line-height:1.08!important}
   main h2{font-size:30px!important}
   main h3{font-size:20px!important}
   main .btn,main .btn-me,.hero .btn,.hero .btn-me{display:flex!important;width:100%!important;box-sizing:border-box;justify-content:center;align-items:center;white-space:nowrap;min-height:60px;padding:0 20px!important;font-size:17px!important;font-weight:500!important}
@@ -566,6 +573,37 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 .al.done i{color:#6B5BFF}.al.done i::before{background:#6B5BFF}
 .al .s{display:none}.al.done .p{display:none}.al.done .s{display:block}
 @media(max-width:700px){figure.photo:has(.alerts){height:600px!important}.al{width:88%}.al:nth-child(n+5){display:none}}
+
+/* первый экран главной: ситуация клиента слева, фото справа */
+.hero-me{text-align:center!important;padding:72px 32px 80px!important}
+.hero-me .hm{position:relative;max-width:1180px;margin:0 auto;display:block}
+.hero-me .hm-txt{max-width:960px;margin:0 auto}
+.hero-me h1{margin:0 0 24px!important;max-width:none!important;font-size:clamp(40px,4.6vw,64px)!important;line-height:1.06!important}
+.hero-me h1 .grad{display:inline!important}
+.hero-me p{margin:0 auto 32px!important;max-width:640px!important;font-size:21px!important;line-height:1.5}
+.hero-me .hm-photo{margin:0;justify-self:end;width:100%;max-width:360px}
+.hero-me .hm-photo img{display:block;width:100%;height:auto;border-radius:16px!important}
+.hero-me figcaption{margin-top:12px;font-size:15px;color:#5E5E5E}
+@media(max-width:860px){
+  .hero-me{padding:28px 20px 44px!important}
+  .hero-me .hm{grid-template-columns:1fr;gap:22px}
+  .hero-me .hm-photo{order:-1;justify-self:start;display:flex;align-items:center;gap:14px;max-width:none}
+  .hero-me .hm-photo img{width:72px;height:72px;object-fit:cover;object-position:50% 18%;border-radius:999px!important;flex:none}
+  .hero-me figcaption{margin:0;font-size:16px;color:#111}
+  .hero-me h1{font-size:36px!important;line-height:1.08!important}
+  .hero-me p{font-size:18px!important}
+}
+
+/* карточки услуг: выгода первой строкой, цена обычным пунктом списка; консультация без крупной цены */
+.svc .gain{font-size:20px;line-height:1.4;color:#111;font-weight:500;margin:6px 0 20px}
+.konsult .sum{font-size:24px!important;color:#111!important;font-weight:500!important;line-height:1.3!important}
+.konsult .hook{color:#6B5BFF;font-size:18px;font-weight:500;margin-top:10px;line-height:1.35;max-width:340px}
+/* цена простым текстом, без крупных цифр (28.12) */
+.sum,.konsult .sum,.price .card.main .sum,.price .card.main .sum~.sum,.price .card:not(.main) .sum{font:500 20px/1.35 var(--fb)!important;letter-spacing:0!important;color:#111!important;margin:10px 0 8px!important}
+.sum small{font-size:inherit!important;font-weight:400!important;color:#5E5E5E!important;white-space:normal!important}
+/* заголовки внутренних страниц и статей как на главной, не 117px (28.12) */
+.hero:not(.hero-me) h1{font-size:clamp(36px,4.6vw,62px)!important;line-height:1.06!important;letter-spacing:-.02em!important}
+@media(max-width:860px){.hero:not(.hero-me) h1{font-size:34px!important;line-height:1.1!important}}
 </style>
 </head>
 <body>
@@ -576,19 +614,18 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
       <div class="dd-nav">
         <button type="button" aria-expanded="false" aria-haspopup="true">Services <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
         <div class="panel">
-          <a href="/en/#consultation"><b>Consultation</b><span>an hour on your situation</span></a>
+          <a href="/en/#consultation"><b>Consultation</b><span>1 hour: I look at your marketing</span></a>
           <a href="/en/marketing-audit/"><b>Marketing audit</b><span>6 weeks: I find where money leaks and fix it</span></a>
           <a href="/en/growth-marketing/" aria-current="page"><b>Fractional CMO</b><span>ongoing marketing for your company</span></a>
-          <a href="/en/self-learning-marketing/"><b>Self-learning marketing with AI agents</b><span>a system built on your numbers</span></a>
+          <a href="/en/self-learning-marketing/"><b>Self-learning marketing</b><span>a system built on your numbers</span></a>
         </div>
       </div>
-      <a href="/en/#cases">Case studies</a>
       <a href="/en/blog/">Blog</a>
       <a href="/en/about/">About me</a>
       <a class="m-cta" href="/en/#anketa">Discuss your project</a>
     </nav>
     <div class="right">
-      <nav class="langs lang" aria-label="Language"><a href="https://fedina-potanina.ru/vedenie-marketinga/" hreflang="ru" lang="ru">RU</a><span>EN</span><a href="/es/marketing-de-crecimiento/" hreflang="es" lang="es">ES</a></nav>
+      <nav class="langs lang" aria-label="Language"><a href="https://fedina-potanina.ru/" hreflang="ru" lang="ru">RU</a><span>EN</span><a href="/es/" hreflang="es" lang="es">ES</a></nav>
       <a class="cta" href="/en/#anketa">Discuss your project</a>
       <button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
     </div>
@@ -596,39 +633,143 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 </header>
 
 <main>
-<div class="hero">
-  <canvas id="aurora" aria-hidden="true"></canvas>
-  <div class="chip"><i></i>My AI agents handle the routine, I make the&nbsp;calls</div>
-  <div class="kicker">marketing run with AI</div>
-  <h1>Fractional CMO:<br><span class="grad">ongoing marketing for your company</span></h1>
-  <p>I run your marketing month after month: strategy, ads, website, email and analytics. AI takes the repetitive work off my plate, so you pay for my experience and results. €2,400 a month for the first 3 months, then €1,800 a month: even the setup stage costs less than half of an in-house head of marketing.</p>
-  <a class="btn" href="#anketa">Let's talk about your marketing</a>
-  <small><a href="#tri-mesyaca">The first 3 months are the setup. Then ongoing marketing</a></small>
-</div>
+<!--hero:start--><style id="hx5">
+.hx5{position:relative;background:#E6E0FF;overflow:hidden;isolation:isolate;padding:104px 32px 112px;text-align:center}
+.hx5 .wp5{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.65}
+.hx5 .wp5m{display:none}
+.hx5::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 38% 56% at 50% 52%,rgba(230,224,255,1) 0%,rgba(230,224,255,.92) 55%,rgba(230,224,255,0) 100%)}
+.hx5 .hx-txt{position:relative;z-index:2;max-width:720px;margin:0 auto}
+.hx5 h1{font-family:'Geist',sans-serif!important;font-weight:500!important;letter-spacing:-.035em!important;color:#111;margin:0 0 22px!important;max-width:none!important;font-size:clamp(40px,4.6vw,66px)!important;line-height:1.05!important}
+.hx5 h1 .grad{display:inline!important}
+.hx5 .hx-txt p{color:#333;font-size:20px!important;line-height:1.5!important;margin:0 auto 30px!important;max-width:600px}
+.hx5 .btn{min-width:0!important;min-height:0!important;padding:18px 34px!important;font-size:18px!important;border-radius:999px!important;transition:background .2s,transform .2s}
+.hx5 .btn:hover{background:#5A4AF0!important;transform:translateY(-1px)}
+@media (prefers-reduced-motion:reduce){.hx5 *{transition:none!important}}
+@media(max-width:800px){
+ .hx5{padding:56px 20px 64px}
+ .hx5 .wp5{display:none}.hx5 .wp5m{display:block}
+ .hx5::after{background:radial-gradient(ellipse 75% 42% at 50% 46%,rgba(230,224,255,.9) 0%,rgba(230,224,255,.6) 60%,rgba(230,224,255,0) 100%)}
+ .hx5 h1{font-size:36px!important;line-height:1.08!important}.hx5 .hx-txt p{font-size:18px!important}
+ .hx5 .btn{width:100%;text-align:center;box-sizing:border-box}
+}
 
-<figure class="photo"><img src="/img/abs3.jpg" alt="Marketing run with AI: glass interface panels" width="1600" height="900" fetchpriority="high">
-  <div class="alerts" aria-hidden="true">
-    <div class="al" style="--x:4%;--y:8%;--r:-6deg"><i>Ads</i><span class="p">You can't tell where your ad money goes</span><span class="s">I run your ads and every week I cut what wastes money</span></div>
-    <div class="al" style="--x:31%;--y:3%;--r:5deg"><i>Website</i><span class="p">People visit your site, but few get in touch</span><span class="s">I fix pages where people leave without getting in touch</span></div>
-    <div class="al" style="--x:13%;--y:30%;--r:3deg"><i>Email</i><span class="p">Customers buy once and disappear</span><span class="s">I email one-time buyers and customers who haven't come back in a while</span></div>
-    <div class="al" style="--x:39%;--y:25%;--r:-4deg"><i>Promotions</i><span class="p">A promotion brought orders, but no profit</span><span class="s">I check whether a promotion will pay off before launch, and drop losing ones</span></div>
-    <div class="al" style="--x:6%;--y:52%;--r:5deg"><i>Analytics</i><span class="p">You don't know where your customers come from</span><span class="s">I show you what each customer costs and which channel brought them in</span></div>
-    <div class="al" style="--x:33%;--y:49%;--r:-3deg"><i>Reports</i><span class="p">You get reports, but nothing changes</span><span class="s">Every week I send a report and decide what to do next</span></div>
+.hx5 .gr5{position:absolute;inset:0;z-index:1;pointer-events:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .25  0 0 0 0 .2  0 0 0 0 .5  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");opacity:.35;mix-blend-mode:soft-light}
+.hx5-mesh::after,.hx5-grid::after,.hx5-curve::after{background:radial-gradient(ellipse 36% 52% at 50% 52%,rgba(246,244,255,.95) 0%,rgba(246,244,255,.7) 50%,rgba(246,244,255,0) 100%)!important}
+
+.hx5-mesh{background:#EEEAFF}
+.hx5-mesh .ms{position:absolute;inset:-30%;z-index:0;pointer-events:none;
+ background:radial-gradient(closest-side at 22% 28%,rgba(143,130,255,.55),transparent),
+ radial-gradient(closest-side at 80% 22%,rgba(150,185,255,.5),transparent),
+ radial-gradient(closest-side at 76% 78%,rgba(242,168,208,.55),transparent),
+ radial-gradient(closest-side at 26% 80%,rgba(196,180,255,.55),transparent);
+ filter:blur(30px);animation:ms5 26s ease-in-out infinite alternate}
+@keyframes ms5{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(3%,-2%) rotate(8deg)}100%{transform:translate(-3%,2%) rotate(-6deg)}}
+
+.hx5-grid{background:#ECE8FF}
+.hx5-grid .gd{position:absolute;inset:0;z-index:0;pointer-events:none;
+ background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:56px 56px;background-position:center center;
+ -webkit-mask-image:radial-gradient(ellipse 75% 85% at 50% 50%,#000 30%,transparent 100%);mask-image:radial-gradient(ellipse 75% 85% at 50% 50%,#000 30%,transparent 100%);opacity:.9}
+.hx5-grid .gw{position:absolute;left:50%;top:46%;width:900px;height:520px;transform:translate(-50%,-50%);z-index:0;pointer-events:none;
+ background:radial-gradient(closest-side,rgba(143,130,255,.38),rgba(199,107,152,.12) 60%,transparent);filter:blur(20px)}
+
+.hx5-curve{background:#fff}
+.hx5-curve .cv5{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.hx5-curve .cv5m{display:none}
+@media(max-width:800px){.hx5-curve .cv5d{display:none}.hx5-curve .cv5m{display:block}}
+.hx5-curve .ln{stroke-dasharray:100;stroke-dashoffset:100;animation:ln5 2.2s cubic-bezier(.3,.6,.2,1) .2s forwards}
+.hx5-curve .ar{opacity:0;animation:fd5 1.2s ease 1.2s forwards}
+.hx5-curve .dt{opacity:0;animation:fd5 .5s ease forwards}
+@keyframes ln5{to{stroke-dashoffset:0}}
+.hx5-curve .br{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);animation:br5 .9s cubic-bezier(.3,.7,.2,1) forwards}
+@keyframes br5{to{transform:scaleY(1)}}
+@keyframes fd5{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.hx5-curve .br{transform:none}.hx5-curve .ln{stroke-dashoffset:0}.hx5-curve .ar,.hx5-curve .dt{opacity:1}}
+.hx h1 .grad{background-image:linear-gradient(100deg,#6B5BFF 0%,#8F82FF 45%,#C76B98 100%)!important;background-size:100% 100%!important;background-position:0 0!important}.hx5 .hx-txt p{max-width:720px;text-wrap:balance}</style>
+<div class="hx hx6 hx6-rise"><div class="hx-txt"><h1>Fractional <span class="grad">CMO</span></h1><p>Every month I plan and run your ads, website and emails and show you what brings in sales. AI takes the repetitive work off my plate, so you pay for my experience and results. €2,400 a month for the first 3 months, then €1,800 a month: even the setup stage costs less than half what an in-house head of marketing would.</p><a class="btn" href="#anketa">Let's talk about your marketing</a></div><div class="g6"><svg class="g6d" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g6sd" x1="0" x2="1"><stop offset="0" stop-color="#C9C0FF"/><stop offset=".55" stop-color="#6B5BFF"/><stop offset="1" stop-color="#C76B98"/></linearGradient><linearGradient id="g6ad" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#8F82FF" stop-opacity=".22"/><stop offset="1" stop-color="#6B5BFF" stop-opacity="0"/></linearGradient><linearGradient id="g6bd" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#C9C0FF" stop-opacity=".75"/><stop offset="1" stop-color="#F1EEFF" stop-opacity=".05"/></linearGradient><filter id="g6gd" x="-5%" y="-30%" width="110%" height="160%"><feGaussianBlur stdDeviation="9"/></filter></defs><path class="ar" d="M0 285.0 C 365.8 279.9, 620.6 255.9, 842.4 204.9 S 1196.6 69.9, 1440 27.9 L1440 300 L0 300 Z" fill="url(#g6ad)"/><path class="ln" pathLength="100" d="M0 285.0 C 365.8 279.9, 620.6 255.9, 842.4 204.9 S 1196.6 69.9, 1440 27.9" fill="none" stroke="url(#g6sd)" stroke-width="12" filter="url(#g6gd)" opacity=".5"/><path class="ln" pathLength="100" d="M0 285.0 C 365.8 279.9, 620.6 255.9, 842.4 204.9 S 1196.6 69.9, 1440 27.9" fill="none" stroke="url(#g6sd)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="g6m" viewBox="0 0 390 210" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g6sm" x1="0" x2="1"><stop offset="0" stop-color="#C9C0FF"/><stop offset=".55" stop-color="#6B5BFF"/><stop offset="1" stop-color="#C76B98"/></linearGradient><linearGradient id="g6am" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#8F82FF" stop-opacity=".22"/><stop offset="1" stop-color="#6B5BFF" stop-opacity="0"/></linearGradient><linearGradient id="g6bm" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#C9C0FF" stop-opacity=".75"/><stop offset="1" stop-color="#F1EEFF" stop-opacity=".05"/></linearGradient><filter id="g6gm" x="-5%" y="-30%" width="110%" height="160%"><feGaussianBlur stdDeviation="6"/></filter></defs><path class="ar" d="M0 199.5 C 99.1 195.9, 168.1 179.1, 228.1 143.4 S 324.1 48.9, 390 19.5 L390 210 L0 210 Z" fill="url(#g6am)"/><path class="ln" pathLength="100" d="M0 199.5 C 99.1 195.9, 168.1 179.1, 228.1 143.4 S 324.1 48.9, 390 19.5" fill="none" stroke="url(#g6sm)" stroke-width="9" filter="url(#g6gm)" opacity=".5"/><path class="ln" pathLength="100" d="M0 199.5 C 99.1 195.9, 168.1 179.1, 228.1 143.4 S 324.1 48.9, 390 19.5" fill="none" stroke="url(#g6sm)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div><!--hero:end-->
+<!--bs:start-->
+<style id="bs">
+.bs{padding:104px 0 112px;position:relative;background:#F5F5F7!important}
+.bs h2{margin:0 0 40px!important}
+.bs .bs-lead{max-width:680px;margin:-22px 0 40px;font-size:21px;line-height:1.45;color:#6E6E73}
+.bs .bs-stage{position:relative}
+.bs .bs-board{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;position:relative}
+.bs .bs-c{position:relative;background:#fff!important;border-radius:28px!important;padding:30px 30px 34px;
+ transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .5s ease}
+.bs .bs-c i{display:flex;align-items:center;gap:8px;font-style:normal;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A86A0;margin:0 0 14px;transition:color .4s}
+.bs .bs-c i::before{content:"";width:7px;height:7px;border-radius:50%!important;background:#C3BFD0!important;flex:none;transition:background .4s}
+.bs .bs-c .p{margin:0;font-size:20px;line-height:1.35;color:#1D1D1F;transition:font-size .5s,color .5s}
+.bs .bs-c .ln{display:block;height:2px;width:0;border-radius:2px!important;background:#8F82FF!important;margin:0;transition:width .6s .15s ease,margin .45s ease}
+.bs .bs-c .sw{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s .2s ease}
+.bs .bs-c .sw>div{overflow:hidden}
+.bs .bs-c .s{margin:0;font-size:22px;line-height:1.3;font-weight:600;letter-spacing:-.015em;color:#1D1D1F;opacity:0;transform:translateY(8px);transition:opacity .5s .4s,transform .5s .4s}
+.bs .bs-c.done i{color:#6B5BFF}
+.bs .bs-c.done i::before{background:#6B5BFF!important}
+.bs .bs-c.done .p{font-size:15px;color:#86868B}
+.bs .bs-c.done .ln{width:48px;margin:14px 0}
+.bs .bs-c.done .sw{grid-template-rows:1fr}
+.bs .bs-c.done .s{opacity:1;transform:none}
+.bs.js-on .bs-c{opacity:0;transform:translate(var(--dx),calc(var(--dy) - 90px)) rotate(var(--r))}
+.bs.js-on .bs-c.in{opacity:1;transform:translate(var(--dx),var(--dy)) rotate(var(--r))}
+.bs.js-on .bs-c.done{transform:none}
+@media(max-width:1000px){.bs .bs-board{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){
+ .bs{padding:64px 0 72px}
+ .bs h2{margin-bottom:26px!important}
+ .bs .bs-lead{font-size:17px;margin:-12px 0 26px}
+ .bs .bs-board{grid-template-columns:1fr;gap:12px}
+ .bs .bs-c{padding:24px 22px 26px;border-radius:24px!important}
+ .bs .bs-c .p{font-size:18px}
+ .bs .bs-c .s{font-size:19px}
+ .bs.js-on .bs-c{transform:translate(calc(var(--dx)/6),calc(var(--dy)/3 - 60px)) rotate(calc(var(--r)/2))}
+ .bs.js-on .bs-c.in{transform:translate(calc(var(--dx)/6),calc(var(--dy)/3)) rotate(calc(var(--r)/2))}
+ .bs.js-on .bs-c.done{transform:none}
+}
+@media (prefers-reduced-motion:reduce){.bs .bs-c,.bs .bs-c *{transition:none!important}}
+</style>
+<section class="bs">
+  <div class="w">
+    <h2>What changes when I come on board</h2>
+    <div class="bs-stage">
+    <div class="bs-board">
+      <div class="bs-c" style="--dx:58%;--dy:34%;--r:-7deg"><i>Ads</i><p class="p">You can't tell where your ad money goes</p><span class="ln"></span><div class="sw"><div><p class="s">I run your ads and every week I cut what wastes money</p></div></div></div>
+      <div class="bs-c" style="--dx:4%;--dy:46%;--r:5deg"><i>Website</i><p class="p">People visit your site, but few get in touch</p><span class="ln"></span><div class="sw"><div><p class="s">I fix pages where people leave without getting in touch</p></div></div></div>
+      <div class="bs-c" style="--dx:-56%;--dy:30%;--r:-4deg"><i>Email</i><p class="p">Customers buy once and disappear</p><span class="ln"></span><div class="sw"><div><p class="s">I email one-time buyers and customers who haven't come back in a while</p></div></div></div>
+      <div class="bs-c" style="--dx:52%;--dy:-36%;--r:6deg"><i>Promotions</i><p class="p">A promotion brought orders, but no profit</p><span class="ln"></span><div class="sw"><div><p class="s">I check whether a promotion will pay off before launch, and drop losing ones</p></div></div></div>
+      <div class="bs-c" style="--dx:-6%;--dy:-44%;--r:-5deg"><i>Analytics</i><p class="p">You don't know where your customers come from</p><span class="ln"></span><div class="sw"><div><p class="s">I show you what each customer costs and where they came from</p></div></div></div>
+      <div class="bs-c" style="--dx:-60%;--dy:-30%;--r:4deg"><i>Reports</i><p class="p">You get reports, but nothing changes</p><span class="ln"></span><div class="sw"><div><p class="s">Every week I send a report and decide what to do next</p></div></div></div>
+    </div></div>
   </div>
-</figure>
-
-
-
+</section>
+<script>
+(function(){
+  var S=document.querySelectorAll('.bs');
+  [].forEach.call(S,function(sec){
+    var C=[].slice.call(sec.querySelectorAll('.bs-c'));
+    if(!C.length) return;
+    if(!('IntersectionObserver' in window)||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){
+      C.forEach(function(c){c.classList.add('in','done');});return;}
+    sec.classList.add('js-on');
+    var io=new IntersectionObserver(function(e){
+      if(!e[0].isIntersecting) return; io.disconnect();
+      C.forEach(function(c,i){setTimeout(function(){c.classList.add('in');},150+i*170);});
+      var t=150+C.length*170+900;
+      C.forEach(function(c,i){setTimeout(function(){c.classList.add('done');},t+i*380);});
+    },{threshold:0.3});
+    io.observe(sec.querySelector('.bs-board'));
+  });
+})();
+</script>
+<!--bs:end-->
 <section class="def" id="chto-takoe">
   <div class="w box">
     <div>
-      <h2>Marketing with AI in plain English</h2>
-      <p class="lead" style="margin:0">Marketing with AI is about growing sales: I test ideas against your numbers, keep what makes money and switch off the rest. This approach is called AI-first growth: from day one AI does the repetitive work, while I set the tasks, check the output and make the decisions.</p>
+      <h2>How it works, in plain English</h2>
+      <p class="lead" style="margin:0">Marketing with AI is about growing sales: I test ideas against your numbers, keep what makes money and switch off the rest. From day one AI does the repetitive work, while I set the tasks, check the output and make the decisions.</p>
     </div>
     <dl>
       <dt>Who it's for</dt><dd>Small and medium-sized businesses that need marketing but not a marketing department</dd>
-      <dt>What I do</dt><dd>Strategy and planning, ads, website and landing pages, email and customer base, analytics, pricing and promotions, AI agents for reports and data</dd>
-      <dt>What's different</dt><dd>One person accountable for results: I check every decision. In practice, I lead your company's marketing and do the work myself. AI agents help me with the routine. If you have a team, I teach it to work with AI</dd>
+      <dt>What I do</dt><dd>Planning, ads, website, emails to your customers, tracking what pays off, pricing and promotions</dd>
+      <dt>What's different</dt><dd>One person accountable for results: I check every decision. I act as your head of marketing and do the work myself. AI agents help me with the routine. If you have a team, I teach it to work with AI</dd>
       <dt>Communication</dt><dd>Directly with me</dd>
       <dt>How it works</dt><dd>Remotely, from anywhere. A report every week, a review every month</dd>
       <dt>Minimum term</dt><dd>3 months</dd>
@@ -642,7 +783,7 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
     <h2>Who ongoing marketing is for</h2>
     <p class="lead">For when you need marketing every day, but building a team for it is slow and expensive.</p>
     <ul class="pains">
-      <li>You have no marketer, so the owner does it in the evenings</li>
+      <li>You have no marketer, so you handle marketing yourself</li>
       <li>Ads, website and email are handled by different contractors, and nobody sees the big picture</li>
       <li>The audit is done and the fixes are live, but there's nobody to keep running your marketing</li>
       <li>Your marketer left, and everything stopped</li>
@@ -657,13 +798,13 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 <section>
   <div class="w">
     <h2>What's included</h2>
-    <p class="lead">I run all of your marketing. Each month I focus on what brings in the most money right now.</p>
+    <p class="lead">Each month I focus on what brings in the most money right now.</p>
     <div class="list">
-      <div><h3>Strategy and planning</h3><p>Where to grow, which channels to keep and which to add. A monthly plan with a measurable goal.</p></div>
+      <div><h3>Strategy and planning</h3><p>Where to grow, what to keep doing and what to add. A monthly plan with a measurable goal.</p></div>
       <div><h3>Ads</h3><p>I set up and run your ads, and every week I cut what wastes money.</p></div>
       <div><h3>Website and landing pages</h3><p>I fix pages where people leave without getting in touch, and build new ones for promotions and ads.</p></div>
-      <div><h3>Email and customer base</h3><p>I write emails to one-time buyers, to customers who haven't come back, and to people who abandoned their cart.</p></div>
-      <div><h3>Analytics and reports</h3><p>You see what a customer costs and which channel brought them in. A report every week.</p></div>
+      <div><h3>Emails to your customers</h3><p>I write emails to one-time buyers, to customers who haven't come back, and to people who abandoned their cart.</p></div>
+      <div><h3>Analytics and reports</h3><p>You see what a customer costs and where they came from. A report every week.</p></div>
       <div><h3>Pricing and promotions</h3><p>I check whether a promotion will pay off before it launches. No discounts that lose money.</p></div>
       <div><h3>AI agents</h3><p>AI agents collect data, prepare reports and first drafts and track competitor prices, and I check the quality.</p></div>
       <div><h3>Your team</h3><p>If you have a marketing team, I set their tasks and show them how to use AI.</p></div>
@@ -692,7 +833,7 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
     <h2>How I <em>work</em></h2>
     <p class="lead">The first month is for review and launch. After that the work settles into a steady routine, and I watch the numbers.</p>
     <div class="steps">
-      <div><h3>Consultation</h3><p>A one-hour call for €199: you tell me about your business and goals, and we agree on the tasks and the access I'll need.</p></div>
+      <div><h3>Consultation</h3><p>One hour online for €199: you tell me about your business and goals, and we agree on the tasks and the access I'll need.</p></div>
       <div><h3>First month</h3><p>I go through your numbers, fix the costliest problems and draw up a growth plan.</p></div>
       <div class="key"><h3>Every week</h3><p>I do the work, measure the results and send a report. What doesn't work gets switched off.</p></div>
       <div><h3>Every month</h3><p>Results in numbers and a plan for the next month. We decide together.</p></div>
@@ -703,12 +844,12 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 <section id="tri-mesyaca">
   <div class="w">
     <h2>Why the minimum term is <em>3 months</em></h2>
-    <p class="lead">In one month you can find the mistakes and fix the most expensive ones, but growth won't show in the numbers yet. Three months is how long it takes to see what works and what doesn't.</p>
+    <p class="lead">In the first month I find the mistakes and fix the most expensive ones. By the end of month 3 the numbers show what works and what doesn't.</p>
     <p><b>First 3 months: €2,400 a month.</b> This is the setup phase: I review your numbers, assess your team, set up analytics, reporting and AI agents, and roll out the first fixes myself. At the end of month 3 you see the numbers before and after.<br><b>After that: €1,800 a month.</b> The groundwork is done, so ongoing marketing costs less. A report every week and a review every month.</p>
     <div class="cards">
       <div><h3>Month 1: review and launch</h3><p>I go through your numbers, review your team, fix the costliest problems and set up analytics and reports. Without this, there'd be nothing to compare against later.</p></div>
-      <div><h3>Month 2: testing</h3><p>The updated ads collect data, and emails go out to your customers. The first numbers are in, but it's too early to draw conclusions.</p></div>
-      <div><h3>Month 3: results</h3><p>I compare the results with where things stood before we started and keep what makes money. Then I show you what the next quarter could bring, so we can set goals for the next six months.</p></div>
+      <div><h3>Month 2: testing</h3><p>The updated ads collect data, and emails go out to your customers. The first numbers come in.</p></div>
+      <div><h3>Month 3: results</h3><p>I compare the results with where things stood before we started and keep what makes money. Then we set goals for the next quarter together.</p></div>
     </div>
   </div>
 </section>
@@ -717,43 +858,11 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
   <div class="w">
     <h2>Why not an agency or&nbsp;an&nbsp;in-house marketer</h2>
     <div class="cards">
-      <div><h3>An agency</h3><p>Usually runs one channel and earns more when your ad budget grows. I'd rather see your budget spent well.</p></div>
-      <div><h3>An in-house marketer</h3><p>You have to find, hire and train them. It's hard for one person to run strategy, ads and analytics at the same time and keep up with AI as well.</p></div>
-      <div><h3>A marketer with AI agents</h3><p>One person accountable for all your marketing, with head-of-marketing experience. AI agents help me with the routine and free up time for what matters for your team, if you have one.</p></div>
+      <div><h3>An agency</h3><p>Usually handles one thing, such as ads, and earns more when your ad budget grows. I don't earn more when you spend more, so I want your budget spent well.</p></div>
+      <div><h3>An in-house marketer</h3><p>You have to find, hire and train them. And one hire rarely has hands-on experience in strategy, ads, analytics and AI all at once.</p></div>
+      <div><h3>A marketer with AI agents</h3><p>One person accountable for all your marketing, with head-of-marketing experience. AI agents handle the routine, and if you have a team, they free up its time too.</p></div>
     </div>
     <p style="margin-top:28px"><b>Already have a marketer?</b> I don't replace them. I take the routine off their plate and teach them to work with AI agents, so they have time for what matters. You can also book mentoring on its own: we set up the agents together, your marketer does the hands-on work, and I review it until they start working with the agents on their own.</p>
-  </div>
-</section>
-
-<section class="price" id="ekonomiya">
-  <div class="w">
-    <h2>Costs less than an <em>in-house head of marketing</em></h2>
-    <p class="lead">In Spain, an experienced head of marketing costs a company €6,600–7,500 a month, including employer social security contributions. After the first 3 months, my service costs €1,800 a month, over 70% less than a full-time hire. Even the setup stage, at €2,400 a month for the first 3 months, costs less than half of an in-house head of marketing. For a small company, one person covers strategy, ads, website, email and analytics.</p>
-    <div class="offer">
-      <div class="card">
-        <div class="tag">In-house head of marketing</div>
-        <div class="sum">€6,600–7,500 <small>· a month</small></div>
-        <ul>
-          <li>salary plus employer social security</li>
-          <li>hiring can take months</li>
-          <li>paid holidays, sick leave, notice periods</li>
-          <li>ad, web and analytics specialists are often hired separately</li>
-        </ul>
-      </div>
-      <div class="card main">
-        <div class="tag">Working with me</div>
-        <div class="sum">€1,800 <small>+ VAT · a month after setup</small></div>
-        <ul>
-          <li>first 3 months, the setup stage: €2,400 a month</li>
-          <li>head-of-marketing experience</li>
-          <li>my AI agents handle the routine work</li>
-          <li>for a small company: strategy, ads, website, email and analytics from one person</li>
-          <li>ad spend paid separately</li>
-        </ul>
-        <a class="btn" href="#anketa">Let's talk about your marketing</a>
-      </div>
-    </div>
-    <p class="note" style="font-size:13px;color:var(--muted);margin-top:18px">How I calculated this: an experienced head of marketing in Spain earns about €60,000–70,000 gross a year (Jobted, NettoCalc, 2026), plus employer social security contributions of about 31% up to the 2026 contribution cap of €5,101.20 a month (Orden PJC/297/2026). The saving is calculated from my price after the first 3 months, €1,800 a month.</p>
   </div>
 </section>
 
@@ -761,9 +870,9 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
   <div class="w about">
     <h2>Who will run your marketing</h2>
     <div>
-      <p>I'm Anastasia (Ana) Fedina, and I'll be the one running your marketing. For eight years I led marketing and product for three brands in international e-commerce. Before that I was Senior Marketing Manager at Yandex, and before that I worked at Mail.Ru Group.</p>
-      <p><b>Over the past year I brought AI agents into our marketing work.</b> They collected data and, following my rules, prepared reports, emails, articles and posts, and the team spent the time saved on testing ideas and strategy. Data collection and reports alone saved up to 8 hours of work a week.</p>
-      <p>I can do every part of the work myself: strategy, ad setup, landing pages, emails, analytics and unit economics. That's why I know exactly what good work looks like, and I check every decision and every number before it reaches you.</p>
+      <p>I'm Anastasia (Ana) Fedina, and I'll be the one running your marketing. For eight years I led marketing and product in international e-commerce. Before that I was Senior Marketing Manager at Yandex, and before that I worked at Mail.Ru Group.</p>
+      <p><b>I build AI agents</b> that collect data and, following my rules, prepare reports, emails, articles and posts. That frees up time for testing ideas and strategy.</p>
+      <p>I can do every part of the work myself: strategy, ad setup, landing pages, emails, analytics and working out what each sale really earns you. That's why I know exactly what good work looks like, and I check every decision and every number before it reaches you.</p>
       <p><b>Throughout, you work with me directly.</b> Together we go over the numbers, goals and plan and agree on what to do. I lead the work: I set the tasks, check everything and I'm accountable for the results.</p>
       <p><a href="/en/about/">More about my experience</a></p>
     </div>
@@ -777,9 +886,7 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
     <div class="offer">
       <div class="card main">
         <div class="tag">Ongoing marketing</div>
-        <div class="sum">€2,400 <small>+ VAT · a month, first 3 months</small></div>
         <p><b>First 3 months: €2,400 a month.</b> Setup: a review of your numbers, a team assessment, analytics and reporting setup, and the first fixes.</p>
-        <div class="sum">€1,800 <small>+ VAT · a month, after that</small></div>
         <p><b>After that: €1,800 a month.</b> The groundwork is done, so ongoing marketing costs less.</p>
         <ul>
           <li>strategy, planning and measurable goals</li>
@@ -787,7 +894,7 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
           <li>AI agents for reports and data</li>
           <li>a report every week, a review every month</li>
           <li><a href="#tri-mesyaca">3-month minimum</a>, ad spend paid separately</li>
-          <li>on a contract for 6 to 12 months, the price of €1,800 a month is fixed for the whole term and won't go up: on average €2,100 a month over 6 months and €1,950 a month over 12</li>
+          <li>on a contract for 6 to 12 months, the price of €1,800 a month is fixed for the whole term and won't go up</li>
           <li>written contract</li>
         </ul>
         <a class="btn" href="#anketa">Let's talk about your marketing</a>
@@ -795,7 +902,7 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
       <div class="card">
         <div class="tag">Consultation</div>
         <div class="sum">€199 <small>+ VAT · 1 hour</small></div>
-        <p>Not sure you need me to run your marketing every month? In an hour we'll look at your situation, and I'll tell you where to start: the audit and implementation, ongoing marketing, or just a few fixes. If you then hire me for ongoing marketing, I'll take €153 (77% of the consultation fee) off the first invoice.</p>
+        <p>Not sure you need me to run your marketing every month? In one hour I'll look at your situation and tell you where to start: the audit and implementation, ongoing marketing, or just a few fixes. If you then hire me for ongoing marketing, you get 77% off the consultation.</p>
       </div>
     </div>
   </div>
@@ -804,12 +911,12 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 <section class="faq">
   <div class="w">
     <h2>Questions about ongoing marketing</h2>
-    <details><summary>What does ongoing marketing for your company mean?</summary><p>Ongoing marketing for your company means one person is responsible for your marketing every month: setting goals, running ads, improving the website, writing emails and reporting on the numbers. In short, an external head of marketing, also known as a fractional CMO.</p></details>
-    <details><summary>How is AI-first growth marketing different?</summary><p>AI-first growth marketing is different because AI handles the repetitive work from day one: reports, data collection, first drafts, competitor price checks. I set the tasks, check the output and make the decisions, so my time and your team's time go into testing ideas and growth.</p></details>
-    <details><summary>How much does ongoing marketing cost?</summary><p>Ongoing marketing costs €2,400 a month for the first 3 months. This is the setup phase: I go through your numbers, assess your team, set up analytics and reporting and roll out the first fixes. After that it costs €1,800 a month. On a contract for 6 to 12 months, the price of €1,800 a month is fixed for the whole term and won't go up. We start with a one-hour consultation for €199: if you then hire me for ongoing marketing, I'll take €153 (77% of the consultation fee) off the first invoice. Ad spend is paid separately.</p></details>
-    <details><summary>What is the minimum term?</summary><p>The minimum term is 3 months. It takes time for growth to show up in the numbers: the first month is spent on review and launch, and after that you can see what works.</p></details>
-    <details><summary>Do I need an audit first?</summary><p>You don't need a separate audit first: reviewing your numbers is part of the first month. If you've already done the 6-week audit and implementation with me, we pick up where the audit ended, with no review month needed, and the audit counts toward the first 3 months, so you never pay twice: for those 3 months you pay €3,600 more, not €7,200.</p></details>
-    <details><summary>Who will I be in touch with?</summary><p>You will be in touch with me directly throughout, from agreeing on goals and a plan to the monthly reports. I lead the work and am accountable for the results.</p></details>
+    <details><summary>What is a fractional CMO?</summary><p>A fractional CMO is an external head of marketing: one person responsible for your marketing every month, from setting goals and running ads to improving the website, writing emails and reporting on the numbers.</p></details>
+    <details><summary>How do you use AI in ongoing marketing?</summary><p>In ongoing marketing, AI handles the repetitive work from day one: reports, data collection, first drafts, competitor price checks. I set the tasks, check the output and make the decisions, so my time and your team's time go into testing ideas and growth.</p></details>
+    <details><summary>How much does ongoing marketing cost?</summary><p>Ongoing marketing costs €2,400 a month for the first 3 months. This is the setup phase: I go through your numbers, assess your team, set up analytics and reporting and roll out the first fixes. After that it costs €1,800 a month. On a contract for 6 to 12 months, the price of €1,800 a month is fixed for the whole term and won't go up. We start with a one-hour consultation for €199: if you then hire me for ongoing marketing, you get 77% off the consultation. Ad spend is paid separately.</p></details>
+    <details><summary>What is the minimum term?</summary><p>The minimum term is 3 months. The first month goes on review and launch, and by the end of month 3 the numbers show what works.</p></details>
+    <details><summary>Do I need an audit first?</summary><p>You don't need a separate audit first: reviewing your numbers is part of the first month. If you've already done the 6-week audit and implementation with me, we pick up where the audit ended, with no review month needed, and the audit counts toward the first 3 months, so you never pay twice.</p></details>
+    <details><summary>Who will I be in touch with?</summary><p>You will be in touch with me directly throughout, from agreeing on goals and a plan to the weekly reports and monthly reviews. I lead the work and am accountable for the results.</p></details>
     <details><summary>What do I keep if we stop working together?</summary><p>If we stop working together, you keep everything: ad accounts, analytics, reports, AI agents and the instructions for them. I set it all up in your own accounts.</p></details>
   </div>
 </section>
@@ -817,7 +924,7 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 <section class="final" id="anketa">
   <div class="w">
     <h2>Tell me about your business</h2>
-    <p class="lead" style="margin:0 auto 34px">What you do, how much you spend on marketing and what you've already tried. I'll let you know whether I can help and suggest a time for a consultation.</p>
+    <p class="lead" style="margin:0 auto 34px">What you do, how much you spend on marketing and what you've already tried. I'll get back to you and suggest a time for a consultation.</p>
     <form class="form" id="lead" data-lang="en" novalidate>
       <div class="row2">
         <label>Your name *<input name="Name" required autocomplete="name"></label>
@@ -838,15 +945,15 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
           <select name="Budget">
             <option>Not sure</option>
             <option>Under €1,000</option>
-            <option>€1,000 – 5,000</option>
-            <option>€5,000 – 20,000</option>
+            <option>€1,000 to €5,000</option>
+            <option>€5,000 to €20,000</option>
             <option>Over €20,000</option>
           </select></label>
       </div>
       <label>Tell me about your business and what you need *<textarea name="Task" required placeholder="What you do, what you've tried, what worries you"></textarea></label>
       <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn" type="submit">Send</button>
-      <p class="note">Both the business owner and the company's marketer can get in touch. I'll reply using the contact you give me. I use the details from this form only to reply to you. See the <a href="/en/legal/#privacy">privacy policy</a>.</p>
+      <p class="note">Both business owners and in-house marketers can get in touch. I'll reply using the contact you give me. I use the details from this form only to reply to you. See the <a href="/en/legal/#privacy">privacy policy</a>.</p>
       <p class="msg-ok">Thank you! Your request has been sent and I'll get back to you soon.</p>
       <p class="msg-err">Something went wrong. Please write to me on <a href="https://t.me/fablethread">Telegram</a>, <a href="https://wa.me/34625775405">WhatsApp</a> or at <a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a>.</p>
     </form>
@@ -869,13 +976,12 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
           <li><a href="/en/#consultation">Consultation</a></li>
           <li><a href="/en/marketing-audit/">Marketing audit</a></li>
           <li><a href="/en/growth-marketing/">Fractional CMO</a></li>
-          <li><a href="/en/self-learning-marketing/">Self-learning marketing with AI agents</a></li>
+          <li><a href="/en/self-learning-marketing/">Self-learning marketing</a></li>
         </ul>
       </div>
       <div>
         <h4>Materials</h4>
         <ul>
-          <li><a href="/en/#cases">Case studies</a></li>
           <li><a href="/en/blog/">Blog</a></li>
           <li><a href="/en/about/">About me</a></li>
           <li><a href="/en/legal/">Legal notice · Privacy · Cookies</a></li>
@@ -905,7 +1011,7 @@ if (location.protocol === 'http:' && location.hostname === 'localhost') {
 </script>
 <script>
 // aurora
-(function(){const c=document.getElementById('aurora'),x=c.getContext('2d');let w,h,t0=performance.now();
+(function(){const c=document.getElementById('aurora');if(!c)return;const x=c.getContext('2d');let w,h,t0=performance.now();
 function rs(){w=c.width=c.offsetWidth*devicePixelRatio;h=c.height=c.offsetHeight*devicePixelRatio}rs();addEventListener('resize',rs);
 const B=[{c:[169,156,255],r:.45,sx:.18,sy:.12,ox:.25,oy:.35},{c:[255,196,214],r:.4,sx:.13,sy:.17,ox:.75,oy:.3},{c:[190,226,255],r:.42,sx:.1,sy:.14,ox:.55,oy:.85}];
 function f(now){const k=(now-t0)/1000;x.clearRect(0,0,w,h);x.globalCompositeOperation='source-over';
@@ -916,7 +1022,153 @@ requestAnimationFrame(f)}requestAnimationFrame(f)})();
 (function(){const F=[...document.querySelectorAll('.find')];const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){F.forEach((el,i)=>setTimeout(()=>el.classList.add('on'),400+i*900));io.disconnect()}},{threshold:.35});const ph=document.querySelector('figure.photo');if(ph)io.observe(ph)})();
 </script>
 <script src="/form.js" defer></script>
-<script src="/alerts.js" defer></script>
-<script src="/hubnav.js" defer></script>
+<style id="theme">/* 29.12.2026: оформление «как iPhone» (Настя выбрала вариант A из razbor/koncepty-dizajna-v2-2026-12-29.html).
+   Белые и светло-серые (#F5F5F7) секции, белые карточки со скруглением 28, крупные плотные заголовки,
+   первый экран: текст по центру стопкой, график роста полосой под ним. Цвета и кнопки-таблетки прежние.
+   Подключается ПОСЛЕДНИМ стилем страницы (перед <script src="/hubnav.js" defer></script>
+</body>) через apply_chrome.py, поэтому перебивает clean.css. */
+
+/* шрифт: на Mac и iPhone системный SF Pro, на остальных Geist */
+html body,html body *:not(svg):not(svg *){font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Geist",sans-serif!important}
+html body h1,html body h2,html body h3,html body h1 *,html body h2 *,html body h3 *,html body .bs-c .s,html body .flow .fs b,html body summary{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Geist",sans-serif!important}
+html body{color:#1D1D1F;-webkit-font-smoothing:antialiased}
+
+/* заголовки */
+/* :not(#_) поднимает вес селектора выше классов страниц (.svc-v2 .kv2 h3 и т.п.) */
+html body main h2:not(#_){font-weight:600!important;font-size:clamp(30px,3.9vw,48px)!important;line-height:1.08!important;letter-spacing:-.032em!important;color:#1D1D1F}
+html body main h3:not(#_){font-weight:600!important;letter-spacing:-.02em!important}
+html body main .lead{color:#6E6E73;font-size:21px;line-height:1.45}
+html body h1 .grad{background-image:linear-gradient(95deg,#6B5BFF 0%,#8F82FF 45%,#C76B98 100%)!important;background-size:100% 100%!important;background-position:0 0!important;animation:none!important}
+
+/* кнопки-таблетки прежние, чуть плотнее */
+html body main .btn{font-weight:500!important;letter-spacing:-.005em}
+
+/* шапка: белая полупрозрачная, тонкая линия снизу */
+html body header.site{background:rgba(255,255,255,.86)!important;border-bottom:1px solid #E8E8ED!important}
+html body header.site .brand{font-weight:600!important;letter-spacing:-.02em!important}
+html body header.site .menu{font-size:14px}
+
+/* секции */
+html body main section{padding-top:104px;padding-bottom:104px}
+html body main section.final{background:#F5F5F7!important}
+html body main section.final .form{background:#fff!important;border-radius:28px!important}
+html body main section.final .form input:not([type=checkbox]):not([type=radio]),html body main section.final .form select,html body main section.final .form textarea{border:1px solid #D2D2D7!important;background:#fff!important}
+html body main section.dark{background:#000!important;color:#F5F5F7}
+html body main section.dark h2:not(#_),html body main section.dark h3:not(#_){color:#F5F5F7!important}
+html body main section.dark p{color:#A1A1A6!important}
+/* блог на главной: серая секция, белая карточка */
+html body main section#blog{background:#F5F5F7!important}
+html body main section#blog .case{background:#fff!important;border:0!important;border-radius:28px!important;box-shadow:none!important}
+html body main section#blog .case h3:not(#_){font-size:clamp(24px,2.4vw,32px)!important}
+
+/* ===== первый экран ===== */
+html body .hx6{position:relative;background:#fff!important;text-align:center;padding:72px 0 0;overflow:hidden}
+html body .hx6::before,html body .hx6::after{display:none!important}
+html body .hx6 .hx-txt{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:0 32px}
+html body .hx6 h1{font-size:clamp(40px,5.3vw,76px)!important;line-height:1.03!important;font-weight:600!important;letter-spacing:-.045em!important;color:#1D1D1F!important;margin:0 auto 22px!important;max-width:1120px!important;text-wrap:balance}
+html body .hx6 .hx-txt p{font-size:clamp(18px,1.55vw,22px)!important;line-height:1.45!important;color:#6E6E73!important;max-width:780px!important;margin:0 auto 32px!important;text-wrap:balance}
+html body .hx6 .btn{padding:17px 32px!important;font-size:18px!important}
+/* поле графика в тех же пропорциях, что и экран: линия и свечение не сплющиваются */
+/* график подтянут под кнопку: правый верхний край линии заходит на уровень кнопки, кнопку не перекрывает */
+html body .hx6 .g6{position:relative;z-index:1;margin-top:-5vw;pointer-events:none}
+html body .hx6 .g6 svg{display:block;width:100%;overflow:visible}
+html body .hx6 .g6 .g6d{height:auto;aspect-ratio:1440/300}
+html body .hx6 .g6 .g6m{display:none}
+@media(max-width:640px){html body .hx6 .g6{margin-top:4px}html body .hx6 .g6 .g6d{display:none}html body .hx6 .g6 .g6m{display:block;height:clamp(190px,54vw,250px)}}
+html body .hx6 .ln{stroke-dasharray:100;stroke-dashoffset:100;animation:g6ln 2.4s cubic-bezier(.3,.6,.2,1) .25s forwards!important}
+html body .hx6 .ar{opacity:0;animation:g6fd 1.2s ease 1.1s forwards!important}
+html body .hx6 .br{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);animation:g6br .9s cubic-bezier(.3,.7,.2,1) forwards!important}
+@keyframes g6ln{to{stroke-dashoffset:0}}
+@keyframes g6fd{to{opacity:1}}
+@keyframes g6br{to{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){html body .hx6 .ln{stroke-dashoffset:0;animation:none!important}html body .hx6 .ar{opacity:1;animation:none!important}html body .hx6 .br{transform:none;animation:none!important}}
+@media(max-width:640px){html body .hx6{padding-top:64px}html body .hx6 .hx-txt{padding:0 20px}html body .hx6 .btn{width:100%;justify-content:center}}
+
+/* ===== «Кому подходит»: строки «ситуация → решение» ===== */
+html body .pains-v2 .row{border-top:1px solid #E8E8ED!important;background:none!important;border-radius:0!important;padding:30px 0!important;gap:56px}
+html body .pains-v2 .pl .row:last-child{border-bottom:1px solid #E8E8ED!important}
+html body .pains-v2 .row .pb{color:#6E6E73!important;font-size:18px!important;font-weight:400!important}
+html body .pains-v2 .row .ps{color:#1D1D1F!important;font-size:23px!important;font-weight:600!important;letter-spacing:-.018em!important}
+
+/* ===== главная, «С чем ко мне приходят»: боли слева, черта, услуга справа ===== */
+html body .flow{gap:0!important}
+html body .flow .grp{grid-template-columns:1fr 64px 1.1fr!important;padding:34px 0;border-top:1px solid #E8E8ED!important}
+html body .flow .grp:last-child{border-bottom:1px solid #E8E8ED!important}
+html body .flow .fp{grid-auto-rows:auto!important;gap:10px!important}
+html body .flow .fp p{background:none!important;padding:0!important;border-radius:0!important;font-size:17px!important;color:#6E6E73!important}
+html body .flow .fc{align-self:center!important;height:2px!important;background:#B9AEFF!important;margin:0 14px;border-radius:2px!important}
+html body .flow .fc::before,html body .flow .fc::after{display:none!important}
+html body .flow .fs{display:block!important;background:none!important;border:0!important;padding:0!important;box-shadow:none!important}
+html body .flow .fs::before{display:none!important}
+html body .flow .fs b{display:block;font-size:30px!important;font-weight:600!important;letter-spacing:-.025em!important;color:#1D1D1F!important;margin:0 0 8px}
+html body .flow .fs p{font-size:19px!important;font-weight:400!important;line-height:1.4!important;letter-spacing:0!important;color:#1D1D1F!important;margin:0 0 10px!important}
+html body .flow .fs i{display:inline-block;font-size:17px!important;color:#6B5BFF!important}
+html body .flow .grp:hover .fs{background:none!important}
+html body .flow .grp:hover .fs b{color:#6B5BFF!important}
+html body .pains-v2 .pcta{background:#F5F5F7!important;border-radius:28px!important;margin-top:40px;box-shadow:none!important}
+html body .pains-v2 .pcta:hover{background:#EEEEF2!important}
+html body .pains-v2 .pcta .pb{color:#6E6E73!important;font-size:15px!important}
+html body .pains-v2 .pcta .ps{color:#424245!important;font-size:17px!important}
+html body .pains-v2 .pcta .ps b{display:block!important;color:#1D1D1F!important;font-size:26px!important;font-weight:600!important;letter-spacing:-.02em;margin:4px 0 4px!important}
+html body .pains-v2 .pcta .pbtn{background:#6B5BFF!important;color:#fff!important;border-radius:999px!important;padding:15px 26px!important;font-weight:500}
+@media(max-width:900px){html body .flow .grp{grid-template-columns:1fr!important;gap:16px}html body .flow .fc{width:48px;margin:0}html body .flow .fs b{font-size:24px!important}}
+
+/* ===== услуги на главной и «Как устроена работа» ===== */
+html body .svc-v2 .kv2{background:#F5F5F7!important;border-radius:28px!important}
+html body .svc-v2 .kv-disc{background:#fff!important;color:#4B3CE0!important}
+html body .svc-v2 .kv-path::before{background:#D2D2D7!important}
+html body .svc-v2 .sv article{background:#F5F5F7!important;border:0!important;border-radius:28px!important;box-shadow:none!important}
+html body .svc-v2 .sv h3{font-size:34px!important;font-weight:600!important}
+html body .svc-v2 .gain{color:#1D1D1F}
+html body .svc-v2 .sv-d p{color:#424245}
+
+/* ===== страницы услуг ===== */
+html body .vd-inc .il>div{border-top:1px solid #E8E8ED!important}
+html body .vd-inc h3{font-weight:600!important}
+html body .vd-inc .il p{color:#424245!important}
+html body .vd-note{background:#F5F5F7!important;border:0!important;border-radius:28px!important;color:#424245!important}
+html body .vd-note b{color:#1D1D1F!important;font-weight:600!important}
+html body .vd-price .pg{background:#F5F5F7!important;border-radius:28px!important}
+
+/* ===== вопросы ===== */
+html body section.faq details{border-top:1px solid #E8E8ED!important}
+html body section.faq details:last-child{border-bottom:1px solid #E8E8ED!important}
+html body section.faq summary{font-weight:600!important;font-size:20px!important;letter-spacing:-.015em;color:#1D1D1F}
+html body section.faq p{color:#6E6E73!important}
+
+/* ===== подвал ===== */
+html body footer.site{border-top:1px solid #E8E8ED!important;background:#fff!important}
+
+/* ===== первый экран «Обо мне», блога и статей: белый, крупный плотный заголовок ===== */
+html body .hero{background:#fff!important}
+html body .hero canvas{display:none!important}
+html body .hero h1:not(#_){font-weight:600!important;letter-spacing:-.045em!important;line-height:1.04!important;color:#1D1D1F;text-wrap:balance}
+html body .hero p{color:#6E6E73}
+
+/* ===== карточки старых страниц (аудит, обо мне, статьи): светло-серые, без рамок и теней, скругление 28 ===== */
+html body main :is(.fixes>div,.price .card,.pipe .ph,.route .r,.svc article,.konsult,.cards>div,.pgroups>div,.case-num):not(.key){background:#F5F5F7!important;border:0!important;box-shadow:none!important;border-radius:28px!important}
+html body main :is(.fixes>div,.price .card,.pipe .ph,.route .r,.svc article,.konsult,.cards>div,.pgroups>div,.case-num):hover{transform:none!important;box-shadow:none!important}
+html body main .pipe .key,html body main section:has(+ #ekonomiya) .cards>div:last-child:not(#_){border-radius:28px!important;box-shadow:none!important;background:#6B5BFF!important}
+html body main .fix .bad{font-weight:400!important;color:#6E6E73!important}
+html body main .fix .bad::before{display:none!important}
+html body main .fix .good{color:#1D1D1F!important;font-size:18px!important;font-weight:500!important}
+html body main .fix .good b{color:#6B5BFF!important;font-weight:500!important}
+html body main .price .card .sum{font-weight:600!important;letter-spacing:-.03em!important}
+html body .hero.me h1:not(#_){font-size:clamp(40px,5vw,68px)!important}
+html body #korotko .w{background:#F5F5F7!important;border-radius:28px!important}
+
+/* ===== блог: карточки статей светло-серые, метка «Кейс/Статья» мелким сиреневым текстом ===== */
+html body main .hero + section{padding-top:24px}
+html body main .posts .post{background:#F5F5F7!important;border:0!important;box-shadow:none!important;border-radius:28px!important;padding:36px 36px 32px!important;transition:background .2s}
+html body main .posts .post:hover{background:#EEEEF2!important;transform:none!important}
+html body main .posts .ptag{background:none!important;padding:0!important;border:0!important;color:#6B5BFF!important;font-size:12px!important;font-weight:600!important;letter-spacing:.06em!important;text-transform:uppercase}
+html body main .posts .post h3:not(#_){font-size:clamp(21px,1.9vw,26px)!important;line-height:1.2!important;color:#1D1D1F!important}
+html body main .posts .post p{color:#6E6E73!important}
+html body main .posts .pmeta{color:#86868B!important}
+html body main .posts .pmeta b{color:#6B5BFF!important;font-weight:500!important}
+
+/* ===== «Обо мне»: разделы чередуются белым и светло-серым ===== */
+html body main section.prose:nth-of-type(even){background:#F5F5F7!important}
+</style>
 </body>
 </html>
