@@ -1048,7 +1048,7 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
     <details><summary>What if a fix doesn't work?</summary><p>If a fix doesn't work, I change it within the same 6 weeks at no extra cost. Before we start, we agree in the plan which number will show that the fix worked. If there are no results by the end of the 6 weeks, I'll tell you straight and close the project. You don't pay anything to extend it.</p></details>
     <details><summary>How is a marketing audit different from working with an agency?</summary><p>A marketing audit is different from working with an agency because I have no interest in growing your ad budget. My job is to find where money is wasted and keep what works.</p></details>
     <details><summary>Can you audit a marketing department?</summary><p>I can audit a marketing department: I look at how the team plans its work, what it spends the budget on and how it reports results. I review the team using my own method and discuss the findings with the owner and the team: what to train, where to add support and where one more person is missing. If one is needed, I help you find the right person to hire. Here AI takes routine off people's plates; it doesn't replace them.</p></details>
-    <details><summary>Do you cover marketplaces, distributors and physical stores?</summary><p>I don't cover marketplaces, distributor sales or physical stores. I do marketing audits and run marketing only for online channels: your website, ads, email, social media and analytics.</p></details>
+    <details><summary>Do you cover marketplaces, distributors and physical stores?</summary><p>I don't cover marketplaces, distributor sales or physical stores. I do marketing audits and run marketing only for online channels: your website, ads, email, <a href="/en/blog/instagram-carousel-reach/">social media</a> and analytics.</p></details>
     <details><summary>Can you teach our marketer to work with AI?</summary><p>I can teach your marketer to work with AI: that's what mentoring is for. We set up AI agents for your tasks together. Your marketer does all the work, and I review it and go over the mistakes until they can manage without me. I quote a price after the consultation.</p></details>
     <details><summary>Where is our data processed?</summary><p>Before the work starts, we agree where your data is processed and in which services. I don't share your data with anyone, and I can sign a non-disclosure agreement.</p></details>
     <details><summary>Do you set up AI across a whole business?</summary><p>I set up AI in a business only for marketing: reports, posts, emails, copy checks, competitor monitoring. I don't work on other parts of the business.</p></details>
@@ -1185,6 +1185,10 @@ html body header.site .menu{font-size:14px}
 
 /* секции */
 html body main section{padding-top:104px;padding-bottom:104px}
+/* статьи блога: текст идет сплошным чтением, разделы ближе друг к другу */
+html body main:has(.hero .chip a[href$="blog/"]) > section:not(.final):not(#korotko){padding-top:40px;padding-bottom:40px}
+html body main:has(.hero .chip a[href$="blog/"]) > section:not(.final) h2:not(#_){margin-bottom:20px}
+@media (max-width:760px){html body main:has(.hero .chip a[href$="blog/"]) > section:not(.final):not(#korotko){padding-top:28px;padding-bottom:28px}}
 html body main section.final{background:#F5F5F7!important}
 html body main section.final .form{background:#fff!important;border-radius:28px!important}
 html body main section.final .form input:not([type=checkbox]):not([type=radio]),html body main section.final .form select,html body main section.final .form textarea{border:1px solid #D2D2D7!important;background:#fff!important}
@@ -1279,7 +1283,7 @@ html body footer.site{border-top:1px solid #E8E8ED!important;background:#fff!imp
 html body .hero{background:#fff!important}
 html body .hero canvas{display:none!important}
 html body .hero h1:not(#_){font-weight:600!important;letter-spacing:-.045em!important;line-height:1.04!important;color:#1D1D1F;text-wrap:balance}
-html body .hero p{color:#6E6E73}
+html body .hero p{color:#6E6E73;max-width:780px}
 
 /* ===== карточки старых страниц (аудит, обо мне, статьи): светло-серые, без рамок и теней, скругление 28 ===== */
 html body main :is(.fixes>div,.price .card,.pipe .ph,.route .r,.svc article,.konsult,.cards>div,.pgroups>div,.case-num):not(.key){background:#F5F5F7!important;border:0!important;box-shadow:none!important;border-radius:28px!important}

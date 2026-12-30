@@ -25,7 +25,7 @@
  "@context": "https://schema.org",
  "@graph": [
   {"@type": "Blog", "@id": "https://fedina-potanina.com/en/blog/#blog", "url": "https://fedina-potanina.com/en/blog/", "name": "Blog: marketing with AI", "inLanguage": "en", "publisher": {"@id": "https://fedina-potanina.ru/#org"},
-   "blogPost": [{"@type": "BlogPosting", "headline": "How to win back customers who stopped buying: a case study with a “What happened?” email", "url": "https://fedina-potanina.com/en/blog/win-back-customers/", "datePublished": "2026-12-23"}, {"@type": "BlogPosting", "headline": "AI in marketing: what it actually does and how to put it to work", "url": "https://fedina-potanina.com/en/blog/ai-in-marketing/", "datePublished": "2026-12-17"}]},
+   "blogPost": [{"@type": "BlogPosting", "headline": "Instagram carousel reach: when design matters", "url": "https://fedina-potanina.com/en/blog/instagram-carousel-reach/", "datePublished": "2026-12-30"}, {"@type": "BlogPosting", "headline": "How to win back customers who stopped buying: a case study with a “What happened?” email", "url": "https://fedina-potanina.com/en/blog/win-back-customers/", "datePublished": "2026-12-23"}, {"@type": "BlogPosting", "headline": "AI in marketing: what it actually does and how to put it to work", "url": "https://fedina-potanina.com/en/blog/ai-in-marketing/", "datePublished": "2026-12-17"}]},
   {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fedina-potanina.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://fedina-potanina.com/en/blog/"}]}
  ]
 }</script>
@@ -631,6 +631,7 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 <section>
   <div class="w">
     <div class="posts">
+      <a class="post p1" href="/en/blog/instagram-carousel-reach/"><span class="ptag">Case study</span><h3>Instagram carousel reach: when design matters</h3><p>The hypothesis held up: the look of Instagram carousels affects reach. I swapped a bright design for a simple one, and typical carousel reach grew 4.4 times.</p><span class="pmeta"><time datetime="2026-12-30">December 30, 2026</time><b>Read <i>→</i></b></span></a>
       <a class="post p1" href="/en/blog/win-back-customers/"><span class="ptag">Case study</span><h3>How to win back customers who stopped buying: a case study with a “What happened?” email</h3><p>How to win back customers without sending everyone a discount: how to spot the ones who are leaving, what to write to them and what we learned by comparing customers who engaged with us and those who stayed silent.</p><span class="pmeta"><time datetime="2026-12-23">December 23, 2026</time><b>Read <i>→</i></b></span></a>
       <a class="post p2" href="/en/blog/ai-in-marketing/"><span class="ptag">Article</span><h3>AI in marketing: what it actually does and how to put it to work</h3><p>What you can already hand to AI agents, where they get it wrong and how a small business can bring AI into its marketing step by step.</p><span class="pmeta"><time datetime="2026-12-17">December 17, 2026</time><b>Read <i>→</i></b></span></a>
     </div>
@@ -725,6 +726,10 @@ html body header.site .menu{font-size:14px}
 
 /* секции */
 html body main section{padding-top:104px;padding-bottom:104px}
+/* статьи блога: текст идет сплошным чтением, разделы ближе друг к другу */
+html body main:has(.hero .chip a[href$="blog/"]) > section:not(.final):not(#korotko){padding-top:40px;padding-bottom:40px}
+html body main:has(.hero .chip a[href$="blog/"]) > section:not(.final) h2:not(#_){margin-bottom:20px}
+@media (max-width:760px){html body main:has(.hero .chip a[href$="blog/"]) > section:not(.final):not(#korotko){padding-top:28px;padding-bottom:28px}}
 html body main section.final{background:#F5F5F7!important}
 html body main section.final .form{background:#fff!important;border-radius:28px!important}
 html body main section.final .form input:not([type=checkbox]):not([type=radio]),html body main section.final .form select,html body main section.final .form textarea{border:1px solid #D2D2D7!important;background:#fff!important}
@@ -819,7 +824,7 @@ html body footer.site{border-top:1px solid #E8E8ED!important;background:#fff!imp
 html body .hero{background:#fff!important}
 html body .hero canvas{display:none!important}
 html body .hero h1:not(#_){font-weight:600!important;letter-spacing:-.045em!important;line-height:1.04!important;color:#1D1D1F;text-wrap:balance}
-html body .hero p{color:#6E6E73}
+html body .hero p{color:#6E6E73;max-width:780px}
 
 /* ===== карточки старых страниц (аудит, обо мне, статьи): светло-серые, без рамок и теней, скругление 28 ===== */
 html body main :is(.fixes>div,.price .card,.pipe .ph,.route .r,.svc article,.konsult,.cards>div,.pgroups>div,.case-num):not(.key){background:#F5F5F7!important;border:0!important;box-shadow:none!important;border-radius:28px!important}

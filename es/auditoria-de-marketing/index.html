@@ -1048,7 +1048,7 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
     <details><summary>¿Y si una solución no funciona?</summary><p>Si una solución que pongo en marcha no funciona, la cambio dentro de esas mismas 6 semanas sin cargo adicional. Antes de ponerla en marcha, anotamos en el plan con qué cifra sabremos que ha funcionado. Si al final de las 6 semanas no hay resultados, te lo digo con franqueza y cierro el proyecto: no tienes que pagar nada por alargarlo.</p></details>
     <details><summary>¿En qué se diferencia una auditoría de marketing del trabajo de una agencia?</summary><p>Una auditoría de marketing se diferencia del trabajo de una agencia en que no tengo ningún interés en que crezca tu presupuesto de publicidad. Mi trabajo es encontrar dónde se pierde el dinero y quedarme con lo que funciona.</p></details>
     <details><summary>¿Se puede auditar un departamento de marketing?</summary><p>Se puede auditar un departamento de marketing: veo cómo planifica el equipo, en qué gasta el presupuesto y cómo informa de los resultados. Evalúo al equipo con mi propio método y comento los resultados con la dirección y con el equipo: qué formar, dónde reforzar y dónde falta una persona más. Si hace falta, te ayudo a encontrarla para tu plantilla. Aquí la IA le quita rutina a las personas. No las sustituye.</p></details>
-    <details><summary>¿Revisas marketplaces, distribuidores y ventas offline?</summary><p>No reviso marketplaces, ventas a través de distribuidores ni tiendas físicas. Hago la auditoría y llevo el marketing solo en internet: web, publicidad, emails, redes sociales y analítica.</p></details>
+    <details><summary>¿Revisas marketplaces, distribuidores y ventas offline?</summary><p>No reviso marketplaces, ventas a través de distribuidores ni tiendas físicas. Hago la auditoría y llevo el marketing solo en internet: web, publicidad, emails, <a href="/es/blog/alcance-carrusel-instagram/">redes sociales</a> y analítica.</p></details>
     <details><summary>¿Puedes enseñar a mi responsable de marketing a trabajar con IA?</summary><p>Puedo enseñar a tu responsable de marketing a trabajar con IA: para eso está la mentoría. Configuramos juntos agentes de IA para tus tareas. Tu responsable de marketing lo hace todo y yo lo reviso y comento los errores, hasta que se las arregle sin mí. El precio te lo doy después del formulario y la consulta.</p></details>
     <details><summary>¿Dónde se procesan mis datos?</summary><p>Dónde y en qué servicios se procesan tus datos lo acordamos antes de empezar. No le paso tus datos a nadie y puedo firmar un acuerdo de confidencialidad.</p></details>
     <details><summary>¿Implementas IA en empresas?</summary><p>Implemento IA en empresas solo para el marketing: informes, posts, emails, revisión de textos, seguimiento de la competencia. Otros procesos de la empresa no los llevo.</p></details>
@@ -1185,6 +1185,10 @@ html body header.site .menu{font-size:14px}
 
 /* секции */
 html body main section{padding-top:104px;padding-bottom:104px}
+/* статьи блога: текст идет сплошным чтением, разделы ближе друг к другу */
+html body main:has(.hero .chip a[href$="blog/"]) > section:not(.final):not(#korotko){padding-top:40px;padding-bottom:40px}
+html body main:has(.hero .chip a[href$="blog/"]) > section:not(.final) h2:not(#_){margin-bottom:20px}
+@media (max-width:760px){html body main:has(.hero .chip a[href$="blog/"]) > section:not(.final):not(#korotko){padding-top:28px;padding-bottom:28px}}
 html body main section.final{background:#F5F5F7!important}
 html body main section.final .form{background:#fff!important;border-radius:28px!important}
 html body main section.final .form input:not([type=checkbox]):not([type=radio]),html body main section.final .form select,html body main section.final .form textarea{border:1px solid #D2D2D7!important;background:#fff!important}
@@ -1279,7 +1283,7 @@ html body footer.site{border-top:1px solid #E8E8ED!important;background:#fff!imp
 html body .hero{background:#fff!important}
 html body .hero canvas{display:none!important}
 html body .hero h1:not(#_){font-weight:600!important;letter-spacing:-.045em!important;line-height:1.04!important;color:#1D1D1F;text-wrap:balance}
-html body .hero p{color:#6E6E73}
+html body .hero p{color:#6E6E73;max-width:780px}
 
 /* ===== карточки старых страниц (аудит, обо мне, статьи): светло-серые, без рамок и теней, скругление 28 ===== */
 html body main :is(.fixes>div,.price .card,.pipe .ph,.route .r,.svc article,.konsult,.cards>div,.pgroups>div,.case-num):not(.key){background:#F5F5F7!important;border:0!important;box-shadow:none!important;border-radius:28px!important}

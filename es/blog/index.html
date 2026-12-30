@@ -25,7 +25,7 @@
  "@context": "https://schema.org",
  "@graph": [
   {"@type": "Blog", "@id": "https://fedina-potanina.com/es/blog/#blog", "url": "https://fedina-potanina.com/es/blog/", "name": "Blog sobre marketing con IA", "inLanguage": "es", "publisher": {"@id": "https://fedina-potanina.ru/#org"},
-   "blogPost": [{"@type": "BlogPosting", "headline": "Cómo recuperar clientes que dejaron de comprar: un caso con el email «¿Qué ha pasado?»", "url": "https://fedina-potanina.com/es/blog/recuperar-clientes/", "datePublished": "2026-12-23"}, {"@type": "BlogPosting", "headline": "IA en marketing: qué hace en la práctica y cómo implementarla", "url": "https://fedina-potanina.com/es/blog/ia-en-marketing/", "datePublished": "2026-12-17"}]},
+   "blogPost": [{"@type": "BlogPosting", "headline": "Alcance del carrusel en Instagram: cuando el diseño importa", "url": "https://fedina-potanina.com/es/blog/alcance-carrusel-instagram/", "datePublished": "2026-12-30"}, {"@type": "BlogPosting", "headline": "Cómo recuperar clientes que dejaron de comprar: un caso con el email «¿Qué ha pasado?»", "url": "https://fedina-potanina.com/es/blog/recuperar-clientes/", "datePublished": "2026-12-23"}, {"@type": "BlogPosting", "headline": "IA en marketing: qué hace en la práctica y cómo implementarla", "url": "https://fedina-potanina.com/es/blog/ia-en-marketing/", "datePublished": "2026-12-17"}]},
   {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://fedina-potanina.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://fedina-potanina.com/es/blog/"}]}
  ]
 }</script>
@@ -631,6 +631,7 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 <section>
   <div class="w">
     <div class="posts">
+      <a class="post p1" href="/es/blog/alcance-carrusel-instagram/"><span class="ptag">Caso</span><h3>Alcance del carrusel en Instagram: cuando el diseño importa</h3><p>Se confirmó: el aspecto de los carruseles de Instagram influye en el alcance. Cambié un diseño llamativo por uno sencillo y el alcance fue 4,4 veces mayor.</p><span class="pmeta"><time datetime="2026-12-30">30 de diciembre de 2026</time><b>Leer <i>→</i></b></span></a>
       <a class="post p1" href="/es/blog/recuperar-clientes/"><span class="ptag">Caso</span><h3>Cómo recuperar clientes que dejaron de comprar: un caso con el email «¿Qué ha pasado?»</h3><p>Cómo recuperar clientes que dejaron de comprar sin dar descuentos a todos: cómo detectar a quienes se van, qué escribirles y cuántos volvieron.</p><span class="pmeta"><time datetime="2026-12-23">23 de diciembre de 2026</time><b>Leer <i>→</i></b></span></a>
       <a class="post p2" href="/es/blog/ia-en-marketing/"><span class="ptag">Artículo</span><h3>IA en marketing: qué hace en la práctica y cómo implementarla</h3><p>Qué tareas ya se pueden dar a los agentes de IA, dónde se equivocan y cómo implementar la IA en el marketing de una empresa pequeña paso a paso.</p><span class="pmeta"><time datetime="2026-12-17">17 de diciembre de 2026</time><b>Leer <i>→</i></b></span></a>
     </div>
@@ -725,6 +726,10 @@ html body header.site .menu{font-size:14px}
 
 /* секции */
 html body main section{padding-top:104px;padding-bottom:104px}
+/* статьи блога: текст идет сплошным чтением, разделы ближе друг к другу */
+html body main:has(.hero .chip a[href$="blog/"]) > section:not(.final):not(#korotko){padding-top:40px;padding-bottom:40px}
+html body main:has(.hero .chip a[href$="blog/"]) > section:not(.final) h2:not(#_){margin-bottom:20px}
+@media (max-width:760px){html body main:has(.hero .chip a[href$="blog/"]) > section:not(.final):not(#korotko){padding-top:28px;padding-bottom:28px}}
 html body main section.final{background:#F5F5F7!important}
 html body main section.final .form{background:#fff!important;border-radius:28px!important}
 html body main section.final .form input:not([type=checkbox]):not([type=radio]),html body main section.final .form select,html body main section.final .form textarea{border:1px solid #D2D2D7!important;background:#fff!important}
@@ -819,7 +824,7 @@ html body footer.site{border-top:1px solid #E8E8ED!important;background:#fff!imp
 html body .hero{background:#fff!important}
 html body .hero canvas{display:none!important}
 html body .hero h1:not(#_){font-weight:600!important;letter-spacing:-.045em!important;line-height:1.04!important;color:#1D1D1F;text-wrap:balance}
-html body .hero p{color:#6E6E73}
+html body .hero p{color:#6E6E73;max-width:780px}
 
 /* ===== карточки старых страниц (аудит, обо мне, статьи): светло-серые, без рамок и теней, скругление 28 ===== */
 html body main :is(.fixes>div,.price .card,.pipe .ph,.route .r,.svc article,.konsult,.cards>div,.pgroups>div,.case-num):not(.key){background:#F5F5F7!important;border:0!important;box-shadow:none!important;border-radius:28px!important}
